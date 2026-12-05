@@ -111,6 +111,7 @@ batches <- split(titles, ceiling(seq_along(titles) / 20))
 articles <- map_dfr(batches, get_texts, .progress = TRUE)
   articles<-articles[!is.na(articles$text),]
   setwd(paste0(Sys.getenv("GIT_TOP"),"/SPUND-LX/germanic/HA/minor/wikicorpus"))
+  getwd()
 save(articles,file=paste0(lang,"_wiki_articles.RData"))
   writeLines(articles$text,paste0(lang,"_wiki.txt"))
 #saveRDS(articles, "frr_wikipedia_articles.rds")
@@ -119,11 +120,3 @@ save(articles,file=paste0(lang,"_wiki_articles.RData"))
 
 wa<-get.wk("stq")
 system("sh ~/lxpushp.sh")
-
-post.notrun<-function(){
-load("SPUND-LX/germanic/HA/minor/wikicorpus/frr_wiki_articles.RData")
-  frr<-articles[!is.na(articles$text),]
-    setwd(paste0(Sys.getenv("GIT_TOP"),"/SPUND-LX/germanic/HA/minor/wikicorpus"))
-getwd()
-  writeLines(frr$text,paste0("frr","_wiki.txt"))
-}
