@@ -163,3 +163,10 @@ was wären analogien zu 1920? how did world look like russia 1910-30 concerning 
         - ancient organic society
         - socialist also classless
         - 
+
+# 17493.
+## gramsci
+- 1891-1937
+- hegemony - counterhegemony
+- western proletariat accustomed capitalist (western bourgeoise) though enemy
+- organic vs. traditional intelligentsia

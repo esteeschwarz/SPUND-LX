@@ -1,0 +1,5 @@
+---
+bibliography: ../../LXminor.bib
+---
+
+zimmer: @szczepaniak_158grammatical_2025

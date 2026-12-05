@@ -8,3 +8,9 @@
 ## KW44
 <https://wenker.online.uni-marburg.de/wenker>
 
+## KW48
+### zimmer, poster
+@szczepaniak_158grammatical_2025
+
+- jespersen zyklus: negierende elemente
+- 
