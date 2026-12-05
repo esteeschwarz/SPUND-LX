@@ -1,3 +1,7 @@
+# 20261205(18.33)
+# 17501.wikicorpus 2 xlfg lexicon
+#################################
+
 load("frr_wiki_articles.RData")
 tdf<-lapply(articles$text,function(x){
   s<-strsplit(x,"[ .?!,:;()\n=]")
@@ -24,3 +28,7 @@ head(tdfr,130)
 tdfp<-prop.table(tdft)
 tdfd<-data.frame(tdft)
 tdfd.c<-tdfd[tdfd[,1]%in%tdfr,]
+tdfd.c$de<-NA
+tdfd.c$pos<-NA
+colnames(tdfd.c)[1]<-"frr"
+write.csv2(tdfd.c,"tokenDF.csv")
