@@ -32,3 +32,255 @@ tdfd.c$de<-NA
 tdfd.c$pos<-NA
 colnames(tdfd.c)[1]<-"frr"
 write.csv2(tdfd.c,"tokenDF.csv")
+
+###############################################
+read.csv2("tokenDF_translated_pos.csv")->tdfd.p
+tdfd.s<-tdfd.p[!is.na(tdfd.p$pos),]
+lsa<-c(
+  ADP="token prep[PRED:'LEMMA <OBJ>'];",
+  NOUN="token cn[PRED:'LEMMA', @s];",
+  PRON="token pr[PRED:'LEMMA', @s];",
+  DET="token det[@s];",
+  ADJ="token adj[PRED:'LEMMA', @s];",
+  CONJ="token cj[PRED:'LEMMA', @s];",
+  VERB="token v[PRED:'LEMMA <SUBJ.agent, OBJ.patient>'];")
+lsa
+
+pu<-unique(tdfd.p$pos)
+pu
+tdfd.p$lex<-NA
+range<-1:15
+range<-seq(1,nrow(tdfd.p))
+tdfd.p[range,]
+lex<-lapply(range,function(x){
+  m<-names(lsa)%in%tdfd.p$pos[x]
+  m<-m[!is.na(m)]
+  if(sum(m)==0) return(c(lex=NA))
+  lsN<-lsa[m]
+  cat(x,lsN,"\n")
+
+  l1<-gsub("token",tdfd.p$frr[x],lsN)
+  l2<-gsub("LEMMA",tdfd.p$de[x],l1)
+})
+length(lex)
+#lex[]
+lex<-unlist(lex)
+tdfd.p$lex<-lex
+lex.t<-lex[!is.na(lex)]
+length(lex.t)
+writeLines(lex.t,"../xlfg/lfg//frisk/frr_lexicon.txt")
+#xlfg<-readLines("../xlfg/lfg/english-sample_m.xlfg")
+get.lfg<-function(){
+library(xml2)
+xlfg<-read_xml("../xlfg/lfg/english-sample_m.xlfg")
+xml_ns_strip(xlfg)
+dec<-xml_find_all(xlfg,"*//DECLARATIONS")
+dec
+gram<-xml_find_all(xlfg,"*//GRAMMAR")
+lexi<-xml_find_all(xlfg,"*//LEXICON")
+lexi.m<-paste0(paste(lex.t,collapse = "\n"))
+lexi.m
+#xml_replace(lexi,lexi.m)
+#lexi<-lexi.m
+xml2::xml_set_text(lexi,lexi.m)
+return(xlfg)
+}
+#xml_find_all(xlfg,"*//LEXICON")
+#write_xml(xlfg,"../xlfg/lfg/frisk/frr.xlfg")
+## wks.
+getwd()
+frr.t<-readLines("frr_wiki.txt")
+frr<-frr.t[frr.t!=""]
+length(frr)
+head(frr,30)
+frr<-unique(frr)
+
+# tdf<-lapply(articles$text,function(x){
+#   s<-strsplit(x,"[ .?!,:;()\n=]")
+#   s<-unlist(s)
+# })
+# tdft<-unlist(tdf)
+# tdft<-tdft[!is.na(tdft)]
+library(quanteda)
+tokens<-tokens(articles$text,what="word",remove_numbers = T,remove_punct = T,remove_symbols = T,remove_separators = T,remove_twitter = T)
+all.p.tok.5<-tokens_ngrams(tokens,5,concatenator = " ")
+all.p.tok.4<-tokens_ngrams(tokens,4,concatenator = " ")
+all.p.tok.3<-tokens_ngrams(tokens,3,concatenator = " ")
+tlex<-tdfd.p$frr[!is.na(tdfd.p$lex)]
+length(tlex)
+tlex
+
+tok_l<-function(x) length(x)
+
+###############################
+x<-3
+t.l.x<-lapply(3:6, function(x){
+all.p.tok.x<-tokens_ngrams(tokens,x,concatenator = " ")
+  l<-tok_l(all.p.tok.x)
+m.l.5<-t.l.5>=x
+print(sum(m.l.5))
+all.p.tok.n.l<-all.p.tok.x[m.l.5]
+#all.p.tok.n.l[2]
+n51<-unlist(all.p.tok.n.l)
+
+n51<-unique(n51)
+n51
+print(length(n51))
+print(head(n51))
+length(tlex)
+print(head(tlex))
+l<-n51[1]
+  l
+n510<-lapply(n51,function(l) {
+  s<-strsplit(unlist(l)," ")
+  s<-unlist(s)
+  s<-tolower(s)
+  s
+  m<-s%in%tlex
+  tlex
+ # r<-n51[m]
+ # ir<-n51[!m]
+  print(sum(m))
+  if(sum(m)<x) return(F) else return(T)
+})
+n511<-n51[unlist(n510)]
+print(length(n510))
+print(head(n510))
+  return(n511)
+})
+head(t.l.x[[1]])
+tlx1<-unlist(t.l.x)
+tlx1<-t.l.x[!is.na(t.l.x)]
+head(tlx1,30)
+#length(lex.t)
+#lex.t
+#length(unique(tokens))
+#tu<-unique(tokens)
+#tu<-unique(unlist(tokens))
+#tu
+
+#tu
+#tu0<-!tu%in%tlex
+#sum(tu0)
+#tu0<-tu[tu0]
+#tu0
+xlfg<-get.lfg()
+sent<-xml_find_all(xlfg,"*//SENTENCES")
+sent
+length(unlist(tlx1))
+length(sent)
+cdata<-"[CDATA[sample sentence]]"
+#s<-test
+s<-cdata
+ss<-xml_find_all(sent,"SENTENCE")
+# for(k in 1:length(n51)){
+#   #s<-n51[k]
+#   print(s)
+# ##  s<-paste0("<![CDATA[",s,"]]>")
+  
+#   #xml_add_child(sent,"SENTENCE",xml_cdata(s)) %>% xml_set_attr("GRAMMATICAL","1")
+#  # xml_add_child(sent,"SENTENCE",xml_cdata("![CDATA[d/>]]")) %>% xml_set_attr("GRAMMATICAL","1")
+# #xml_add_child(sent,"SENTENCE",xml_cdata(as.character(sprintf("![CDATA[%s]]",sx))))
+# xml_add_sibling(ss,xml_cdata(as.character(cdata)))
+  
+#   #xml_add_sibling(sent,xml_cdata(s))
+#   }
+#   xml_set_attr(sent,"GRAMMATICAL","1")
+
+as.character(sent)
+tlx1<-unlist(t.l.x)
+length(tlx1)
+sx<-"samplesentenceyy"
+ss<-xml_find_all(sent,"SENTENCE")
+ss
+#xml<-lapply(tlx1,function(sx){
+doc <- xml_new_root("parent")
+#doc<-sent
+sent
+
+s4<-xml_add_child(doc, "SENTENCES")
+#s4<-xml_find_all(doc,"*//SENTENCES")
+s4
+for(k in 1:length(tlx1)){
+s1<-xml_add_child(s4, "SENTENCE")
+
+  #s<-n51[k]
+  sx<-tlx1[k]
+  print(sx)
+#  sx<-paste0("![CDATA[",x,"]]")
+ # cdata<-sprintf("![CDATA[%s]]",sx)
+#text<-"if (a < b) ..."
+#sent <- xml2::xml_add_child(nodes, "sent")
+#xml2::xml_add_child(sent, xml2::xml_cdata(text))
+#text<-"![CDATA[if (a < b > c> d) ...]]"
+text<-sprintf("![CDATA[%s]]",sx)
+  text<-sx
+  print(text)
+  if(length(text)>1) return(NULL)
+xml_add_child(s1, xml_cdata(text))
+#s3 <- xml2::xml_add_child(sent, "SENTENCE")
+#print(ss)
+#ss  
+#xml2::xml_add_child(s3, xml2::xml_cdata(as.character(text)))
+
+#xml_add_child(ss,"SENTENCE",xml_cdata(as.character(sprintf("![CDATA[%s]]",sx))))
+  
+ 
+}
+ss
+doc
+
+cat(as.character(doc))
+xml_ns_strip(doc)
+parent<-xml_find_all(doc,"parent")
+s5<-xml_find_all(doc,"SENTENCES")
+cat(as.character(s5))
+sent
+?xml_replace
+xml_replace(sent,s5)
+s6<-xml_find_all(xlfg,"*//SENTENCES")
+cat(as.character(s6))
+  xml_set_attr(sent,"GRAMMATICAL","1")
+#?xml_set_attr
+write_xml(xlfg,"../xlfg/lfg/frisk/frr.xlfg")
+#?xml_cdata
+x <- xml_new_root("root")
+xml_add_child(x,"s")
+s1<-xml_find_all(x,"s")
+s1
+sx<-"samplesentence"
+#xml_add_sibling(s1,xml_cdata("![CDATA[d/>]]"))
+xml_add_sibling(s1,xml_cdata(as.character(sprintf("![CDATA[%s]]",sx))))
+as.character(x)
+xml_add_child(s1,"s2",xml_cdata(as.character(sprintf("<![CDATA[%s]]>",sx))))
+as.character(x)
+
+doc<-get.lfg()
+nodes <- xml2::xml_find_all(doc, "*//SENTENCES")
+length(nodes)
+nodes
+for (i in seq_along(nodes)) {
+  xml2::xml_add_child(nodes[[i]], "SENTENCE",xml2::xml_cdata("if (a < b) ..."))
+}
+as.character(nodes)
+text<-"![CDATA[if (a < b > c> d) ...]]"
+s3 <- xml2::xml_add_child(nodes, "sent")
+#s3
+xml2::xml_add_child(s3, xml2::xml_cdata(text))
+as.character(nodes)
+s3 <- xml2::xml_add_child(nodes, "sent")
+xml2::xml_add_child(s3, xml2::xml_cdata(text))
+
+cat(as.character(nodes))
+xml2::write_xml(doc, "output.xml")
+
+library(xml2)
+
+doc <- xml_new_root("parent")
+doc<-sent
+sent
+s1<-xml_add_child(doc, "SENTENCE")
+xml_add_child(s1, xml_cdata(text))
+
+cat(as.character(doc))
+cat(as.character(sent))
