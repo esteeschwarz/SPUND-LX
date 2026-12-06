@@ -63,6 +63,7 @@ lex<-lapply(range,function(x){
   lemma<-tdfd.p$de[x]
   token<-gsub("[^a-zA-ZäöüÄÖÜß]","_",token)
   lemma<-gsub("[^a-zA-ZäöüÄÖÜß]","_",lemma)
+  if (lemma=="in") lemma<-"in_"
   #grepl("[^a-zA-ZäöüÄÖÜß]","äußerlich")
   m<-grepl("[^a-zA-ZäöüÄÖÜß]",token)
  # if(sum(m)>0) return(c(lex=NA))
