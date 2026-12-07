@@ -170,3 +170,16 @@ was wären analogien zu 1920? how did world look like russia 1910-30 concerning 
 - hegemony - counterhegemony
 - western proletariat accustomed capitalist (western bourgeoise) though enemy
 - organic vs. traditional intelligentsia
+
+# 17503.
+## bakhtin, rabelais and his world (1965)
+
+|novel                                |epic                                                                    |
+|:------------------------------------|:-----------------------------------------------------------------------|
+|becoming                             |stability                                                               |
+|multilingualism                      |monolingualism                                                          |
+|personal experience                  |collective/national memory;distance from the present/contemporary world |
+|horizontal                           |vertical                                                                |
+|engagement with contemporary reality |absolute past                                                           |
+|self-criticism                       |absolute positivity that precludes any problematization                 |
+|parody; humor                        |seriousness                                                             |
