@@ -204,7 +204,8 @@ print(du)
 
 library(kableExtra)
 #du
-#k<-1
+k
+k<-5
 for(k in 1:length(du)){
   p<-du[k]
   p
@@ -218,21 +219,34 @@ for(k in 1:length(du)){
   #m4<-p==bibdf$NOTE)
   m4<-p==bibdf$NOTE
   p
+  sum(m4,na.rm=T)
   ### 17442.cite: if one citation applies for different pdfs (chapters of a cited book)
   ### general: !important! > search for pdf title in zotero bib "extra" field
   if(sum(m4,na.rm=T)==0)
-    m4<-grepl(p,bibdf$NOTE)
+    m5<-stri_detect(bibdf$NOTE,fixed=p)
+ stri_detect(bibdf$NOTE,fixed=p)
+#stri_detect(bibdf$NOTE,fixed= "How_to_do_Linguistics_with_R._Data_exploration_and..._----_(1.pdf")
+#stri_detect(bibdf$NOTE,fixed=    "How_to_do_Linguistics_with_R._Data_exploration_and..._----_(1.pdf")
+  #  m4<-grepl(p,bibdf$NOTE)
   ### debug:
   p
+  du
+  k
+  bibdf$NOTE
 #  grepl("Linguistics",bibdf$NOTE) #T
-  m5<-stri_detect(bibdf$NOTE,fixed=p)
- # stri_match(bibdf$NOTE,regex=p,mode = "all")
+   #stri_match(bibdf$NOTE,regex=p,mode = "all")
   #stri_match()
   #########################
  # which(m5)
   #sum(m4,na.rm = T)
   m5[is.na(m5)]<-F
-  m4<-m5
+  ifelse(sum(m4)>sum(m5),c<-bibdf$BIBTEXKEY[which(m4)],
+  c<-bibdf$BIBTEXKEY[which(m5)])
+  
+    #m4<-m5
+  m5
+  sum(m4,na.rm=T)
+  
 #  m4<-m4[!is.na(m4)]
   #length(m4)
   #sum(m4)
@@ -241,7 +255,8 @@ for(k in 1:length(du)){
   #length(bibdf$NOTE[m4])
   #bibdf$NOTE[which(m4)]
   #cat(bibdf$NOTE[which(m4)],"\n")
-  c<-bibdf$BIBTEXKEY[which(m5)]
+  sum(m4)
+  #c<-bibdf$BIBTEXKEY[which(m4)]
   c<-c[!is.na(c)]
   #c
   #cat("c:",c,"\n")
