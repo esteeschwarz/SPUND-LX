@@ -203,9 +203,9 @@ print(du)
 
 
 library(kableExtra)
-#du
+du
 #k
-k<-5
+k<-1
 for(k in 1:length(du)){
   p<-du[k]
   p
@@ -240,13 +240,16 @@ for(k in 1:length(du)){
  # which(m5)
   #sum(m4,na.rm = T)
   m5[is.na(m5)]<-F
-  ifelse(sum(m4)>sum(m5),c<-bibdf$BIBTEXKEY[which(m4)],
-  c<-bibdf$BIBTEXKEY[which(m5)])
+  cd<-NULL
+  ifelse(sum(m4,na.rm=T)>sum(m5,na.rm=T),cd<-bibdf$BIBTEXKEY[which(m4)],
+  cd<-bibdf$BIBTEXKEY[which(m5)])
   
     #m4<-m5
   m5
+  m4
   sum(m4,na.rm=T)
-  
+  cd
+  p
 #  m4<-m4[!is.na(m4)]
   #length(m4)
   #sum(m4)
@@ -257,27 +260,32 @@ for(k in 1:length(du)){
   #cat(bibdf$NOTE[which(m4)],"\n")
   sum(m4)
   #c<-bibdf$BIBTEXKEY[which(m4)]
-  c<-c[!is.na(c)]
   #c
   #cat("c:",c,"\n")
   page<-gsub("[\r\n ] ","",kdf$spage[m3])
+  page
   if(length(m3)>0){
     # that was the pudels kern! only greps latin, so no russian annotation!
     if(sum(grepl("[a-zא–תа-ц]",kdf$notes[m3]))>0){
   df<-data.frame(page=paste0("",page,""),title=kdf$title[m3],note=kdf$notes[m3],comment=kdf$comment[m3])
   dup<-duplicated(df$note)
   df<-df[!dup,]
+  if(length(cd)>0)
+    cd<-cd[!is.na(cd)]
+  
+  
   if(sum(m4,na.rm=T)==0){
+
     m5<-grep("#cite",df$comment)
-    c<-gsub(".*#cite_(.+)__.*","\\1",df$comment[m5])
-    c<-unique(c)
+    cd<-gsub(".*#cite_(.+)__.*","\\1",df$comment[m5])
+    cd<-unique(cd)
     # print("c m40")
     # print(c)
   }
 # df$comment<-linebreak(df$comment)
 ldf<-as.character(length(df$note))
 cat(paste0("\n#### (",ldf,") annotations: ",p,"\n"))
-cat(paste0("\npaper: @",c,"\n"))
+cat(paste0("\npaper: @",cd,"\n"))
 
 # if (knitr::is_html_output()) {
 cat(knitr::kable(df,row.names = F,booktabs = F, format="html",escape=F) %>% 
