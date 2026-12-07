@@ -204,7 +204,7 @@ print(du)
 
 library(kableExtra)
 #du
-k
+#k
 k<-5
 for(k in 1:length(du)){
   p<-du[k]
@@ -222,7 +222,7 @@ for(k in 1:length(du)){
   sum(m4,na.rm=T)
   ### 17442.cite: if one citation applies for different pdfs (chapters of a cited book)
   ### general: !important! > search for pdf title in zotero bib "extra" field
-  if(sum(m4,na.rm=T)==0)
+  #if(sum(m4,na.rm=T)==0)
     m5<-stri_detect(bibdf$NOTE,fixed=p)
  stri_detect(bibdf$NOTE,fixed=p)
 #stri_detect(bibdf$NOTE,fixed= "How_to_do_Linguistics_with_R._Data_exploration_and..._----_(1.pdf")
@@ -231,7 +231,7 @@ for(k in 1:length(du)){
   ### debug:
   p
   du
-  k
+  #k
   bibdf$NOTE
 #  grepl("Linguistics",bibdf$NOTE) #T
    #stri_match(bibdf$NOTE,regex=p,mode = "all")
