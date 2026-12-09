@@ -217,7 +217,10 @@ align-items: start;
 /* Assign sections to columns */
 
 #preliminary,
-#questions-hypotheses {
+#questions-hypotheses,
+#c1,
+#model-explanations,
+#methods-data {
    
 
   grid-column: 1;
@@ -229,15 +232,16 @@ align-items: start;
 #p2,
 #p3,
 #p4,
+#c2-corpus-stats,
+#c3-regression-simple-model,
 #fig3 {
   grid-column: 2;
 }
 
-#methods-data,
+#discussion-limitations,
 #fig1,
 #results,
-#c1,
-#c2 {
+#c4-regression-random-effects-model {
   grid-column: 3;
 }
 .column-3 { grid-column: 3; }
@@ -323,21 +327,23 @@ section.level1.bw {
     height: fit-content;
 }
 section.level1.bw > p {
-  color: white;
+  color: black;
       font-family: monospace;
+    background-color: lightgrey;
 
 }
 
 section.level1.bw > pre {
     border: 3px solid #5c8a2f;
-    background-color: blue;
+    /* background-color: blue; */
+    /* background-color: lightgrey; */
     padding: 5mm;
     box-sizing: border-box;
     font-size: 24pt;
     line-height: 1.2;
     font-family: monospace;
     /* border-radius: 5px; */
-    color: white;
+    /* color: black; */
     width: fit-content;
     height: fit-content;
 }
@@ -353,12 +359,15 @@ code {
   color: unset();
 }
 pre code {
-  color: greenyellow;
+  /* color: greenyellow; */
+  color: black;
   font-size: 1
 }
 section.level1.bws, section.level1.bws > pre, section.level1.bws.cell.cell-output.pre {
     border: 3px solid #5c8a2f;
-    background-color: blue;
+    /* background-color: blue; */
+    background-color: lightgrey;
+    
     /* padding: 10mm; */
     box-sizing: border-box;
     font-size: 18pt;
@@ -366,8 +375,8 @@ section.level1.bws, section.level1.bws > pre, section.level1.bws.cell.cell-outpu
     /* font-family: monospace; */
     border-radius: 5px;
     /* color: white; */
-    width: fit-content;
-    margin: auto;
+    /*width: fit-content;
+    margin: auto;*/
 }
 section.level1.bw > h1 {
     background: #e6e6a8;
