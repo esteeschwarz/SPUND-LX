@@ -20,7 +20,7 @@ format:
   #   browser: chrome
 execute:
   echo: false
-warnings: false
+  warning: false
 ---
 ::: {#logo}
 ![](fu-logo-250616-RGB-s.svg)
@@ -48,12 +48,23 @@ load("../drafts/plist2.RData")
 ```{r background-script, echo=FALSE, results='asis'}
 script_lines <- readLines("../LLM-003.R")
 # load("../drafts/plist2.RData")
-
+sc<-paste0(script_lines,collapse=" ")
 cat("```r\n")
 s<-sample(1:length(script_lines),80)
+st<-list()
+st1<-stringi::stri_sub(sc,1,200)
+cat(st1)
+for(k in 1:80) {
+  as<-k*200
+  ae<-k*200+200
+  a<-stringi::stri_sub(sc,as,ae)
 # s<-1:100
-# cat(paste(s," - ",script_lines[s], collapse = "\n"))
-cat(paste(script_lines[s], collapse = "\n"))
+#s<-sample(1:length(cs),200)
+
+#cat(paste(s," - ",rep(cs[s], collapse = "\n"))
+#cat(paste(script_lines[s], collapse = "\n"))
+cat(a,"\n")
+}
 cat("\n```")
 ```
 

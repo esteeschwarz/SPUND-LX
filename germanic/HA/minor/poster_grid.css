@@ -6,21 +6,35 @@
 @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
 
 :root {
-  --col1: 270mm;
+  /* --col1: 270mm;
   --col2: 250mm;
-  --col3: 270mm;
+  --col3: 270mm; */
   /* --col1: 30%;
   --col2: 20%;
   --col3: 30%; */
   --poster-width: 841mm;
   --poster-height: 1184mm;
   --header-height: 65mm;
-  --gap: 24.5mm;
+  --gap-h: 24.5mm;
+  --gap-v: 23.8mm;
   --bodyTop: 65mm;
 
-  
+  --col1: calc((var(--poster-width) - 2 * var(--gap-h) - 8px) / 3);
+  --col2: var(--col1);
+  --col3: var(--col1);
 }
 
+.column-2,
+.column-3 {
+  margin-left: var(--gap-h);
+}
+.column-1, .column-2, .column-3 {
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--gap-v);
+  align-items: stretch;
+  flex-shrink: 0;
+}
 /* ========================= */
 /* BASE */
 /* ========================= */
@@ -84,6 +98,7 @@ body {
   padding: 20px; */
   padding-left: 5mm;
   font-size: 23pt;
+
 }
 #references > h1 {
   padding-left: 0mm;
@@ -91,6 +106,7 @@ body {
 .column-3 > #refs {
   /* margin-top: auto; */
   align-self: end;
+  z-index:20;
 }
 .quarto-title-block {
     position: absolute;
@@ -153,10 +169,10 @@ body {
 }
 
 /* spacing between columns via margins instead of gap */
-.column-2,
+/* .column-2,
 .column-3 {
   margin-left: var(--gap);
-}
+} */
 
 /* make sure columns come first even if Quarto inserts something earlier */
 .column-1 { order: -3; }
@@ -167,7 +183,7 @@ body {
 .column-1, .column-2, .column-3 {
   display: flex;
   flex-direction: column;
-  gap: var(--gap);
+  /* gap: var(--gap); */
   align-items: stretch;
   flex-shrink: 0;  /* don't let columns compress */
   flex-flow:column;
