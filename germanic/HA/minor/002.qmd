@@ -54,9 +54,10 @@ s<-sample(1:length(script_lines),80)
 st<-list()
 st1<-stringi::stri_sub(sc,1,200)
 cat(st1)
-for(k in 1:80) {
-  as<-k*200
-  ae<-k*200+200
+
+for(k in s) {
+  as<-k
+  ae<-k+200
   a<-stringi::stri_sub(sc,as,ae)
 # s<-1:100
 #s<-sample(1:length(cs),200)
