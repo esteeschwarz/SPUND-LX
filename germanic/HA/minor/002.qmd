@@ -20,6 +20,7 @@ format:
   #   browser: chrome
 execute:
   echo: false
+warnings: false
 ---
 ::: {#logo}
 ![](fu-logo-250616-RGB-s.svg)
@@ -65,29 +66,53 @@ prompt<-plist$ptx
 # prompt<-paste0("C1: ",paste(prompt,collapse = "\n"))
 prompt<-paste0("",paste(prompt,collapse = "\n"))
 
+#knitr::kable(plist$sdf)
+# print(summary(plist$lme$lm1))
+# anova(plist$lme$lm1)
+s1<-summary(plist$lme$lm1)
+s2<-summary(plist$lme$lm2)
+c1<-s1$coefficients
+c2<-s2$coefficients
+c2<-round(c2,2)
+c1<-round(c1,2)
+#c2
+#s2
 ```
 
 ::: {.column-1}
-# preliminary
+# preliminary {#b1}
 lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@ebert_progressive_1996)
 
 Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit. (@walker_t_2022)
 
-# questions / hypotheses
+# questions / hypotheses {#b2}
 
 - lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. 
 - Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue.
 
-# methods / data
+# methods / data {#b3}
 
 lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@bates_lme4_2015)
 Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@eberhard_frisian_2026)
 
+# c2: corpus stats {.ct #c2}
+<!-- ``` `r knitr::kable(plist$boxstat)` ``` -->
+```{r,eval=T}
+#| label: "boxstats"
+#| fig-cap: "statistics..."
+#| warning: false
+#| echo: false
+
+# knitr::kable(plist$sdf)
+knitr::kable(plist$boxstat)
+```
+
 # c1 {.bw}
 `r prompt`
 
-# discussion / limitations
-lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@eberhard_frisian_2026)
+# model explanations {#b4}
+We see in the model summaries that frequency increases are significant (p<0.001) when positing a random effect of lemma (model 1, cf. C4) with an estimate increase of mean frequency (pmw) per lemma by `r c1[3,1]` vs. the intercept (post=FALSE i.e. target[pre]). 
+
 
 :::
 
@@ -120,17 +145,6 @@ lb0<-plist$lb0
 lb1<-length(b1)
 ```
 
-# c2: corpus stats {.ct}
-<!-- ``` `r knitr::kable(plist$boxstat)` ``` -->
-```{r,eval=T}
-#| label: "boxstats"
-#| fig-cap: "statistics..."
-#| warning: false
-#| echo: false
-
-# knitr::kable(plist$sdf)
-knitr::kable(plist$boxstat)
-```
 
 ```{r,eval=F}
 #| fig-cap: "model vocab density"
@@ -142,7 +156,7 @@ knitr::kable(plist$boxstat)
 plist$gplot
 ```
 
-# c3: regression simple model {.bws}
+# c3: regression simple model {.bws #c3}
 
 ```{r,eval=T,warning=F} 
 #knitr::kable(plist$sdf)
@@ -166,7 +180,7 @@ anova(plist$lme$lm2)
 :::
 
 ::: {.column-3}
-# results
+# results {#b5}
 Yet with simple descriptive stats comparing the raw frequencies of gpt-preferred lemmas in pre- and post-gemini onset we find that in the target corpus the occurences of these lemma increase, see @fig-boxplot01.
 
 The `r lb1` lemma where 1. the relative frequency of lemma in target=post is higher than in target=pre (n=`r lb0`) and 2. that frequency exceeds the mean relative frequency is displayed in @fig-barplot.
@@ -174,28 +188,24 @@ The `r lb1` lemma where 1. the relative frequency of lemma in target=post is hig
 We observe significant frequency increases using a linear regression model (@bates_lme4_2015), cf. C3/C4, which tested the hypothesis.
 
 
-# c4: regression random effects model {.bws}
+# c4: regression random effects model {.bws #c4}
 
 ```{r,eval=T,warning=F,message=F} 
 #knitr::kable(plist$sdf)
 print(summary(plist$lme$lm1))
 anova(plist$lme$lm1)
-s1<-summary(plist$lme$lm1)
-s2<-summary(plist$lme$lm2)
-c1<-s1$coefficients
-c2<-s2$coefficients
-c2<-round(c2,2)
-c1<-round(c1,2)
+# s1<-summary(plist$lme$lm1)
+# s2<-summary(plist$lme$lm2)
+# c1<-s1$coefficients
+# c2<-s2$coefficients
+# c2<-round(c2,2)
+# c1<-round(c1,2)
 #c2
 #s2
 ```
 
-# model explanations
-We see in the model summaries that frequency increases are significant (p<0.001) when positing a random effect of lemma (model 1, cf. C4) with an estimate increase of mean frequency (pmw) per lemma by `r c1[3,1]` vs. the intercept (post=FALSE i.e. target[pre]). 
-
-In model 2, cf. C3 (simple model without lemma effect) we observe an estimate increase of mean frequency (pmw) of post=TRUE by `r c2[2,1]` vs. the intercept.
-
-In both models `gp` (independent var of above mentioned gpt score: higher score > more model typical lemma) has been included as fixed effect, but vcvs. without random lemma effect that predictor lets the model naturally collapse (p<10E-16).
+# discussion / limitations {#b6}
+lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@eberhard_frisian_2026)
 
 :::{#refs}
 # references
