@@ -1,0 +1,62 @@
+ik pr[PRED:'ich',@1s]
+du pr[PRED:'ich',@2s]
+hi pr[PRED:'ich',@3ms]
+jü pr[PRED:'ich',@3fs]
+hat pr[PRED:'ich',@3ns]
+
+wat pr[PRED:'PR.dual',@1f] 
+at pr[PRED:'PR.dual',@2d]
+jat pr[PRED:'PR.dual',@3d]
+
+wü pr[PRED:'wir',@1p]
+i pr[PRED:'ihr',@2p]
+ja pr[PRED:'sie',@3p]
+
+min pr[PRED:'mein',@1s]
+din pr[PRED:'dein',@2s]
+sin pr[PRED:'sein',@3ms]
+höör pr[PRED:'ihr',@3fs]
+sin pr[PRED:'sein',@3ns]
+unk pr[PRED:'POSS.dual',@d1]
+junk pr[PRED:'POSS.dual',@d2]
+jaar pr[PRED:'POSS.dual',@d3]
+üüs pr[PRED:'unser',@1p]
+juu pr[PRED:'euer',@2p]
+jaar pr[PRED:'ihr',@3p]
+
+
+se v[PRED:'sagen<SUBJ.agens,OBJ.patiens>', TENSE:present, @1s,@1p,@2p,@3p]
+sjochst v[PRED:sagen'<SUBJ.agens,OBJ.patiens>', TENSE:present,@2s]
+sjocht v[PRED:sagen'<SUBJ.agens,OBJ.patiens>', TENSE:present,@3s]
+saag v[PRED:sagen'<SUBJ.agens,OBJ.patiens>', TENSE:prät]
+sen v[PRED:sagen'<SUBJ.agens,OBJ.patiens>', TENSE:part_II]
+
+maaket v[PRED:'machen<SUBJ.agens,OBJ.patiens>', TENSE:present, @1s,@1p,@2p,@3p]
+makest v[PRED:'machen<SUBJ.agens,OBJ.patiens>', TENSE:present,@2s]
+makelt v[PRED:'machen<SUBJ.agens,OBJ.patiens>', TENSE:present,@3s]
+makelt v[PRED:'machen<SUBJ.agens,OBJ.patiens>', TENSE:prät]
+makelt v[PRED:'machen<SUBJ.agens,OBJ.patiens>', TENSE:part_II]
+
+
+wensli v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:present, @1s,@1p,@2p,@3p]
+wenselst v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:present,@2s]
+wenselt v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:present,@3s]
+wenselt v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:prät]
+wenselt v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:part_II]
+
+fortel v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:present, @1s,@1p,@2p,@3p]
+forteslt v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:present,@2s]
+fortelt v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:present,@3s]
+fortelt v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:prät]
+fortelt v[PRED:'erzählen'<SUBJ.agens,OBJ.patiens>', TENSE:part_II]
+
+mi 'mich' @1s
+di 'dich' @2s
+höm 'sich' @3mp
+höör 'sich' @3fp
+höm 'sich' @3p
+
+üüs 'uns' @1p
+juu 'euch' @2p
+jam 'sich' @3p
+

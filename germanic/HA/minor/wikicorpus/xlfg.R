@@ -35,6 +35,7 @@ colnames(tdfd.c)[1]<-"frr"
 write.csv2(tdfd.c,"tokenDF.csv")
 }
 ###############################################
+get.lex<-function(){
 read.csv2("tokenDF_translated_pos.csv")->tdfd.p
 tdfd.s<-tdfd.p[!is.na(tdfd.p$pos),]
 lsa<-c(
@@ -79,10 +80,32 @@ tdfd.p$lex<-lex
 lex.t<-lex[!is.na(lex)]
 length(lex.t)
 lex.t
+lex.add<-readLines("../xlfg/lfg//frisk/lex-add.txt")
+#l0<-unlist(l0)
+l1<-lapply(lex.add,function(x){
+  st<-strsplit(x," ")[[1]][1]
+#  if(is.na(st))
+ #   st<-F
+})
+  l1<-unlist(l1)
+  l1[is.na(l1)]<-F
+  print(l1)
+l0<-lapply(lex.t,function(x){
+  s<-strsplit(x," ")[[1]][1]
+  m<-s%in%l1
+  print(m)
+})
+  l0<-unlist(l0)
+lex.t<-lex.t[!l0]
+lex.t<-c(lex.t,lex.add)
+  lex.t<-lex.t[order(lex.t)]
+
 writeLines(lex.t,"../xlfg/lfg//frisk/frr_lexicon.txt")
 #xlfg<-readLines("../xlfg/lfg/english-sample_m.xlfg")
-
+return(lex.t)
+}
 ####################
+lex.t<-get.lex()
 get.lfg<-function(){
 library(xml2)
 xlfg<-read_xml("../xlfg/lfg/frisk/template6.xlfg")
@@ -340,4 +363,4 @@ s1<-xml_add_child(doc, "SENTENCE")
 xml_add_child(s1, xml_cdata(text))
 
 cat(as.character(doc))
-cat(as.character(sent))
+  cat(as.character(sent))

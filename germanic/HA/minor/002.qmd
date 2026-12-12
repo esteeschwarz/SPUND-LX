@@ -132,14 +132,14 @@ We see in the model summaries that frequency increases are significant (p<0.001)
 
 # p2
 ```{r}
-#| fig-cap: "descriptive stats plot"
-#| label: "fig-boxplot01"
+#| fig-cap: "areal overview"
+#| label: "fig-area1"
 #| echo: FALSE
 #| warning: FALSE
 
 
-#knitr::include_graphics("../../../q/germanic/001/gemini_files/figure-html/fig-boxplot01-1.png")
-plist$boxdesc2 #TODO
+knitr::include_graphics("https://de.wikipedia.org/wiki/Nordfriesische_Sprache#/media/Datei:NordfriesischeDialekte.png")
+#plist$boxdesc2 #TODO
 ```
 
 # p3
