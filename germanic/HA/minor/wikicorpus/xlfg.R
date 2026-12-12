@@ -35,7 +35,7 @@ colnames(tdfd.c)[1]<-"frr"
 write.csv2(tdfd.c,"tokenDF.csv")
 }
 ###############################################
-get.lex<-function(){
+get.lex<-function(add=F){
 read.csv2("tokenDF_translated_pos.csv")->tdfd.p
 tdfd.s<-tdfd.p[!is.na(tdfd.p$pos),]
 lsa<-c(
@@ -97,7 +97,8 @@ l0<-lapply(lex.t,function(x){
 })
   l0<-unlist(l0)
 lex.t<-lex.t[!l0]
-lex.t<-c(lex.t,lex.add)
+if(add)
+  lex.t<-c(lex.t,lex.add)
   lex.t<-lex.t[order(lex.t)]
 
 writeLines(lex.t,"../xlfg/lfg//frisk/frr_lexicon.txt")
@@ -105,7 +106,7 @@ writeLines(lex.t,"../xlfg/lfg//frisk/frr_lexicon.txt")
 return(lex.t)
 }
 ####################
-lex.t<-get.lex()
+lex.t<-get.lex(F)
 get.lfg<-function(){
 library(xml2)
 xlfg<-read_xml("../xlfg/lfg/frisk/template6.xlfg")
@@ -364,3 +365,5 @@ xml_add_child(s1, xml_cdata(text))
 
 cat(as.character(doc))
   cat(as.character(sent))
+
+system("Rscript xlfg_lint.R ../xlfg/lfg/frisk/frr_lexicon.txt")

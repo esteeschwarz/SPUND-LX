@@ -1,0 +1,1 @@
+Rscript xlfg_lint.R lfg/frisk/frr_lexicon.txt
