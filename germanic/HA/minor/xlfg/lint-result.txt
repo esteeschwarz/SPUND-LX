@@ -1,0 +1,75 @@
+ERROR 28    syntax        expected '[', found ':'
+ERROR 30    syntax        expected a category, found ':'
+ERROR 155   bad-gf        lewe [v]: unknown grammatical function 'POBJ'
+ERROR 156   bad-gf        lewest [v]: unknown grammatical function 'POBJ'
+ERROR 157   bad-gf        lewet [v]: unknown grammatical function 'POBJ'
+WARN  20    cat-gloss     bi_t [cn]: noun has lowercase German gloss 'beim'; should it be prep?
+WARN  35    number        dialen [cn]: 'Dialekte' looks like the plural of 'Dialekt' but is marked @s
+WARN  42    number        distrikten [cn]: 'Bezirke' looks like the plural of 'Bezirk' but is marked @s
+WARN  52    frame         es [v]: 'ist' takes no direct object, but frame has OBJ
+WARN  55    cat-conflict  gloss 'von' has several categories: faan/prep (l.55), fan/prep (l.58), foon/prep (l.68), von/cn (l.290)
+WARN  56    cat-conflict  gloss 'vom' has several categories: faan_t/prep (l.56), fan_t/cn (l.59)
+WARN  59    cat-gloss     fan_t [cn]: noun has lowercase German gloss 'vom'; should it be prep?
+WARN  75    dup-entry     repeated form + category: fortelt v
+WARN  76    dup-entry     repeated form + category: fortelt v
+WARN  85    number        gemeenen [cn]: 'Gemeinden' looks like the plural of 'Gemeinde' but is marked @s
+WARN  92    frame         gunge [v]: 'gehen' takes no direct object, but frame has OBJ
+WARN  97    cat-conflict  gloss 'ihr' has several categories: har/pr (l.97), höör/pr (l.109), i/pr (l.112), iir/cn (l.114), jaar/pr (l.120), jo/pr (l.127)
+WARN  105   dup-entry     repeated form + category: höm pr
+WARN  110   dup-entry     repeated form + category: höör pr
+WARN  111   number        hüsem [cn]: 'Häuser' looks like the plural of 'Haus' but is marked @s
+WARN  114   cat-gloss     iir [cn]: noun has lowercase German gloss 'ihr'; should it be pr/det?
+WARN  121   dup-entry     repeated form + category: jaar pr
+WARN  130   number        juaren [cn]: 'Jahre' looks like the plural of 'Jahr' but is marked @s
+WARN  134   dup-entry     repeated form + category: juu pr
+WARN  138   cat-gloss     ken [cn]: noun has lowercase German gloss 'kein'; should it be det?
+WARN  139   cat-gloss     kirew [v]: capitalised (noun-like) gloss 'Kirche'
+WARN  141   frame         komt [v]: 'kommt' takes no direct object, but frame has OBJ
+WARN  143   number        komuunen [cn]: 'Kommunen' looks like the plural of 'Kommune' but is marked @s
+WARN  147   frame         kumt [v]: 'kommt' takes no direct object, but frame has OBJ
+WARN  149   number        kwelen [cn]: 'Quellen' looks like the plural of 'Quelle' but is marked @s
+WARN  151   frame         leet [v]: 'liegt' takes no direct object, but frame has OBJ
+WARN  161   frame         luki [v]: 'schauen' takes no direct object, but frame has OBJ
+WARN  163   number        lunen [cn]: 'Länder' looks like the plural of 'Land' but is marked @s
+WARN  167   number        lunkreiser [cn]: 'Landkreise' looks like the plural of 'Landkreis' but is marked @s
+WARN  169   cat-gloss     ma [cn]: noun has lowercase German gloss 'mit'; should it be prep?
+WARN  173   dup-entry     repeated form + category: maaket v
+WARN  174   dup-entry     repeated form + category: maaket v
+WARN  178   number        manschne [cn]: 'Menschen' looks like the plural of 'Mensch' but is marked @s
+WARN  180   number        mensken [cn]: 'Menschen' looks like the plural of 'Mensch' but is marked @s
+WARN  187   gloss         n [prep]: trailing '_' in 'in_'
+WARN  187   cat-conflict  gloss 'in_' has several categories: n/prep (l.187), ön/prep (l.198), önj/prep (l.201), önjt/cn (l.202), uun/prep (l.285)
+WARN  198   gloss         ön [prep]: trailing '_' in 'in_'
+WARN  201   gloss         önj [prep]: trailing '_' in 'in_'
+WARN  202   gloss         önjt [cn]: trailing '_' in 'in_'
+WARN  202   cat-gloss     önjt [cn]: noun has lowercase German gloss 'in_'; should it be prep?
+WARN  212   number        prowinsen [cn]: 'Provinzen' looks like the plural of 'Provinz' but is marked @s
+WARN  214   number        regiuunen [cn]: 'Regionen' looks like the plural of 'Region' but is marked @s
+WARN  218   frame         san [v]: 'sein' takes no direct object, but frame has OBJ
+WARN  218   cat-conflict  gloss 'sein' has several categories: san/v (l.218), sin/pr (l.221), sin/pr (l.222)
+WARN  222   dup-entry     repeated form + category: sin pr
+WARN  228   number        sköölen [cn]: 'Schulen' looks like the plural of 'Schule' but is marked @s
+WARN  237   cat-gloss     sodenang [cn]: noun has lowercase German gloss 'sogenannt'; should it be adj?
+WARN  242   number        spriaken [cn]: 'Sprachen' looks like the plural of 'Sprache' but is marked @s
+WARN  247   number        stääden [cn]: 'Städte' looks like the plural of 'Stadt' but is marked @s
+WARN  250   number        steeden [cn]: 'Städte' looks like the plural of 'Stadt' but is marked @s
+WARN  252   number        stooten [cn]: 'Staaten' looks like the plural of 'Staat' but is marked @s
+WARN  253   frame         störwen [v]: 'sterben' takes no direct object, but frame has OBJ
+WARN  256   number        struumer [cn]: 'Ströme' looks like the plural of 'Strom' but is marked @s
+WARN  262   cat-conflict  gloss 'zu' has several categories: t/prep (l.262), tau/cn (l.263), tö/cn (l.266), tu/prep (l.268), z/prep (l.312)
+WARN  263   cat-gloss     tau [cn]: noun has lowercase German gloss 'zu'; should it be prep?
+WARN  266   cat-gloss     tö [cn]: noun has lowercase German gloss 'zu'; should it be prep?
+WARN  269   cat-gloss     tu_t [cn]: noun has lowercase German gloss 'zum'; should it be prep?
+WARN  282   frame         ütjstürwen [v]: 'aussterben' takes no direct object, but frame has OBJ
+WARN  285   gloss         uun [prep]: trailing '_' in 'in_'
+WARN  289   dup-entry     repeated form + category: üüs pr
+WARN  290   cat-gloss     von [cn]: noun has lowercase German gloss 'von'; should it be prep?
+WARN  291   cat-gloss     waar [cn]: noun has lowercase German gloss 'war'; should it be v?
+WARN  292   frame         waast [v]: 'wächst' takes no direct object, but frame has OBJ
+WARN  298   cat-gloss     wene [cn]: noun has lowercase German gloss 'wenige'; should it be det/adj?
+WARN  301   dup-entry     repeated form + category: wenselt v
+WARN  302   dup-entry     repeated form + category: wenselt v
+WARN  308   frame         wurden [v]: 'wurden' takes no direct object, but frame has OBJ
+NOTE  4     number        55 v/cj/adj entries carry @s/@p; check that number is intended there
+
+312 readings: 5 errors, 67 warnings, 1 notes

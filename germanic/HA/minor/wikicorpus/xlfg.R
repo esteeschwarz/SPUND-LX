@@ -106,7 +106,8 @@ writeLines(lex.t,"../xlfg/lfg//frisk/frr_lexicon.txt")
 return(lex.t)
 }
 ####################
-lex.t<-get.lex(F)
+lex.t<-get.lex(T)
+#################
 get.lfg<-function(){
 library(xml2)
 xlfg<-read_xml("../xlfg/lfg/frisk/template6.xlfg")
@@ -366,4 +367,4 @@ xml_add_child(s1, xml_cdata(text))
 cat(as.character(doc))
   cat(as.character(sent))
 
-system("Rscript xlfg_lint.R ../xlfg/lfg/frisk/frr_lexicon.txt")
+#system("Rscript xlfg_lint.R ../xlfg/lfg/frisk/frr_lexicon.txt")

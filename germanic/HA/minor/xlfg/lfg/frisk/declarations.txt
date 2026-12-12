@@ -1,0 +1,30 @@
+                // Macros
+@s: number:sg;
+@p: number:pl;
+@f: gender:fem;
+@m: gender:masc;
+@mf: gender:masc|fem;
+@n: gender:neuter;
+@fs: @f, @s;
+@ms: @m, @s;
+@ns: @n,@s;
+@fp: @f, @p;
+@mp: @m, @p;
+@p1: PERSON:_1;
+@p2: PERSON:_2;
+@p3: PERSON:_3;
+@pd: number:_dual;
+@1d: @pd,@p1;
+@2d: @pd,@p2;
+@3d: @pd,@p3;
+@3fs: @p1,@fs;
+@3ms: @p3,@ms;
+@3ns: @p3,@ns;
+@p1s: @p1,@s;
+@p2p: @p2,@p;
+@p3p: @p3,@p;
+@p1p: @p1,@p;
+// Declared syntactic functions
+syntactic functions: SUBJ, OBJ, POBJ;
+
+start_symbol: S;                                                                    
