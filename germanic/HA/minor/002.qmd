@@ -1,6 +1,6 @@
 ---
-title: "Frisk in Context"
-subtitle: "sub template"
+title: "Friisk Grammar in Context"
+subtitle: "An essai to apply LFG core concepts to a frisian language corpus"
 author: "Stephan Schwarz – FU Berlin – 2026"
 bibliography: 
    - ../../../play/quarto/start/R.bib
@@ -132,7 +132,7 @@ vielfach wird um orts-, flurnamen geforscht und verwandschaften hergestellt:
 (cf. @munske_50_2001)
 
 # questions / tasks {#b2}
-im zuge der arbeit soll der ansatz einer friesischen grammatik, ausgehend von der theory der LFG (lexical functional grammar) erarbeitet werden, die es schlieszlich ermöglicht, dialektübergreifende (universelle) strukturen festzustellen und zu untersuchen.
+im zuge der arbeit soll der ansatz einer friesischen grammatik, ausgehend vom konzept der LFG (lexical functional grammar) erarbeitet werden, der es schlieszlich ermöglicht, dialektübergreifende (universelle) strukturen festzustellen und zu untersuchen.
 
 # methods / data {#b3}
 als basis zur erstellung der grammatik wurde ein corpus aus wikipedia artikeln (@wikipedia_nordfriisk_2026) automatisiert zusammengestellt. (@schwarz_corpus_2026)
