@@ -5,6 +5,7 @@ author: "Stephan Schwarz – FU Berlin – 2026"
 bibliography: 
    - ../../../play/quarto/start/R.bib
    - ../../../play/quarto/start/LXminor.bib
+   - LXminor.bib
 suppress-bibliography: false
 reference-location: document
 format:
@@ -18,9 +19,15 @@ format:
     # embed-resources: true
   # pdf:
   #   browser: chrome
+citeproc: false
+filters:
+  - quarto
+  - citeproc.lua
+  - citeurl.lua
 execute:
   echo: false
   warning: false
+
 ---
 ::: {#logo}
 ![](fu-logo-250616-RGB-s.svg)
@@ -132,13 +139,18 @@ We see in the model summaries that frequency increases are significant (p<0.001)
 
 # p2
 ```{r}
-#| fig-cap: "areal overview"
+#| fig-cap: "dialect areal overview, Q: @onno_gabriel_nordfriesische_2021"
 #| label: "fig-area1"
 #| echo: FALSE
 #| warning: FALSE
-
-
-knitr::include_graphics("https://de.wikipedia.org/wiki/Nordfriesische_Sprache#/media/Datei:NordfriesischeDialekte.png")
+#getwd()
+q<-"https://de.wikipedia.org/wiki/Nordfriesische_Sprache#/media/Datei:NordfriesischeDialekte.png"
+d<-"https://upload.wikimedia.org/wikipedia/commons/c/c8/NordfriesischeDialekte.png?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=original?download"
+commons<-'Von Onno Gabriel, Temmo Bosse - own work (based on <a href="//commons.wikimedia.org/wiki/File:Kartenordfriesischedialekte.GIF" title="File:Kartenordfriesischedialekte.GIF">Image:Kartenordfriesischedialekte.GIF</a>, see also Århammar, Nils: Friesische Dialektologie. In: Schmitt, Ludwig Erich (Hg.): GermanischeDialektologie. Festschrift für Walther Mitzka zum 80. Geburtstag, Band I. Wiesbaden, 1968, p. 296), <a href="https://creativecommons.org/licenses/by/3.0" title="Creative Commons Attribution 3.0">CC BY 3.0</a>, <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/3683712">Link</a>'
+tf<-tempfile(pattern=".png")
+p<-"NordfriesischeDialekte.png"
+#download.file(f,"frr-w.png")
+knitr::include_graphics(p)
 #plist$boxdesc2 #TODO
 ```
 
@@ -193,7 +205,7 @@ anova(plist$lme$lm2)
 
 ::: {.column-3}
 # results {#b5}
-Yet with simple descriptive stats comparing the raw frequencies of gpt-preferred lemmas in pre- and post-gemini onset we find that in the target corpus the occurences of these lemma increase, see @fig-boxplot01.
+Yet with simple descriptive stats comparing the raw frequencies of gpt-preferred lemmas in pre- and post-gemini onset we find that in the target corpus the occurences of these lemma increase, see @fig-area1.
 
 The `r lb1` lemma where 1. the relative frequency of lemma in target=post is higher than in target=pre (n=`r lb0`) and 2. that frequency exceeds the mean relative frequency is displayed in @fig-barplot.
 
