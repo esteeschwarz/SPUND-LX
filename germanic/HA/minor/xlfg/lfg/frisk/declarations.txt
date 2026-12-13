@@ -1,3 +1,4 @@
+                // Macros
 @s: number:sg;
 @p: number:pl;
 @f: gender:fem;
@@ -33,6 +34,6 @@
 // Declared syntactic functions
 syntactic functions: SUBJ, OBJ, POBJ;
 
-// lewe v[PRED:&apos;leben &lt;SUBJ.agent, POBJ&gt;&apos;,@p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+// lewe v[PRED:'leben <SUBJ.agent, POBJ>',@p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
 
-start_symbol: S; 
+start_symbol: S;                                                                                                

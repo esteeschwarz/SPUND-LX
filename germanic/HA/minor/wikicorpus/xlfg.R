@@ -35,7 +35,7 @@ colnames(tdfd.c)[1]<-"frr"
 write.csv2(tdfd.c,"tokenDF.csv")
 }
 ###############################################
-get.lex<-function(add=F){
+get.lex<-function(add=F,merge=NULL){
 read.csv2("tokenDF_translated_pos.csv")->tdfd.p
 tdfd.s<-tdfd.p[!is.na(tdfd.p$pos),]
 lsa<-c(
@@ -82,6 +82,10 @@ length(lex.t)
 lex.t
 lex.add<-readLines("../xlfg/lfg//frisk/lex-add.txt")
 #l0<-unlist(l0)
+if(!is.null(merge)){
+  lexp<-lex.p(merge)
+lex.add<-c(lex.add,lexp)
+}
 l1<-lapply(lex.add,function(x){
   st<-strsplit(x," ")[[1]][1]
 #  if(is.na(st))
@@ -100,14 +104,53 @@ lex.t<-lex.t[!l0]
 if(add)
   lex.t<-c(lex.t,lex.add)
   lex.t<-lex.t[order(lex.t)]
-
+  m<-duplicated(lex.t)
+  lex.t<-lex.t[!m]
 writeLines(lex.t,"../xlfg/lfg//frisk/frr_lexicon.txt")
 #xlfg<-readLines("../xlfg/lfg/english-sample_m.xlfg")
 return(lex.t)
 }
 ####################
-lex.t<-get.lex(T) # to restore before merge: F
+lex.p<-function(f){
+  library(xml2)
+xlfg<-read_xml(f)
+xml_ns_strip(xlfg)
+dec<-xml_find_all(xlfg,"*//DECLARATIONS")
+dec
+gram<-xml_find_all(xlfg,"*//GRAMMAR")
+lexi<-xml_find_all(xlfg,"*//LEXICON")
+lexi.m<-paste0(paste(lex.t,collapse = "\n"))
+lxt<-xml_text(lexi)
+lx1<-strsplit(lxt,"\n")
+lx1
+lx1<-unlist(lx1)
+  lx1<-gsub("&apos;","'",lx1)
+  lx1<-gsub("&lt;","<",lx1)
+  lx1<-gsub("&gt;",">",lx1)
+}
+decl.xp<-function(f){
+  library(xml2)
+xlfg<-read_xml(f)
+xml_ns_strip(xlfg)
+lexi<-xml_find_all(xlfg,"*//DECLARATIONS")
+lxt<-xml_text(lexi)
+lx1<-strsplit(lxt,"\n")
+lx1
+lx1<-unlist(lx1)
+  lx1<-gsub("&apos;","'",lx1)
+  lx1<-gsub("&lt;","<",lx1)
+  lx1<-gsub("&gt;",">",lx1)
+  writeLines(lx1,"../xlfg/lfg/frisk/declarations.txt")
+}
+#######################################################
+
+decl.xp(f)
+lex.t<-get.lex(T,merge=f) # to restore before merge: F
+
+### add expo lexicon
 #################
+lex2<-lex.p(f)
+
 get.lfg<-function(){
 library(xml2)
 xlfg<-read_xml("../xlfg/lfg/frisk/template6.xlfg")

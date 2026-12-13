@@ -1,17 +1,4 @@
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 a det[@s];
 aal det[@s];
 aanj prep[PRED:'an <OBJ>'];
@@ -39,7 +26,7 @@ bundesstoot cn[PRED:'Bundesstaat', @s];
 county cn[PRED:'Grafschaft', @s];
 daalang cn[PRED:'Tal', @s];
 dat cj[PRED:'dass', @s];
-de det[@s];
+de det[@p];
 department cn[PRED:'Departement', @s];
 departmenten cn[PRED:'Departements', @s];
 det det[@s];
@@ -169,16 +156,16 @@ letj adj[PRED:'klein', @s];
 lewe v[PRED:'leben <SUBJ.agent, POBJ>',@p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
 lewest v[PRED:'lebt <SUBJ.agent, POBJ>',@p2,@s];  //// @m added from: friisk.org tables
 lewet v[PRED:'lebt <SUBJ.agent, POBJ>',@p3,@s];  //// @m added from: friisk.org tables
-lidj cn[PRED:'Leute', @s];
+lidj cn[PRED:'Leute', @p];
 lint cn[PRED:'Land', @s];
 lönjkris cn[PRED:'Landkreis', @s];
 luki v[PRED:'schauen <SUBJ.agent, OBJ.patient>'];
 lun cn[PRED:'Land', @s];
-lunen cn[PRED:'Länder', @s];
+lunen cn[PRED:'Länder', @p];
 lung adj[PRED:'lang', @s];
 lungemeend adj[PRED:'langgemeindlich', @s];
 lunkreis cn[PRED:'Landkreis', @s];
-lunkreiser cn[PRED:'Landkreise', @s];
+lunkreiser cn[PRED:'Landkreise', @p];
 mä cj[PRED:'aber', @s];
 ma cn[PRED:'mit', @s];
 maaget v[PRED:'macht <SUBJ.agent, OBJ.patient>'];
@@ -189,9 +176,9 @@ maaket v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];  //// @m
 maaki v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present, @p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
 maden cn[PRED:'Mädchen', @s];
 man cn[PRED:'Mann', @s];
-manschne cn[PRED:'Menschen', @s];
+manschne cn[PRED:'Menschen', @p];
 me pr[PRED:'mich', @s];
-mensken cn[PRED:'Menschen', @s];
+mensken cn[PRED:'Menschen', @p];
 menst cn[PRED:'Mensch', @s];
 mi pr[PRED:'mich', @p1,@s];  //// @m added from: friisk.org tables
 miljoon cn[PRED:'Million', @s];
