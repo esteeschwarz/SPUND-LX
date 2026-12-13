@@ -1,0 +1,191 @@
+---
+lang: de
+from: markdown-smart
+format:
+  html:
+    embed-resources: true
+  typst-smart: default
+execute:
+  echo: false
+bibliography: LXminor.bib
+---
+
+```{r}
+dir.create("data", showWarnings = FALSE)
+
+show_table <- function(name, df) {
+  file <- file.path("data", paste0(name, ".csv"))
+  if (!file.exists(file)) write.csv(df, file, row.names = FALSE, fileEncoding = "UTF-8")
+  df <- read.csv(file, check.names = FALSE, fileEncoding = "UTF-8-BOM")
+
+  # show a repeated letter in the first column only once
+  first <- df[[1]]
+  df[[1]][first == c("", head(first, -1))] <- ""
+  knitr::kable(df)
+}
+```
+
+::: {}
+:::
+
+# handout poster: friesisch
+vocab source: @wehar_friiskorg_2026
+
+## vocals
+
+```{r}
+#| tbl-colwidths: [13, 29, 10, 48]
+vocals <- read.table(sep = "|", header = TRUE, quote = "", comment.char = "",
+  check.names = FALSE, colClasses = "character", text = r"(
+Söl'ring|Beispielwort|IPA|Hochdeutsch
+a|*hart* 'hart'|/a/|**a**m
+ā|*ārem* 'arm'|/aː/|h**a**ben
+aa|*haa* 'haben'|/oː/|**O**fen
+e|*Sne* 'Schnee'|/ɛ/|**e**ssen
+ē|*Sērk* 'Kirche'|/ɛː/|**Ä**hre
+ee|*See* 'Meer'|/eː/|l**e**ben
+i|*milj* 'mild'|/ɪ/|**i**n
+i|*di* 'der'|/ə/^1^|g**e**fall**e**n
+i|*in (- ing) Liign**i**ng* 'Niederung'|/i/|wie in l**ie**gen nur kurz
+ii|*nii* 'neu'|/iː/|w**ie**
+o|*oler* 'nie'|/ɔ/|**o**ffen
+oo|*hoog* 'hoch'|/oː/|**O**fen
+ö|*söner* 'ohne'|/œ/|**ö**ffnen
+öö|*töögen* 'gegen'|/øː/|l**ö**sen
+u|*jung* 'jung'|/ʊ/|**u**nd
+uu|*Uurt* 'Wort'|/uː/|H**u**t
+ü|*Kü* 'Kuh'|/ʏ/|M**ü**ll
+üü|*Küül* 'Kuhle'|/yː/|M**ü**he
+)")
+show_table("vocals", vocals)
+```
+
+## diphtongs
+
+```{r}
+#| tbl-colwidths: [13, 29, 10, 48]
+diphtongs <- read.table(sep = "|", header = TRUE, quote = "", comment.char = "",
+  check.names = FALSE, colClasses = "character", text = r"(
+Söl'ring|Beispielwort|IPA|Hochdeutsch
+ai|*drai* 'drehen'|/aɪ̯/|dr**ei**
+ai|*Stair* 'Stelle'|/ɛː/|vor ‹r, đ›: **Ä**hre
+ia||/ja/|**Ja**cht
+ia|*Kiar* 'Teich'|/ɛː/|vor ‹r, đ›: **Ä**hre
+ia|*dial* 'runter'|/ɛə̯/|vor ‹l›: \~ N**ähe** (aber kurzes ä)
+ua|*ual* 'alt'|/ɔɐ̯/|W**or**t
+oi|*Floit* 'Flöte'|/ɔɪ̯/|h**eu**te
+ui|*mui* 'schön'|/ʊɪ̯/|pf**ui**
+au|*aur* 'über'|/aʊ̯/|l**au**t
+ooi|*Booi* 'Boy'|/oːɪ̯/|‹o› in **O**fen + ‹i› in m**i**t
+uai|*spuai* 'wahrsagen'|/ɔaɪ̯/|‹o› in **o**ffen + ‹ei› in dr**ei**
+)")
+show_table("diphtongs", diphtongs)
+```
+
+## consonants
+
+```{r}
+#| tbl-colwidths: [13, 29, 10, 48]
+consonants <- read.table(sep = "|", header = TRUE, quote = "", comment.char = "",
+  check.names = FALSE, colClasses = "character", text = r"(
+Söl'ring|Beispielwort|IPA|Hochdeutsch
+b|*baak* 'backen'|/b/|**b**acken
+d|deling 'heute'|/d/|**d**enken
+đ|*weđer* 'wieder'|/l, r/|im Osten: **l**ang; im Westen: **r**eden (gerollt! wie bspw. im Bairischen)
+f|*faal* 'fallen'|/f/|**f**allen
+g|*gur* 'gut'|/g/|**g**ut
+g|*hoog* 'hoch'|/x/|Bu**ch** (nach ‹a, o, u›)
+g|*teegen* 'gegen'|/ç/|Li**ch**t (nach anderen Selbstlauten)
+h|*Hüs* 'Haus'|/h/|**H**aus
+j|*Jaar* 'Jahr'|/j/|**J**ahr
+k|*Küül* 'Kuhle'|/k/|**k**lein
+k|*maaki* 'machen'|/g/|**g**ut (oft wenn unbetont oder zwischen Selbstlauten)
+l|*lüng* 'lang'|/l/|**l**ang
+m|*me* 'mit'|/m/|**m**it
+n|*naan* 'nein'|/n/|**n**och
+p|*pöti* 'stopfen'|/p/|**p**ieksen
+p|*hööpi* 'hoffen'|/b/|**b**acken (oft wenn unbetont oder zwischen Selbstlauten)
+r|***r**eer* 'raten'|/r/|**r**eden (gerollt! wie bspw. im Bairischen)
+r|*Sē**r**k* 'Kirche'|/x/|Bu**ch** (vor ‹k, t, p, b›)
+r|*Tē**r**p* 'Dorf'|/f/|**f**allen (vor ‹p, b›; nur in den Ostdörfern)
+r|*gu**r*** '*gut'*|/ɐ/|Futt**er** (am Wortende nach Selbstlaut)
+s|*Sen* 'Sonne'|/s/|na**ss**
+s|*düü**s**end* 'tausend'|/z/|lei**s**e (im Inlaut eines Wortes nach langem Selbstlaut)
+t|***T**iig* 'Schenkel|/t/|**T**ag
+t|*reti* 'retten'|/d/|**d**enken (oft wenn unbetont oder zwischen Selbstlauten)
+v|*Versjoon* 'Version'|/v/|**W**ahl
+v|*bliiv* 'bleiben'|/f/|**f**allen (am Wortende)
+w|*weet* 'wissen'|/v/|**W**ahl
+w|*lewer* 'lieber'|/f/|**f**allen (innerhalb eines Wortes)
+ch|*hoog* 'hoch'|/x/|Bu**ch** (nach ‹a, o, u›)
+ch|*liig* 'niedrig'|/ç/|Li**ch**t (nach anderen Selbstlauten)
+ks|*Eeks* 'Axt'|/ks/|A**x**t
+kw|*Kwel* 'Quelle'|/kv/|**Qu**al
+lj|*ljucht* 'leuchten'|/lj/|**l**ang + **J**ahr
+ng|*bring* 'bringen'|/ŋ/|Sa**ng**
+nj|*Njüür* 'Niere'|/nj/|**nj**a
+sj|*sjung* 'singen'|/ʃ/^2^|**Sch**nee
+sj|*Versjoon* 'Version'|/si̯/^2^|\~ Ver**si**on (aber stimmlos!)
+sk|*Skep* 'Schiff'|/sg/|na**ss** + **g**ut (oft anstatt /sk/)
+st|*Storem* 'Sturm'|/sd/|na**ss** + **d**enken (oft anstatt /st/)
+tj|*litj* 'klein'|/tj/|**tj**a
+tj|*tjuk* 'dick'|/tʃ/|Qua**tsch** (am Wortanfang und in Mitlautgruppen am Wortanfang)
+ts|*Sats* 'Satz'|/t͡s/|**Z**eit
+)")
+show_table("consonants", consonants)
+```
+
+## pronomen
+
+```{r}
+pronomen <- read.table(sep = "|", header = TRUE, quote = "", comment.char = "",
+  check.names = FALSE, colClasses = "character", text = r"(
+|1. Person|2. Person|3. Person
+Einzahl|ik 'ich'|dü 'du'|hi, jü, hat 'er, sie, es'
+Zweizahl|wat|at|jat
+Mehrzahl|wü 'wir'|i 'ihr'|ja 'sie'
+)")
+show_table("pronomen", pronomen)
+```
+
+## possessives
+
+```{r}
+possessives <- read.table(sep = "|", header = TRUE, quote = "", comment.char = "",
+  check.names = FALSE, colClasses = "character", text = r"(
+|1. Person|2. Person|3. Person
+Einzahl|min 'mein'|din 'dein'|sin, höör, sin 'sein, ihr, sein'
+Zweizahl|unk|junk|jaar
+Mehrzahl|üüs 'unser'|juu 'euer'|jaar 'ihr'
+)")
+show_table("possessives", possessives)
+```
+
+## reflexive
+
+```{r}
+reflexive <- read.table(sep = "|", header = TRUE, quote = "", comment.char = "",
+  check.names = FALSE, colClasses = "character", text = r"(
+|1. Person|2. Person|3. Person
+Einzahl|mi 'mich'|di 'dich'|höm, höör, höm 'sich'
+Zweizahl|unk|junk|jam
+Mehrzahl|üüs 'uns'|juu 'euch'|jam 'sich'
+)")
+show_table("reflexive", reflexive)
+```
+
+## verben
+
+```{r}
+#| tbl-colwidths: [20, 18, 18, 20, 24]
+verben <- read.table(sep = "|", header = TRUE, quote = "", comment.char = "",
+  check.names = FALSE, colClasses = "character", text = r"(
+Gegenwart ik, wü, i/at, ja 'ich, wir, ihr, sie'|Gegenwart dü 'du'|Gegenwart hi, jü, hat 'er, sie, es'|Vergangenheit (Präteritum)|Mittelwort der Vergangenheit (Partizip Präteritum)
+se|sjochst|sjocht|saag|sen
+maaki|maakest|maaket|maaket|maaket
+wensli|wenselst|wenselt|wenselt|wenselt
+fortel|fortelst|fortelt|fortelt|fortelt
+)")
+show_table("verben", verben)
+```
+
