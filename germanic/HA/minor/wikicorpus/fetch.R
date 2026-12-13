@@ -1,3 +1,8 @@
+# 20261122(06.21)
+#################
+# wikipedia.frr corpus build
+############################
+
 get_dep<-function(){
 library(httr)
 library(jsonlite)

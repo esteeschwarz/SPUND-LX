@@ -328,6 +328,28 @@ section.level1 > h1 {
     margin-top: 0mm;
     /* margin-left: 2mm; */
 }
+h2  {
+    /*background: #e6e6a8;*/
+    /* margin: -10mm -10mm 10mm -10mm; */
+    padding-left: 2mm;
+    /* padding-bottom: 5mm; */
+    font-size: 30pt;
+    margin-top: 0mm;
+    font-style: italic;
+    /* margin-left: 2mm; */
+}
+
+
+section.level1.level2  {
+    /*background: #e6e6a8;*/
+    /* margin: -10mm -10mm 10mm -10mm; */
+    padding-left: 2mm;
+    /* padding-bottom: 5mm; */
+    font-size: 38pt;
+    color: red;
+    margin-top: 0mm;
+    /* margin-left: 2mm; */
+}
 section.level1 > p,ul,ol,li {
     /* background: #e6e6a8; */
     /* margin: -10mm -10mm 10mm -10mm; */
@@ -337,11 +359,11 @@ section.level1 > p,ul,ol,li {
     /* margin-left: 2mm; */
     /* margin-left: 2mm; */
 }
-/* p {
+p {
     margin-top: 0;
     margin-bottom: 1rem;
-    margin-left: 1rem;
-} */
+    margin: 1rem;
+}
 ol, ul {
     padding-left: 3rem;
 }

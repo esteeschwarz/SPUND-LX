@@ -79,9 +79,10 @@ cat("\n```")
 <!-- footer: snc.16093.1/107*162 -->
 :::
 ```{r prompt, echo=FALSE, warning=FALSE}
-# prompt <- readLines("../g-prompt01.txt")
+prompt <- readLines("VU-fering.txt")
+#prompt <- readLines("../g-prompt01.txt")
 #prompt<-paste(prompt,collapse = "\n")
-prompt<-plist$ptx
+#prompt<-plist$ptx
 # prompt<-paste0("C1: ",paste(prompt,collapse = "\n"))
 prompt<-paste0("",paste(prompt,collapse = "\n"))
 
@@ -104,34 +105,56 @@ all.t<-xml_find_all(htm,"*//table")
 ```
 
 ::: {.column-1}
-# preliminary {#b1}
-lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@ebert_progressive_1996)
+# overview {#b1}
+## genealogie
+- insgesamt strittiges forschungsfeld, 
+- grundsätzlich: 2 dialektgruppen, 9 dialekte (see @fig-areal)
+  - inseln
+  - festland
+- fundierte sprachwissensch. beschäftigung ab ~1880 
+- umstrittene herkunft der dialekte
+  - (möller, bremer): autochtone erstsiedler sylt/amrum/föhr -> "chaucosächsische elemente", verwurzelung richtung englisch
+  - siebs: friesischer ursprung beider gruppen, ausgehend vom ems-weser gebiet
+  - jorgensen: differenzierung ab 9.Jh
+- "friesische landnahme"
+  - 1. (8.Jh)
+    - inseln, helgoland, höheres eiderstedt, küstenmarschen
+    - vor-friesische restbevölkerung assimiliert
+  - 2. (11.Jh) 
+    - urkundlich d. dän historiographen saxo grammaticus (~1200): "frisia minor", (major: emsmündungsgebiet, ostfriesische mundarten)
 
-Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit. (@walker_t_2022)
+## zeugnisse
+vielfach wird um orts-, flurnamen geforscht und verwandschaften hergestellt:
 
-# questions / hypotheses {#b2}
+- ON-typ *heim*-Namen: Old*sum*, Alker*sum*, Olver*sum*... > inseln
+- *ing*-Namen: Tönn*ing*, Gard*ing*, Tat*ing* > Eiderstedt, festland; abgelöst durch *büll*-Namen (adän.) 
 
-- lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. 
-- Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue.
+(cf. @munske_50_2001)
+
+# questions / tasks {#b2}
+im zuge der arbeit soll der ansatz einer friesischen grammatik, ausgehend von der theory der LFG (lexical functional grammar) erarbeitet werden, die es schlieszlich ermöglicht, dialektübergreifende (universelle) strukturen festzustellen und zu untersuchen.
 
 # methods / data {#b3}
+als basis zur erstellung der grammatik wurde ein corpus aus wikipedia artikeln (@wikipedia_nordfriisk_2026) automatisiert zusammengestellt. (@schwarz_corpus_2026)
 
-lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@bates_lme4_2015)
-Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@eberhard_frisian_2026)
+desweiteren wurden erste versuche unternommen, eine regelhafte bereits existierende grammatik anzupassen um strukturen zu visualisieren (see @fig-FS). (cf. @clement_xlfg_2026, @wehar_friiskorg_2026)
 
-# c2: corpus stats {.ct #c2}
+# c2: speaker stats {.bws #c2}
 <!-- ``` `r knitr::kable(plist$boxstat)` ``` -->
 ```{r,eval=T}
 #| label: "boxstats"
-#| fig-cap: "statistics..."
+#| fig-cap: "zahlen..."
 #| warning: false
 #| echo: false
 
 # knitr::kable(plist$sdf)
-knitr::kable(plist$boxstat)
+df<-data.frame(friesisch=c(400000,NA),nordfriesisch=c(10000,160000),row.names = c("sprecher/","einwohner/"))
+#knitr::kable(df)
+options(scipen=999)
+print(df)
 ```
 
-# c1 {.bw}
+# c1 Vaterunser... {.bw}
 `r prompt`
 
 # model explanations {#b4}
@@ -145,7 +168,7 @@ We see in the model summaries that frequency increases are significant (p<0.001)
 # p2
 ```{r}
 #| fig-cap: "dialect areal overview, Q: @onno_gabriel_nordfriesische_2021"
-#| label: "fig-area1"
+#| label: "fig-areal"
 #| echo: FALSE
 #| warning: FALSE
 #getwd()
@@ -161,14 +184,16 @@ knitr::include_graphics(p)
 
 # p3
 ```{r,eval=T}
-#| fig-cap: "lemma frequency increase of relevant AI typical lemma"
-#| label: "fig-barplot"
+#| fig-cap: 'F-strukture: "de lidj lewe üüb`t eilun"'
+#| label: "fig-FS"
 #| echo: FALSE
 #| warning: FALSE
 
 # knitr::include_graphics("../../../q/germanic/001/gemini_files/figure-html/fig-densplot01-1.png")
+p<-"lewe-eilun.png"
+knitr::include_graphics(p)
 
-plist$barplot
+# plist$barplot
 b1<-plist$b1
 lb0<-plist$lb0
 lb1<-length(b1)
@@ -185,12 +210,18 @@ lb1<-length(b1)
 plist$gplot
 ```
 
-# c3: regression simple model {.bws #c3}
+# c3: lexicon sample {.bws #c3}
 
 ```{r,eval=T,warning=F} 
 #knitr::kable(plist$sdf)
-print(summary(plist$lme$lm2))
-anova(plist$lme$lm2)
+t<-readLines("xlfg/lfg/frisk/lex-add.txt")
+t<-t[t!=""]
+s<-sample(length(t),20)
+t2<-t[s]
+t3<-unlist(lapply(t2,function(x){strsplit(x,"////")[[1]][1]}))
+
+print(t3)
+#anova(plist$lme$lm2)
 
 ```
 
