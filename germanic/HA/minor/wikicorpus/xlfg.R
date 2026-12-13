@@ -106,7 +106,7 @@ writeLines(lex.t,"../xlfg/lfg//frisk/frr_lexicon.txt")
 return(lex.t)
 }
 ####################
-lex.t<-get.lex(T)
+lex.t<-get.lex(T) # to restore before merge: F
 #################
 get.lfg<-function(){
 library(xml2)

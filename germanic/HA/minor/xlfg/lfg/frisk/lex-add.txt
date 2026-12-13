@@ -1,66 +1,67 @@
-ik pr[PRED:'ich',@p1,@s];
-du pr[PRED:'du',@p2,@s];
-hi pr[PRED:'er',@p3,@ms];
-jü pr[PRED:'sie',@p3,@fs];
-hat pr[PRED:'es',@p3,@ns];
 
-wat pr[PRED:'PR.dual',@1d];
-at pr[PRED:'PR.dual',@2d];
-jat pr[PRED:'PR.dual',@3d];
+ik pr[PRED:'ich',@p1,@s];  //// @m added from: friisk.org tables
+du pr[PRED:'du',@p2,@s];  //// @m added from: friisk.org tables
+hi pr[PRED:'er',@p3,@ms];  //// @m added from: friisk.org tables
+jü pr[PRED:'sie',@p3,@fs];  //// @m added from: friisk.org tables
+hat pr[PRED:'es',@p3,@ns];  //// @m added from: friisk.org tables
 
-wü pr[PRED:'wir',@p1,@p];
-i pr[PRED:'ihr',@p2,@p];
-ja pr[PRED:'sie',@p3,@p];
+wat pr[PRED:'pr_dual',@d1];  //// @m added from: friisk.org tables
+at pr[PRED:'pr_dual',@d2];  //// @m added from: friisk.org tables
+jat pr[PRED:'pr_dual',@d3];  //// @m added from: friisk.org tables
 
-min pr[PRED:'mein',@p1,@s];
-din pr[PRED:'dein',@p2,@s];
-sin pr[PRED:'sein',@p3,@ms];
-höör pr[PRED:'ihr',@p3,@fs];
-sin pr[PRED:'sein',@p3,@ns];
-unk pr[PRED:'POSS.dual',@1d];
-junk pr[PRED:'POSS.dual',@2d];
-jaar pr[PRED:'POSS.dual',@3d];
-üüs pr[PRED:'unser',@p1,@p];
-juu pr[PRED:'euer',@p2,@p];
-jaar pr[PRED:'ihr',@p3,@p];
+wü pr[PRED:'wir',@p1,@p];  //// @m added from: friisk.org tables
+i pr[PRED:'ihr',@p2,@p];  //// @m added from: friisk.org tables
+ja pr[PRED:'sie',@p3,@p];  //// @m added from: friisk.org tables
 
-
-se v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p1s,@p2p,@p3p,@p1p];
-sjochst v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];
-sjocht v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];
-saag v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:prät];
-sen v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:part_II];
-
-maaki v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present, @p1s,@p2p,@p3p,@p1p];
-maakest v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];
-maaket v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];
-maaket v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:prät];
-maaket v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:part_II];
+min pr[PRED:'mein',@p1,@s];  //// @m added from: friisk.org tables
+din pr[PRED:'dein',@p2,@s];  //// @m added from: friisk.org tables
+sin pr[PRED:'sein',@p3,@ms];  //// @m added from: friisk.org tables
+höör pr[PRED:'ihr',@p3,@fs];  //// @m added from: friisk.org tables
+sin pr[PRED:'sein',@p3,@ns];  //// @m added from: friisk.org tables
+unk pr[PRED:'pr_poss_dual',@d1];  //// @m added from: friisk.org tables
+junk pr[PRED:'pr_poss_dual',@d2];  //// @m added from: friisk.org tables
+jaar pr[PRED:'pr_poss_dual',@d3];  //// @m added from: friisk.org tables
+üüs pr[PRED:'unser',@p1,@p];  //// @m added from: friisk.org tables
+juu pr[PRED:'euer',@p2,@p];  //// @m added from: friisk.org tables
+jaar pr[PRED:'ihr',@p3,@p];  //// @m added from: friisk.org tables
 
 
-wensli v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:present,@p1s,@p2p,@p3p,@p1p];
-wenselst v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];
-wenselt v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];
-wenselt v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:prät];
-wenselt v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:part_II];
+mi pr[PRED:'mich', @p1,@s];  //// @m added from: friisk.org tables
+di pr[PRED:'dich', @p2,@s];  //// @m added from: friisk.org tables
+höm pr[PRED:'sich', @p3,@ms];  //// @m added from: friisk.org tables
+höör pr[PRED:'sich', @p3,@fs];  //// @m added from: friisk.org tables
+höm pr[PRED:'sich', @p3,@ns];  //// @m added from: friisk.org tables
 
-fortel v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:present, @p1s,@p2p,@p3p,@p1p];
-forteslt v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];
-fortelt v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];
-fortelt v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:prät];
-fortelt v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:part_II];
+üüs pr[PRED:'uns', @p1,@p];  //// @m added from: friisk.org tables
+juu pr[PRED:'euch', @p2,@p];  //// @m added from: friisk.org tables
+jam pr[PRED:'sich', @p3,@p];  //// @m added from: friisk.org tables
 
-lewe v[PRED:'leben <SUBJ.agent, POBJ>',@p1s,@p2p,@p3p,@p1p];
-lewet v[PRED:'lebt <SUBJ.agent, POBJ>',@p3,@s];
-lewest v[PRED:'lebt <SUBJ.agent, POBJ>',@p2,@s];
 
-mi pr[PRED:'mich', @p1,@s];
-di pr[PRED:'dich', @p2,@s];
-höm pr[PRED:'sich', @p3,@ms];
-höör pr[PRED:'sich', @p3,@fs];
-höm pr[PRED:'sich', @p3,@ns];
+se v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+sjochst v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];  //// @m added from: friisk.org tables
+sjocht v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];  //// @m added from: friisk.org tables
+saag v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:prät];  //// @m added from: friisk.org tables
+sen v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:part_II];  //// @m added from: friisk.org tables
 
-üüs pr[PRED:'uns', @p1,@p];
-juu pr[PRED:'euch', @p2,@p];
-jam pr[PRED:'sich', @p3,@p];
+maaki v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present, @p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+maakest v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];  //// @m added from: friisk.org tables
+maaket v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];  //// @m added from: friisk.org tables
+maaket v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:prät];  //// @m added from: friisk.org tables
+maaket v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:part_II];  //// @m added from: friisk.org tables
 
+
+wensli v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:present,@p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+wenselst v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];  //// @m added from: friisk.org tables
+wenselt v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];  //// @m added from: friisk.org tables
+wenselt v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:prät];  //// @m added from: friisk.org tables
+wenselt v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:part_II];  //// @m added from: friisk.org tables
+
+fortel v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:present, @p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+forteslt v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];  //// @m added from: friisk.org tables
+fortelt v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];  //// @m added from: friisk.org tables
+fortelt v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:prät];  //// @m added from: friisk.org tables
+fortelt v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:part_II];  //// @m added from: friisk.org tables
+
+lewe v[PRED:'leben <SUBJ.agent, POBJ>',@p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+lewet v[PRED:'lebt <SUBJ.agent, POBJ>',@p3,@s];  //// @m added from: friisk.org tables
+lewest v[PRED:'lebt <SUBJ.agent, POBJ>',@p2,@s];  //// @m added from: friisk.org tables
