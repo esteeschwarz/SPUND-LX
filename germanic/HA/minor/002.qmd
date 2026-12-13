@@ -137,7 +137,7 @@ im zuge der arbeit soll der ansatz einer friesischen grammatik, ausgehend von de
 # methods / data {#b3}
 als basis zur erstellung der grammatik wurde ein corpus aus wikipedia artikeln (@wikipedia_nordfriisk_2026) automatisiert zusammengestellt. (@schwarz_corpus_2026)
 
-desweiteren wurden erste versuche unternommen, eine regelhafte bereits existierende grammatik anzupassen um strukturen zu visualisieren (see @fig-FS). (cf. @clement_xlfg_2026, @wehar_friiskorg_2026)
+desweiteren wurden erste versuche unternommen, eine regelhafte bereits existierende grammatik anzupassen um strukturen zu visualisieren (see @fig-FS, @fig-FE). (cf. @clement_xlfg_2026, @wehar_friiskorg_2026)
 
 # c2: speaker stats {.bws #c2}
 <!-- ``` `r knitr::kable(plist$boxstat)` ``` -->
@@ -157,8 +157,8 @@ print(df)
 # c1 Vaterunser... {.bw}
 `r prompt`
 
-# model explanations {#b4}
-We see in the model summaries that frequency increases are significant (p<0.001) when positing a random effect of lemma (model 1, cf. C4) with an estimate increase of mean frequency (pmw) per lemma by `r c1[3,1]` vs. the intercept (post=FALSE i.e. target[pre]). 
+<!-- # model explanations {#b4}
+We see in the model summaries that frequency increases are significant (p<0.001) when positing a random effect of lemma (model 1, cf. C4) with an estimate increase of mean frequency (pmw) per lemma by `r c1[3,1]` vs. the intercept (post=FALSE i.e. target[pre]).  -->
 
 
 :::
@@ -228,25 +228,20 @@ print(t3)
 
 # p4
 ```{r}
-#| fig-cap: "model typical vocab distribution"
-#| label: "fig-gpt.dplot"
+#| fig-cap: "grammar - 1 functional equation applied"
+#| label: "fig-FE"
 #| echo: FALSE
 #| warning: FALSE
 
-#knitr::include_graphics("../../../q/germanic/001/gemini_files/figure-html/fig-gpt.dplot-1.png")
- plist$gptplot2 #todo
+knitr::include_graphics("lewe-FE.png")
+ #plist$gptplot2 #todo
 ```
 
 :::
 
 ::: {.column-3}
 # results {#b5}
-Yet with simple descriptive stats comparing the raw frequencies of gpt-preferred lemmas in pre- and post-gemini onset we find that in the target corpus the occurences of these lemma increase, see @fig-area1.
-
-The `r lb1` lemma where 1. the relative frequency of lemma in target=post is higher than in target=pre (n=`r lb0`) and 2. that frequency exceeds the mean relative frequency is displayed in @fig-barplot.
-
-We observe significant frequency increases using a linear regression model (@bates_lme4_2015), cf. C3/C4, which tested the hypothesis.
-
+schon mit nicht sehr viel aufwand lassen sich LFG-konforme visualisierungen mit *xlfg* bewerkstelligen. diese lassen einblicke in standardabweichende features der dialekte zu. die strenge logik der LFG (cf. @belyaev_core_2023) unterbindet hierbei sofort jeden intuitiv-interpretatorischen versuch, das sprachmodell zu erklären - zugunsten rein formalistischer bedingungen. 
 
 # c4: regression random effects model {.bws #c4}
 
