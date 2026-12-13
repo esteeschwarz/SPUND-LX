@@ -36,4 +36,21 @@ for (tbl in tables) {
 }
 
 write_html(new_doc, "tables.html")
+
+library(xml2)
+htm<-read_html("tables.html")
+tables<-xml_find_all(htm,"*//table") # modified manually
+
+new_doc <- read_html('<html><head><meta charset="UTF-8"></head><body></body></html>')
+body <- xml_find_first(new_doc, "//body")
+
+for (tbl in tables) {
+id<-xml_attr(tbl,"id")
+d<-  xml_add_child(body, "div")
+h2<-xml_add_child(d,"h2",id)
+xml_add_child(d,tbl)  
+}
+
+write_html(new_doc, "tables.mod.html")
+
 #write_html(html_new,"tables.html")

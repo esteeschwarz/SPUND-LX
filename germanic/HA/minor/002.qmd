@@ -21,9 +21,9 @@ format:
   #   browser: chrome
 citeproc: false
 filters:
-  - quarto
-  - citeproc.lua
-  - citeurl.lua
+ - quarto
+ - citeproc.lua
+ - citeurl.lua
 execute:
   echo: false
   warning: false
@@ -96,6 +96,11 @@ c2<-round(c2,2)
 c1<-round(c1,2)
 #c2
 #s2
+
+library(xml2)
+htm<-read_html("tables.html")
+all.t<-xml_find_all(htm,"*//table")
+
 ```
 
 ::: {.column-1}
