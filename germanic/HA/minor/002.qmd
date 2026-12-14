@@ -54,6 +54,7 @@ load("../drafts/plist2.RData")
 
 ```{r background-script, echo=FALSE, results='asis'}
 script_lines <- readLines("../LLM-003.R")
+script_lines <- readLines("wikicorpus/xlfg.R")
 # load("../drafts/plist2.RData")
 sc<-paste0(script_lines,collapse=" ")
 cat("```r\n")
@@ -167,8 +168,8 @@ cat("------------------\n")
 print(df3)
 ```
 
-# c1 Vaterunser... {.bw}
-`r prompt`
+<!-- # c1 Vaterunser... {.bw}
+`r prompt` -->
 
 <!-- # model explanations {#b4}
 We see in the model summaries that frequency increases are significant (p<0.001) when positing a random effect of lemma (model 1, cf. C4) with an estimate increase of mean frequency (pmw) per lemma by `r c1[3,1]` vs. the intercept (post=FALSE i.e. target[pre]).  -->
@@ -177,6 +178,9 @@ We see in the model summaries that frequency increases are significant (p<0.001)
 :::
 
 ::: {.column-2}
+
+# c1 Vaterunser... {.bw}
+`r prompt`
 
 # p2
 ```{r}
@@ -197,7 +201,7 @@ knitr::include_graphics(p)
 
 # p3
 ```{r,eval=T}
-#| fig-cap: 'F-strukture: "de lidj lewe üüb`t eilun"'
+#| fig-cap: 'F-strukture: "de lidj lewe üüb`t eilun" > we see here in the broken F-structure to the right that "leben" cannot satisfy the plain OBJ.patiens parameter (as theres usually no direct object to "leben") and therefore that standard OBJ.patiens directive for VPs is marked "incomplete" and "lewe" here only satisfies the POBJ (preposisional object) function parameter.'
 #| label: "fig-FS"
 #| echo: FALSE
 #| warning: FALSE
@@ -223,6 +227,25 @@ lb1<-length(b1)
 plist$gplot
 ```
 
+
+# p4
+```{r,eval=F}
+#| fig-cap: "grammar - 1 functional equation applied"
+#| label: "fig-FE"
+#| echo: FALSE
+#| warning: FALSE
+
+knitr::include_graphics("lewe-FE.png")
+ #plist$gptplot2 #todo
+```
+
+
+:::
+
+::: {.column-3}
+# results {#b5}
+schon mit nicht sehr viel aufwand lassen sich LFG-konforme visualisierungen mit *xlfg* (@clement_xlfg_2026) bewerkstelligen. diese lassen einblicke in standardabweichende phänomene der dialekte zu. die strenge logik der LFG (cf. @belyaev_core_2023) unterbindet hierbei sofort jeden intuitiv-interpretatorischen versuch, das sprachmodell zu erklären - zugunsten rein formalistischer anschauung. 
+
 # c3: lexicon sample {.bws #c3}
 
 ```{r,eval=T,warning=F} 
@@ -239,29 +262,23 @@ print(t3)
 ```
 
 
-# p4
-```{r}
-#| fig-cap: "grammar - 1 functional equation applied"
-#| label: "fig-FE"
-#| echo: FALSE
-#| warning: FALSE
-
-knitr::include_graphics("lewe-FE.png")
- #plist$gptplot2 #todo
-```
-
-:::
-
-::: {.column-3}
-# results {#b5}
-schon mit nicht sehr viel aufwand lassen sich LFG-konforme visualisierungen mit *xlfg* (@clement_xlfg_2026) bewerkstelligen. diese lassen einblicke in standardabweichende phänomene der dialekte zu. die strenge logik der LFG (cf. @belyaev_core_2023) unterbindet hierbei sofort jeden intuitiv-interpretatorischen versuch, das sprachmodell zu erklären - zugunsten rein formalistischer anschauung. 
-
-# c4: regression random effects model {.bws #c4}
+# c4: grammar extract {.bws #c4}
 
 ```{r,eval=T,warning=F,message=F} 
 #knitr::kable(plist$sdf)
-print(summary(plist$lme$lm1))
-anova(plist$lme$lm1)
+# print(summary(plist$lme$lm1))
+# anova(plist$lme$lm1)
+library(xml2)
+htm<-read_xml("xlfg/lfg/frisk/untitled(4).xlfg")
+gram<-xml_find_all(htm,"*//GRAMMAR")
+#gram
+gram<-xml_text(gram)
+g1<-strsplit(gram,"\n")
+g1<-unlist(g1)
+
+g2<-head(g1,32)
+g3<-paste(g2,collapse="\n")
+cat(g3)
 # s1<-summary(plist$lme$lm1)
 # s2<-summary(plist$lme$lm2)
 # c1<-s1$coefficients
@@ -273,7 +290,7 @@ anova(plist$lme$lm1)
 ```
 
 # discussion / limitations {#b6}
-lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@eberhard_frisian_2026)
+enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@eberhard_frisian_2026)
 
 :::{#refs}
 # references
