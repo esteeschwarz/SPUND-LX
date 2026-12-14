@@ -393,7 +393,7 @@ section.level5 {
 }
 section.level1.bw {
     border: 3px solid #5c8a2f;
-    background-color: blue;
+    /* background-color: blue; */
     /* padding: 10mm; */
     box-sizing: border-box;
     font-size: 24pt;
@@ -407,7 +407,7 @@ section.level1.bw {
 section.level1.bw > p {
   color: black;
       font-family: monospace;
-    background-color: lightgrey;
+    /* background-color: lightgrey; */
 
 }
 

@@ -108,7 +108,7 @@ all.t<-xml_find_all(htm,"*//table")
 # overview {#b1}
 ## genealogie
 - insgesamt strittiges forschungsfeld, 
-- grundsätzlich: 2 dialektgruppen, 9 dialekte (see @fig-areal)
+- grundsätzlich: 2 dialektgruppen, 13 dialekte (see @fig-areal)
   - inseln
   - festland
 - fundierte sprachwissensch. beschäftigung ab ~1880 
@@ -139,7 +139,7 @@ als basis zur erstellung der grammatik wurde ein corpus aus wikipedia artikeln (
 
 desweiteren wurden erste versuche unternommen, eine regelhafte bereits existierende grammatik anzupassen um strukturen zu visualisieren (see @fig-FS, @fig-FE). (cf. @clement_xlfg_2026, @wehar_friiskorg_2026)
 
-# c2: speaker stats {.bws #c2}
+# c2: zahlen {.bws #c2}
 <!-- ``` `r knitr::kable(plist$boxstat)` ``` -->
 ```{r,eval=T}
 #| label: "boxstats"
@@ -147,11 +147,24 @@ desweiteren wurden erste versuche unternommen, eine regelhafte bereits existiere
 #| warning: false
 #| echo: false
 
+library(quanteda)
 # knitr::kable(plist$sdf)
-df<-data.frame(friesisch=c(400000,NA),nordfriesisch=c(10000,160000),row.names = c("sprecher/","einwohner/"))
+df1<-data.frame(friesisch=c(400000,NA),nordfriesisch=c(10000,160000),row.names = c("sprecher/","einwohner/"))
+#df2<-read.csv2("wikicorpus/tokenDF.csv")
+load("wikicorpus/frr_wiki_articles.RData")
+text<-articles$text
+tokens<-tokens(text,what="word",remove_numbers = T,remove_punct = T,remove_symbols = T,remove_separators = T,remove_twitter = T)
+
+#l1<-length(df2[,1])
+#tu<-unique(df2$frr)
+l1<-length(tokens)
+l2<-length(unique(tokens))
+df3<-data.frame(row.names=c("tokens","types"),"frr.wikipedia.org"=c(l1,l2))
 #knitr::kable(df)
 options(scipen=999)
-print(df)
+print(df1)
+cat("------------------\n")
+print(df3)
 ```
 
 # c1 Vaterunser... {.bw}
@@ -241,7 +254,7 @@ knitr::include_graphics("lewe-FE.png")
 
 ::: {.column-3}
 # results {#b5}
-schon mit nicht sehr viel aufwand lassen sich LFG-konforme visualisierungen mit *xlfg* bewerkstelligen. diese lassen einblicke in standardabweichende features der dialekte zu. die strenge logik der LFG (cf. @belyaev_core_2023) unterbindet hierbei sofort jeden intuitiv-interpretatorischen versuch, das sprachmodell zu erklären - zugunsten rein formalistischer bedingungen. 
+schon mit nicht sehr viel aufwand lassen sich LFG-konforme visualisierungen mit *xlfg* (@clement_xlfg_2026) bewerkstelligen. diese lassen einblicke in standardabweichende phänomene der dialekte zu. die strenge logik der LFG (cf. @belyaev_core_2023) unterbindet hierbei sofort jeden intuitiv-interpretatorischen versuch, das sprachmodell zu erklären - zugunsten rein formalistischer anschauung. 
 
 # c4: regression random effects model {.bws #c4}
 
