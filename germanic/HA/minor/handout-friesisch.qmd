@@ -37,7 +37,8 @@ show_table <- function(name, df) {
 ::: {}
 :::
 
-vocab source: @wehar_friiskorg_2026
+the vocabulary is created from @wehar_friiskorg_2026 and here only showing the Sölring (Sylter) dialect.
+
 
 ## vocals
 
@@ -197,3 +198,17 @@ fortel|fortelst|fortelt|fortelt|fortelt
 show_table("verben", verben)
 ```
 
+```{r}
+t<-readLines("VU-comp.txt")
+t<-paste(t,collapse="\n")
+```
+
+----
+\newpage
+
+# dialect comparison
+festland-inselfriesisch: Vaterunser. 
+
+Q: @huttenrauch_vater_2021
+
+`r t`
