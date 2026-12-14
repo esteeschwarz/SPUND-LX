@@ -140,7 +140,7 @@ als basis zur erstellung der grammatik wurde ein corpus aus wikipedia artikeln (
 
 desweiteren wurden erste versuche unternommen, eine regelhafte bereits existierende grammatik (@sec-c12) anzupassen (see @schwarz_handout_2026 on basis of @wehar_friiskorg_2026), um strukturen zu visualisieren (see @fig-FS). (cf. @clement_xlfg_2026, @clementXLFGanLFGParsing)
 
-# c2: zahlen {.bws #c2}
+# c2: zahlen {.bw #c2}
 <!-- ``` `r knitr::kable(plist$boxstat)` ``` -->
 ```{r,eval=T}
 #| label: "boxstats"
@@ -245,7 +245,7 @@ knitr::include_graphics("lewe-FE.png")
 ```
 
 # discussion {#b6}
-we see here in the righthand broken F-structure of @fig-FS that "leben" cannot satisfy the plain OBJ.patiens parameter (as theres usually no direct object to "leben") and therefore that the standard OBJ.patiens directive for VPs is marked "incomplete" and "lewe" here only satisfies the POBJ (preposisional object) function parameter. this is no frisian grammar phenomen, but illustrates how LFG logic works: if a contraint is not satisfied, the function simply cannot be applied.
+we see here in the righthand broken F-structure of @fig-FS that "leben" cannot satisfy the plain OBJ.patiens parameter (as theres usually no direct object to "leben") and therefore the standard OBJ.patiens directive for VPs is marked "incomplete" while "lewe" here only satisfies the POBJ (preposisional object) affordance. this is no frisian grammar phenomen, but illustrates how LFG logic works: if a contraint is not satisfied, the function simply cannot be applied.
 
 since the poster is only presenting the task planned i can not show in detail the results of the grammar development which is due to the paper still linked in header QR where you also find the session handouts.
 

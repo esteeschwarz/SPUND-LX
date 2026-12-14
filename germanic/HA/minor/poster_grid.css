@@ -400,10 +400,10 @@ section.level1.bw {
     box-sizing: border-box;
     font-size: 24pt;
     line-height: 1.2;
-    /* font-family: monospace; */
+    font-family: unset;
     border-radius: 5px;
     /* color: white; */
-    width: fit-content;
+    /* width: fit-content; */
     height: fit-content;
         /* margin: 1.5em; */
 
@@ -425,7 +425,7 @@ section.level1.bw > p {
 section.level1.bw > pre {
     border: 3px solid #5c8a2f;
     /* background-color: blue; */
-    /* background-color: lightgrey; */
+    background-color: lightgrey;
     padding: 5mm;
     box-sizing: border-box;
     font-size: 24pt;
@@ -455,13 +455,14 @@ pre code {
 section.level1.bws, section.level1.bws > pre, section.level1.bws.cell.cell-output.pre {
     border: 3px solid #5c8a2f;
     /* background-color: blue; */
-    background-color: lightgrey;
+    /* background-color: lightgrey; */
+    background-color: lightyellow;
     
     /* padding: 10mm; */
     box-sizing: border-box;
-    font-size: 18pt;
+    font-size: 19pt;
     line-height: 1;
-    /* font-family: monospace; */
+    font-family: monospace;
     border-radius: 5px;
     /* color: white; */
     /*width: fit-content;*/
@@ -473,6 +474,7 @@ section.level1.bw > h1 {
     padding-left: 2mm;
     /* padding-bottom: 5mm; */
     font-size: 38pt;
+
     margin-top: 0mm;
     /* margin-left: 2mm; */
     padding-right: 2mm;
@@ -491,6 +493,8 @@ section.level1.bws > h1 {
     margin-top: 0mm;
     /* margin-left: 2mm; */
     padding-right: 2mm;
+      font-family: "Source Sans 3", sans-serif;
+
 }
 
 figcaption {

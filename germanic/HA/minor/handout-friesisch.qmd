@@ -1,10 +1,19 @@
 ---
+author: 'stschwarz | minderheitensprachen, lohmann W26 | FUB'
+title: nordfriesisch
+subtitle: grammar/lexicon handout to poster presentation
+date: today
+date-format: "YY-MM-DD"
+
 lang: de
 from: markdown-smart
 format:
   html:
     embed-resources: true
   typst-smart: default
+  # pdf: 
+  #   bookdown:: tufte_handout
+
 execute:
   echo: false
 bibliography: LXminor.bib
@@ -28,7 +37,6 @@ show_table <- function(name, df) {
 ::: {}
 :::
 
-# handout poster: friesisch
 vocab source: @wehar_friiskorg_2026
 
 ## vocals

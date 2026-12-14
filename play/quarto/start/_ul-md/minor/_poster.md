@@ -5,5 +5,6 @@
 - as this is my workflow generally, the tech side is served first, and poster content is til abgabe solved with less effort to produce the poster in the end
 
 > poster preview: [open](poster_A0.pdf){.btn .btn-cat}
+> poster session handout: [open](handout-friesisch.pdf){.btn .btn-cat}
 
 - poster (HA) working dir: [open](https://github.com/esteeschwarz/SPUND-LX/tree/main/germanic/HA/minor/){.btn .btn-cat}
