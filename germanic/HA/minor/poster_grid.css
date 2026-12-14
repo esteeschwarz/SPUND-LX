@@ -405,12 +405,19 @@ section.level1.bw {
     /* color: white; */
     width: fit-content;
     height: fit-content;
+        /* margin: 1.5em; */
+
 }
 section.level1.bw > p {
   color: black;
       font-family: monospace;
     /* background-color: lightgrey; */
 
+}
+
+.cell-output-display:not(.no-overflow-x), .knitsql-table:not(.no-overflow-x) {
+    overflow-x: auto;
+    margin-right: 10mm;
 }
 
 section.level1.bw > pre {
@@ -455,8 +462,8 @@ section.level1.bws, section.level1.bws > pre, section.level1.bws.cell.cell-outpu
     /* font-family: monospace; */
     border-radius: 5px;
     /* color: white; */
-    /*width: fit-content;
-    margin: auto;*/
+    /*width: fit-content;*/
+    /* margin: 1.5em; */
 }
 section.level1.bw > h1 {
     background: #e6e6a8;

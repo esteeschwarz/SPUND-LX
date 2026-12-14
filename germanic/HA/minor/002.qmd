@@ -138,7 +138,7 @@ im zuge der arbeit soll der ansatz einer friesischen grammatik, ausgehend vom ko
 # methods / data {#b3}
 als basis zur erstellung der grammatik wurde ein corpus aus wikipedia artikeln (@wikipedia_nordfriisk_2026) automatisiert zusammengestellt (@schwarz_corpus_2026) sowie sprachdaten aus @wehar_friiskorg_2026, @faltings_nei_2023 und @universitat_kiel_fering-oomrang_2002 entnommen. dieses wurde dann in ein *XLFG*-lesbares lexikon (@sec-s11) überführt.
 
-desweiteren wurden erste versuche unternommen, eine regelhafte bereits existierende grammatik (@sec-c12) anzupassen (@wehar_friiskorg_2026), um strukturen zu visualisieren (see @fig-FS). (cf. @clement_xlfg_2026, @clementXLFGanLFGParsing)
+desweiteren wurden erste versuche unternommen, eine regelhafte bereits existierende grammatik (@sec-c12) anzupassen (see @schwarz_handout_2026 on basis of @wehar_friiskorg_2026), um strukturen zu visualisieren (see @fig-FS). (cf. @clement_xlfg_2026, @clementXLFGanLFGParsing)
 
 # c2: zahlen {.bws #c2}
 <!-- ``` `r knitr::kable(plist$boxstat)` ``` -->
@@ -163,9 +163,12 @@ l2<-length(unique(tokens))
 df3<-data.frame(row.names=c("tokens","types"),"frr.wikipedia.org"=c(l1,l2))
 #knitr::kable(df)
 options(scipen=999)
-print(df1)
-cat("------------------\n")
-print(df3)
+#print(df1)
+#cat("------------------\n")
+#print(df3)
+knitr::kable(df1)
+knitr::kable(df3)
+
 ```
 
 <!-- # c1 Vaterunser... {.bw}
@@ -248,7 +251,7 @@ enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis a
 
 ::: {.column-3}
 # results {#b5}
-schon mit nicht sehr viel aufwand lassen sich LFG-konforme visualisierungen mit *xlfg* (@clement_xlfg_2026) bewerkstelligen. diese lassen einblicke in standardabweichende phänomene der dialekte zu. die strenge logik der LFG (cf. @belyaev_core_2023) unterbindet hierbei sofort jeden intuitiv-interpretatorischen versuch, das sprachmodell zu erklären - zugunsten rein formalistischer anschauung. 
+schon mit weniger aufwand lassen sich LFG-konforme visualisierungen mit *XLFG* (@clement_xlfg_2026) bewerkstelligen. diese ermöglichen bereits einblicke in standardabweichende phänomene der dialekte  (Dual, weniger flexionsmorpheme). die strenge logik der LFG (cf. @belyaev_core_2023) unterbindet hierbei sofort jede intuitiv-interpretatorische versuchung, das sprachmodell zu erklären - zugunsten rein formalistischer anschauung. 
 
 # s11: lexicon sample {.bws #sec-s11}
 

@@ -183,3 +183,19 @@ was wären analogien zu 1920? how did world look like russia 1910-30 concerning 
 |engagement with contemporary reality |absolute past                                                           |
 |self-criticism                       |absolute positivity that precludes any problematization                 |
 |parody; humor                        |seriousness                                                             |
+
+
+# 17513.
+## roland barthes, myth
+- studium / punctum [FAC21S, FSGS, fürhoff]
+    - break in reception(understanding) of (photography), disturbance
+- (McLuhan, media-message)
+- *ecriture*
+- sign-signifier-signified
+    - semioliogy: 
+        - signifier > meaning
+        - sign > signification: sign already includes signifier (on the plane of the myth)
+    - arbitrariness of signifier-signified relation here again transposed to signification (myth-form)- meaning.
+- searle: speech acts..., woodcutter-language
+    - talk-to-the-tree
+    - marx: used value vs. exchanged valued
