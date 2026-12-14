@@ -133,12 +133,12 @@ vielfach wird um orts-, flurnamen geforscht und verwandschaften hergestellt:
 (cf. @munske_50_2001)
 
 # questions / tasks {#b2}
-im zuge der arbeit soll der ansatz einer friesischen grammatik, ausgehend vom konzept der LFG (lexical functional grammar) erarbeitet werden, der es schlieszlich ermöglicht, dialektübergreifende (universelle) strukturen festzustellen und zu untersuchen.
+im zuge der arbeit soll der ansatz einer friesischen grammatik, ausgehend vom konzept der LFG (lexical functional grammar, cf. @belyaev_core_2023) erarbeitet werden, der es schlieszlich ermöglicht, dialektübergreifende (universelle) strukturen festzustellen und zu untersuchen.
 
 # methods / data {#b3}
-als basis zur erstellung der grammatik wurde ein corpus aus wikipedia artikeln (@wikipedia_nordfriisk_2026) automatisiert zusammengestellt. (@schwarz_corpus_2026)
+als basis zur erstellung der grammatik wurde ein corpus aus wikipedia artikeln (@wikipedia_nordfriisk_2026) automatisiert zusammengestellt (@schwarz_corpus_2026) sowie sprachdaten aus @wehar_friiskorg_2026, @faltings_nei_2023 und @universitat_kiel_fering-oomrang_2002 entnommen. dieses wurde dann in ein *XLFG*-lesbares lexikon (@sec-s11) überführt.
 
-desweiteren wurden erste versuche unternommen, eine regelhafte bereits existierende grammatik anzupassen um strukturen zu visualisieren (see @fig-FS, @fig-FE). (cf. @clement_xlfg_2026, @wehar_friiskorg_2026)
+desweiteren wurden erste versuche unternommen, eine regelhafte bereits existierende grammatik (@sec-c12) anzupassen (@wehar_friiskorg_2026), um strukturen zu visualisieren (see @fig-FS). (cf. @clement_xlfg_2026, @clementXLFGanLFGParsing)
 
 # c2: zahlen {.bws #c2}
 <!-- ``` `r knitr::kable(plist$boxstat)` ``` -->
@@ -200,6 +200,7 @@ knitr::include_graphics(p)
 ```
 
 # p3
+
 ```{r,eval=T}
 #| fig-cap: 'F-strukture: "de lidj lewe üüb`t eilun" > we see here in the broken F-structure to the right that "leben" cannot satisfy the plain OBJ.patiens parameter (as theres usually no direct object to "leben") and therefore that standard OBJ.patiens directive for VPs is marked "incomplete" and "lewe" here only satisfies the POBJ (preposisional object) function parameter.'
 #| label: "fig-FS"
@@ -239,6 +240,9 @@ knitr::include_graphics("lewe-FE.png")
  #plist$gptplot2 #todo
 ```
 
+# discussion / limitations {#b6}
+enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@eberhard_frisian_2026)
+
 
 :::
 
@@ -246,7 +250,7 @@ knitr::include_graphics("lewe-FE.png")
 # results {#b5}
 schon mit nicht sehr viel aufwand lassen sich LFG-konforme visualisierungen mit *xlfg* (@clement_xlfg_2026) bewerkstelligen. diese lassen einblicke in standardabweichende phänomene der dialekte zu. die strenge logik der LFG (cf. @belyaev_core_2023) unterbindet hierbei sofort jeden intuitiv-interpretatorischen versuch, das sprachmodell zu erklären - zugunsten rein formalistischer anschauung. 
 
-# c3: lexicon sample {.bws #c3}
+# s11: lexicon sample {.bws #sec-s11}
 
 ```{r,eval=T,warning=F} 
 #knitr::kable(plist$sdf)
@@ -262,7 +266,7 @@ print(t3)
 ```
 
 
-# c4: grammar extract {.bws #c4}
+# s12: grammar extract {.bws #sec-c12}
 
 ```{r,eval=T,warning=F,message=F} 
 #knitr::kable(plist$sdf)
@@ -289,8 +293,6 @@ cat(g3)
 #s2
 ```
 
-# discussion / limitations {#b6}
-enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@eberhard_frisian_2026)
 
 :::{#refs}
 # references
