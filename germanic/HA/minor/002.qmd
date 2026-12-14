@@ -144,7 +144,7 @@ desweiteren wurden erste versuche unternommen, eine regelhafte bereits existiere
 <!-- ``` `r knitr::kable(plist$boxstat)` ``` -->
 ```{r,eval=T}
 #| label: "boxstats"
-#| fig-cap: "zahlen..."
+#| fig-cap: ""
 #| warning: false
 #| echo: false
 
@@ -170,6 +170,7 @@ knitr::kable(df1)
 knitr::kable(df3)
 
 ```
+
 
 <!-- # c1 Vaterunser... {.bw}
 `r prompt` -->
@@ -205,7 +206,7 @@ knitr::include_graphics(p)
 # p3
 
 ```{r,eval=T}
-#| fig-cap: 'F-strukture: "de lidj lewe üüb`t eilun" > we see here in the broken F-structure to the right that "leben" cannot satisfy the plain OBJ.patiens parameter (as theres usually no direct object to "leben") and therefore that standard OBJ.patiens directive for VPs is marked "incomplete" and "lewe" here only satisfies the POBJ (preposisional object) function parameter.'
+#| fig-cap: 'F-strukture: "de lidj lewe üüb`t eilun"'
 #| label: "fig-FS"
 #| echo: FALSE
 #| warning: FALSE
@@ -243,9 +244,10 @@ knitr::include_graphics("lewe-FE.png")
  #plist$gptplot2 #todo
 ```
 
-# discussion / limitations {#b6}
-enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. (@eberhard_frisian_2026)
+# discussion {#b6}
+we see here in the righthand broken F-structure of @fig-FS that "leben" cannot satisfy the plain OBJ.patiens parameter (as theres usually no direct object to "leben") and therefore that the standard OBJ.patiens directive for VPs is marked "incomplete" and "lewe" here only satisfies the POBJ (preposisional object) function parameter. this is no frisian grammar phenomen, but illustrates how LFG logic works: if a contraint is not satisfied, the function simply cannot be applied.
 
+since the poster is only presenting the task planned i can not show in detail the results of the grammar development which is due to the paper still linked in header QR where you also find the session handouts.
 
 :::
 

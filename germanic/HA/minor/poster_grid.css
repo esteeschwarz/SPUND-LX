@@ -417,7 +417,9 @@ section.level1.bw > p {
 
 .cell-output-display:not(.no-overflow-x), .knitsql-table:not(.no-overflow-x) {
     overflow-x: auto;
-    margin-right: 10mm;
+    margin-right: 20mm;
+    padding-right: 5mm;
+    padding-bottom: 10mm;
 }
 
 section.level1.bw > pre {
