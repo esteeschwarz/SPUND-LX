@@ -37,17 +37,6 @@ date: '`r format(Sys.time())`'
 - wt sys.date()
 - chk: local no date either: has to be explicit in qml; in docs as formula
 
-```{r,echo=F,eval=T}
-print("engine on...")
-#val <- quarto::quarto_metadata$get("meta")
-#meta <- knitr::metadata
-#params <- meta$
-#val<-params$tmeta
-val.f<-"fixed val"
-val.c<-"{{< meta testmeta >}}"
-mdb<-read.csv("mdb.csv")
-print(mdb)
-```
 
 ### 16155.
 
@@ -87,3 +76,21 @@ testform: `r 3+4`
 ### 17461.kollo
 - moved all 26S files to extra folder
 - try if pages html still there, _26S folder should not be tried render anew, so spare resources
+
+### 17521.local
+- p1, 2 sep repo local/git (tapee)
+
+
+----
+
+```{r,echo=F,eval=T}
+print("engine on...")
+#val <- quarto::quarto_metadata$get("meta")
+#meta <- knitr::metadata
+#params <- meta$
+#val<-params$tmeta
+val.f<-"fixed val"
+val.c<-"{{< meta testmeta >}}"
+mdb<-read.csv("mdb.csv")
+print(mdb)
+```
