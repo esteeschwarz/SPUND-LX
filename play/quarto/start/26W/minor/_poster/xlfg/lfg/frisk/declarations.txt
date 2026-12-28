@@ -1,0 +1,39 @@
+                // Macros
+@s: number:sg;
+@p: number:pl;
+@f: gender:fem;
+@m: gender:masc;
+@mf: gender:masc|fem;
+@n: gender:neuter;
+@fs: @f, @s;
+@ms: @m, @s;
+@ns: @n,@s;
+@fp: @f, @p;
+@mp: @m, @p;
+@p1: PERSON:_1;
+@p2: PERSON:_2;
+@p3: PERSON:_3;
+@pd: number:_dual;
+@d1: @pd,@p1;
+@d2: @pd,@p2;
+@d3: @pd,@p3;
+@fs3: @p3,@fs;
+@ms3: @p3,@ms;
+@ns3: @p3,@ns;
+//@p1s: @p1,@s;
+//@p2p: @p2,@p;
+//@p3p: @p3,@p;
+
+@p1p: NUM_PERS: _pl_1;
+@p1s: NUM_PERS: _sg_1;
+@p2p: NUM_PERS: _pl_2;
+@p3p: NUM_PERS: _pl_3;
+@p2s: NUM_PERS: _sg_2;
+@p3s: NUM_PERS: _sg_3;
+
+// Declared syntactic functions
+syntactic functions: SUBJ, OBJ, POBJ;
+
+// lewe v[PRED:'leben <SUBJ.agent, POBJ>',@p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+
+start_symbol: S;                                                                                                

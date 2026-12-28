@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XLFG version="9.16.2">
+  <VERSION id_project="23" id_version="23">
+    <SENTENCES><SENTENCE GRAMMATICAL="1"><![CDATA[She goes to school every day]]></SENTENCE><SENTENCE GRAMMATICAL="1"><![CDATA[They explained the problem to me]]></SENTENCE><SENTENCE GRAMMATICAL="1"><![CDATA[She depends on her parents]]></SENTENCE><SENTENCE GRAMMATICAL="1"><![CDATA[He listens to music all the time]]></SENTENCE><SENTENCE GRAMMATICAL="1"><![CDATA[The information is incorrect]]></SENTENCE><SENTENCE GRAMMATICAL="0"><![CDATA[They explained to me]]></SENTENCE><SENTENCE GRAMMATICAL="0"><![CDATA[She depends her parents]]></SENTENCE><SENTENCE GRAMMATICAL="0"><![CDATA[He listens music all the time]]></SENTENCE><SENTENCE GRAMMATICAL="0"><![CDATA[The information are incorrect]]></SENTENCE><SENTENCE GRAMMATICAL="1"><![CDATA[John sees a man with a telescope]]></SENTENCE><SENTENCE GRAMMATICAL="1"><![CDATA[John walked]]></SENTENCE><SENTENCE GRAMMATICAL="1"><![CDATA[John reads a book]]></SENTENCE><![CDATA[if (a < b) ...]]></SENTENCES>
+    <DECLARATIONS><![CDATA[// Macros
+@s: number:sg;
+@p: number:pl;
+@f: gender:fem;
+@m: gender:masc;
+@mf: gender:masc|fem;
+@fs: @f, @s;
+@ms: @m, @s;
+@fp: @f, @p;
+@mp: @m, @p;
+
+// Declared syntactic functions
+syntactic functions: SUBJ, OBJ, POBJ;
+
+start_symbol: S;            ]]></DECLARATIONS>
+    <LEXICON><![CDATA[a det[@s];
+faan prep[PRED:'von <OBJ>'];
+en det[@s];
+det det[@s];
+uun prep[PRED:'in <OBJ>'];
+as cj[PRED:'als', @s];
+di det[@s];
+an prep[PRED:'an <OBJ>'];
+diar pr[PRED:'dieser', @s];
+at cj[PRED:'dass', @s];
+faan't prep[PRED:'vom <OBJ>'];
+üüb prep[PRED:'auf <OBJ>'];
+de det[@s];
+prowins cn[PRED:'Provinz', @s];
+lidj cn[PRED:'Leute', @s];
+leit cn[PRED:'Leute', @s];
+hee v[PRED:'hat <SUBJ.agent, OBJ.patient>'];
+san v[PRED:'sein <SUBJ.agent, OBJ.patient>'];
+tu prep[PRED:'zu <OBJ>'];
+e cj[PRED:'ein', @s];
+kwelen cn[PRED:'Quellen', @s];
+of cj[PRED:'oder', @s];
+uun't prep[PRED:'im <OBJ>'];
+mä cj[PRED:'aber', @s];
+fan prep[PRED:'von <OBJ>'];
+hoodsteed cn[PRED:'Hauptstadt', @s];
+wat pr[PRED:'was', @s];
+regiuun cn[PRED:'Region', @s];
+ön prep[PRED:'in <OBJ>'];
+hat v[PRED:'hat <SUBJ.agent, OBJ.patient>'];
+dit det[@s];
+lun cn[PRED:'Land', @s];
+wurd cn[PRED:'Wort', @s];
+foon prep[PRED:'von <OBJ>'];
+üs pr[PRED:'uns', @s];
+es v[PRED:'ist <SUBJ.agent, OBJ.patient>'];
+bi prep[PRED:'bei <OBJ>'];
+hi pr[PRED:'er', @s];
+önj prep[PRED:'in <OBJ>'];
+county cn[PRED:'Grafschaft', @s];
+dat cj[PRED:'dass', @s];
+steed cn[PRED:'Stadt', @s];
+me pr[PRED:'mich', @s];
+slacher cn[PRED:'Schlacht', @s];
+fuar prep[PRED:'vor <OBJ>'];
+man cn[PRED:'Mann', @s];
+juar cn[PRED:'Jahr', @s];
+efter prep[PRED:'nach <OBJ>'];
+uur cn[PRED:'Uhr', @s];
+woort cn[PRED:'Wort', @s];
+jo pr[PRED:'ihr', @s];
+geografii cn[PRED:'Geografie', @s];
+bundesstoot cn[PRED:'Bundesstaat', @s];
+distrikt cn[PRED:'Bezirk', @s];
+än cj[PRED:'und', @s];
+wan cj[PRED:'wenn', @s];
+f prep[PRED:'für <OBJ>'];
+för prep[PRED:'für <OBJ>'];
+hoodstääd cn[PRED:'Hauptstadt', @s];
+department cn[PRED:'Departement', @s];
+wene cn[PRED:'wenige', @s];
+stääd cn[PRED:'Stadt', @s];
+famile cn[PRED:'Familie', @s];
+sin pr[PRED:'sein', @s];
+hää cn[PRED:'Haus', @s];
+struum cn[PRED:'Strom', @s];
+spriaken cn[PRED:'Sprachen', @s];
+ken cn[PRED:'kein', @s];
+tau cn[PRED:'zu', @s];
+et det[@s];
+wurden v[PRED:'wurden <SUBJ.agent, OBJ.patient>'];
+heet v[PRED:'heißt <SUBJ.agent, OBJ.patient>'];
+tö cn[PRED:'zu', @s];
+muar cn[PRED:'Meer', @s];
+gemiine cn[PRED:'Gemeinde', @s];
+önjt cn[PRED:'in', @s];
+juarhunert cn[PRED:'Jahrhundert', @s];
+kris cn[PRED:'Kreis', @s];
+jü pr[PRED:'sie', @s];
+waast v[PRED:'wächst <SUBJ.agent, OBJ.patient>'];
+dial cn[PRED:'Dialekt', @s];
+skööl cn[PRED:'Schule', @s];
+waar cn[PRED:'war', @s];
+kwäle cn[PRED:'Quelle', @s];
+steeden cn[PRED:'Städte', @s];
+komuun cn[PRED:'Kommune', @s];
+auer prep[PRED:'über <OBJ>'];
+daalang cn[PRED:'Tal', @s];
+nööm cn[PRED:'Name', @s];
+bäären cn[PRED:'Kinder', @s];
+läit cn[PRED:'Leute', @s];
+ferwalting cn[PRED:'Verwaltung', @s];
+snaake cn[PRED:'Sprache', @s];
+t prep[PRED:'zu <OBJ>'];
+noch cj[PRED:'noch', @s];
+dü pr[PRED:'du', @s];
+lunkreis cn[PRED:'Landkreis', @s];
+prowinsen cn[PRED:'Provinzen', @s];
+sköölen cn[PRED:'Schulen', @s];
+brükt v[PRED:'benötigt <SUBJ.agent, OBJ.patient>'];
+n prep[PRED:'in <OBJ>'];
+spriak cn[PRED:'Sprache', @s];
+tu't cn[PRED:'zum', @s];
+z prep[PRED:'zu <OBJ>'];
+bejewenhaiden cn[PRED:'Einwohner', @s];
+eilun cn[PRED:'Insel', @s];
+föör prep[PRED:'vor <OBJ>'];
+stoot cn[PRED:'Staat', @s];
+und cj[PRED:'und', @s];
+komt v[PRED:'kommt <SUBJ.agent, OBJ.patient>'];
+persisk adj[PRED:'persisch', @s];
+republiik cn[PRED:'Republik', @s];
+stää cn[PRED:'Stadt', @s];
+al cj[PRED:'schon', @s];
+maaket v[PRED:'macht <SUBJ.agent, OBJ.patient>'];
+gemeenen cn[PRED:'Gemeinden', @s];
+ja cj[PRED:'ja', @s];
+futnuuten cn[PRED:'Fußnoten', @s];
+inboogere cn[PRED:'Einwohner', @s];
+süüdwaast adj[PRED:'südwestlich', @s];
+begand v[PRED:'beginnt <SUBJ.agent, OBJ.patient>'];
+aw cj[PRED:'auch', @s];
+nuurduast adj[PRED:'nordöstlich', @s];
+bi't cn[PRED:'beim', @s];
+ham pr[PRED:'ihn', @s];
+jaft v[PRED:'gab <SUBJ.agent, OBJ.patient>'];
+störwen v[PRED:'sterben <SUBJ.agent, OBJ.patient>'];
+maden cn[PRED:'Mädchen', @s];
+nai adj[PRED:'neu', @s];
+snaaket v[PRED:'spricht <SUBJ.agent, OBJ.patient>'];
+iinwenern cn[PRED:'Einwohner', @s];
+ön't det[@s];
+süüduast adj[PRED:'südöstlich', @s];
+ual adj[PRED:'alt', @s];
+hoodstää cn[PRED:'Hauptstadt', @s];
+kreis cn[PRED:'Kreis', @s];
+foont cn[PRED:'Quelle', @s];
+jaar cn[PRED:'Jahr', @s];
+kumt v[PRED:'kommt <SUBJ.agent, OBJ.patient>'];
+prefektüür cn[PRED:'Präfektur', @s];
+gemeen cn[PRED:'Gemeinde', @s];
+köning adj[PRED:'königlich', @s];
+ombi prep[PRED:'um <OBJ>'];
+stääden cn[PRED:'Städte', @s];
+distrikten cn[PRED:'Bezirke', @s];
+feerfaole v[PRED:'verfallen <SUBJ.agent, OBJ.patient>'];
+histoore cn[PRED:'Geschichte', @s];
+letj adj[PRED:'klein', @s];
+mensken cn[PRED:'Menschen', @s];
+nuurdwaast adj[PRED:'nordwestlich', @s];
+bluat adj[PRED:'blau', @s];
+grens cn[PRED:'Grenze', @s];
+lewe v[PRED:'leben <SUBJ.agent, OBJ.patient>'];
+nuurden cn[PRED:'Norden', @s];
+order cn[PRED:'Ordnung', @s];
+slach cn[PRED:'Schlacht', @s];
+stooten cn[PRED:'Staaten', @s];
+stürwen cn[PRED:'Sterben', @s];
+gud adj[PRED:'gut', @s];
+i prep[PRED:'in <OBJ>'];
+ingelsk adj[PRED:'englisch', @s];
+jeft v[PRED:'gibt <SUBJ.agent, OBJ.patient>'];
+lint cn[PRED:'Land', @s];
+lung adj[PRED:'lang', @s];
+manschne cn[PRED:'Menschen', @s];
+üt prep[PRED:'aus <OBJ>'];
+ütjstürwen v[PRED:'aussterben <SUBJ.agent, OBJ.patient>'];
+üüs pr[PRED:'uns', @s];
+aanj prep[PRED:'an <OBJ>'];
+amt cn[PRED:'Amt', @s];
+amtelk adj[PRED:'amtlich', @s];
+gemeend cn[PRED:'Gemeinde', @s];
+stant cn[PRED:'Stand', @s];
+greks adj[PRED:'griechisch', @s];
+lönjkris cn[PRED:'Landkreis', @s];
+skriiwer cn[PRED:'Schreiber', @s];
+sodenang cn[PRED:'sogenannt', @s];
+kliima cn[PRED:'Klima', @s];
+lewet v[PRED:'lebt <SUBJ.agent, OBJ.patient>'];
+lungemeend adj[PRED:'langgemeindlich', @s];
+menst cn[PRED:'Mensch', @s];
+tjiisk adj[PRED:'chinesisch', @s];
+wurt cn[PRED:'Wort', @s];
+aurdat cn[PRED:'Art', @s];
+guwernement cn[PRED:'Regierung', @s];
+jen pr[PRED:'jener', @s];
+nei adj[PRED:'neu', @s];
+president cn[PRED:'Präsident', @s];
+von cn[PRED:'von', @s];
+fuar't prep[PRED:'vor dem <OBJ>'];
+jüüne cn[PRED:'Süden', @s];
+troch prep[PRED:'durch <OBJ>'];
+twesken prep[PRED:'zwischen <OBJ>'];
+regiuunen cn[PRED:'Regionen', @s];
+rocht cn[PRED:'Recht', @s];
+diiljstoot cn[PRED:'Teilstaat', @s];
+dütsk adj[PRED:'deutsch', @s];
+föl det[@s];
+för't prep[PRED:'für das <OBJ>'];
+luki v[PRED:'schauen <SUBJ.agent, OBJ.patient>'];
+maaget v[PRED:'macht <SUBJ.agent, OBJ.patient>'];
+spaans adj[PRED:'spanisch', @s];
+spräke cn[PRED:'Sprache', @s];
+stroom cn[PRED:'Strom', @s];
+uf prep[PRED:'auf <OBJ>'];
+weeder adj[PRED:'wetterbedingt', @s];
+wus pr[PRED:'wer', @s];
+bluas adj[PRED:'blau', @s];
+departmenten cn[PRED:'Departements', @s];
+dialen cn[PRED:'Dialekte', @s];
+diarfan prep[PRED:'davon <OBJ>'];
+feer cn[PRED:'Feuer', @s];
+fering cn[PRED:'Fering', @s];
+gurt adj[PRED:'groß', @s];
+hüsem cn[PRED:'Häuser', @s];
+juaren cn[PRED:'Jahre', @s];
+kalender cn[PRED:'Kalender', @s];
+miljuun cn[PRED:'Million', @s];
+oner prep[PRED:'unter <OBJ>'];
+partei cn[PRED:'Partei', @s];
+sööwen cn[PRED:'Sieben', @s];
+tuup cn[PRED:'Gruppe', @s];
+ünbekäänd adj[PRED:'unbekannt', @s];
+araabisk adj[PRED:'arabisch', @s];
+ferianigt v[PRED:'vereinigt <SUBJ.agent, OBJ.patient>'];
+flook cn[PRED:'Volk', @s];
+kaam cn[PRED:'Kamm', @s];
+komuunen cn[PRED:'Kommunen', @s];
+miljoon cn[PRED:'Million', @s];
+portugiisk adj[PRED:'portugiesisch', @s];
+üüb't prep[PRED:'auf dem <OBJ>'];
+detdiar det[@s];
+fan't cn[PRED:'vom', @s];
+ferwaltang cn[PRED:'Verwaltung', @s];
+iir cn[PRED:'ihr', @s];
+italjeens adj[PRED:'italienisch', @s];
+kirew v[PRED:'Kirche <SUBJ.agent, OBJ.patient>'];
+leewent cn[PRED:'Leben', @s];
+lunen cn[PRED:'Länder', @s];
+lunkreiser cn[PRED:'Landkreise', @s];
+süüden cn[PRED:'Süden', @s];
+ünlik adj[PRED:'ähnlich', @s];
+weeter cn[PRED:'Wasser', @s];
+wichtag adj[PRED:'wichtig', @s];
+aal det[@s];
+hen pr[PRED:'ihnen', @s];
+höm pr[PRED:'ihnen', @s];
+maaki v[PRED:'machen <SUBJ.agent, OBJ.patient>'];
+plaanten cn[PRED:'Pflanzen', @s];
+plaantenslach cn[PRED:'Pflanzenart', @s];
+skraft cn[PRED:'Kraft', @s];
+skrewen v[PRED:'geschrieben <SUBJ.agent, OBJ.patient>'];
+skul cn[PRED:'Schuld', @s];
+sweedsk adj[PRED:'schwedisch', @s];
+uasten cn[PRED:'Osten', @s];
+autonoom adj[PRED:'autonom', @s];
+diarbi prep[PRED:'dabei <OBJ>'];
+dootem cn[PRED:'Tod', @s];
+futnooten cn[PRED:'Fußnoten', @s];
+fuul cn[PRED:'Fülle', @s];
+ma cn[PRED:'mit', @s];
+norden cn[PRED:'Norden', @s];
+sjineesk adj[PRED:'chinesisch', @s];
+skeepen cn[PRED:'Schiffe', @s];
+spriik v[PRED:'spricht <SUBJ.agent, OBJ.patient>'];
+spriiken v[PRED:'sprechen <SUBJ.agent, OBJ.patient>'];
+struumer cn[PRED:'Ströme', @s];
+tidj cn[PRED:'Zeit', @s];
+un cj[PRED:'und', @s];
+weeterstof cn[PRED:'Wasserstoff', @s];
+wyk cn[PRED:'Woche', @s];
+jam pr[PRED:'euch', @s];
+har pr[PRED:'ihr', @s];
+ik pr[PRED:'ich', @s];
+grut adj[PRED:'groß', @s];
+leet v[PRED:'liegt <SUBJ.agent, OBJ.patient>'];
+gunge v[PRED:'gehen <SUBJ.agent, OBJ.patient>'];]]></LEXICON>
+    <GRAMMAR><![CDATA[S → NP VP
+{
+(↑ SUBJ) = ↓1;
+↑ = ↓2;
+}
+
+NP → [det] det N
+{
+↑ = ↓2;
+↑ = ↓3;
+}
+
+NP → N
+{
+↑ = ↓1;
+}
+
+N → cn
+{
+↑ = ↓1;
+}
+
+NP → pn
+{
+↑ = ↓1;
+}
+
+NP → pr
+{
+↑ = ↓1;
+}
+
+
+VP → v [NP] [PP]
+{
+↑ = ↓1;
+(↑ OBJ) = ↓2;
+(↑ POBJ) = ↓3;
+}
+
+VP → v [PP]
+{
+↑ = ↓1;
+(↑ OBJ) = ↓2;
+}
+
+VP → v adj
+{
+↑ = ↓1;
+(↑ OBJ) = ↓2;
+}
+
+VP → v NP PP
+{
+↑ = ↓1;
+(↑ OBJ) = ↓2;
+↓3 ∈ (↑ MOD);
+}
+
+VP → v PP NP
+{
+↑ = ↓1;
+(↑ OBJ) = ↓2;
+↓3 ∈ (↑ MOD);
+}
+
+N → N PP
+{
+↑=↓1;
+↓2 ∈ (↑ MOD);
+}
+
+PP → prep NP
+{
+↑=↓1;
+(↑ OBJ) = ↓2;
+}
+
+PP → NP
+{
+↑=↓1;
+}
+
+
+]]></GRAMMAR>
+    <OUTPUT_PARAMETERS SCALE="1.35" DRAWFSA="PHRASES" DRAWCS="TREE" DRAWFS="MATRIX" DRAWFE="SYNTACTICAL" DRAWAS="DAG" DRAWOPTIONAL="0" DRAWILLFORMEDFS="1" PARTIALCS="0" COMPACTFS="0" COMPLETENESS="1" COHERENCE="1" CONSISTENCY="1"/>
+  </VERSION>
+</XLFG>
