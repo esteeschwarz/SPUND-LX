@@ -83,6 +83,7 @@ testform: `r 3+4`
 - t4, didn render
 - t5, wrong render dir
 - t6, still
+- t1, sh args
 
 ----
 
