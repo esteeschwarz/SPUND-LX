@@ -48,9 +48,6 @@ meta keys S: $testmeta$
 
 meta include: {{< meta testmeta >}}
 
-val.f: `r val.f`
-
-val.c: `r val.c`
 
 val.i: `r val.i`
 
