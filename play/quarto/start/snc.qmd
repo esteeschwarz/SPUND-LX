@@ -86,7 +86,7 @@ testform: `r 3+4`
 - t1, sh args
 - t2, still args
 - t4, wks. ohne navbar. now try if freezed.
-
+- t5, freezed. cp pdf
 ----
 
 ```{r,echo=F,eval=T}
