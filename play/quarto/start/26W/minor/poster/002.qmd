@@ -12,10 +12,11 @@ format:
   html:
     # css: poster_grid.css
     # css: poster.css
-    theme: Cosmo
-    toc: false
+    # theme: Cosmo
+    # toc: false
     self-contained: false
     include-before-body: css.html
+    navbar: false
     # embed-resources: true
   # pdf:
   #   browser: chrome
