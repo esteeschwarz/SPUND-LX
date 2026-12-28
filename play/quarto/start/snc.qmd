@@ -80,6 +80,8 @@ testform: `r 3+4`
 ### 17521.local
 - p1, 2 sep repo local/git (tapee)
 
+### 17533.local
+- t2, pr
 
 ----
 
