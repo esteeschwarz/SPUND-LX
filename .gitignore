@@ -22,3 +22,5 @@ q
 **/plist.RData
 **/*_files
 **/node_modules
+/.quarto/
+**/*.quarto_ipynb
