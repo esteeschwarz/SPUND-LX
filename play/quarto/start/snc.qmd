@@ -84,6 +84,7 @@ testform: `r 3+4`
 - t2, pr
 - t3, cp issues
 - t4, didn render
+- t5, wrong render dir
 
 ----
 
