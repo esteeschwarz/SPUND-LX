@@ -82,6 +82,7 @@ testform: `r 3+4`
 
 ### 17533.local
 - t2, pr
+- t3, cp issues
 
 ----
 
