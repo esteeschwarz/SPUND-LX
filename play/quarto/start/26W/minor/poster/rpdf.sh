@@ -1,8 +1,8 @@
 
 ## only once in wd
-#npm init -y
-#npm install playwright
-#npx playwright install chromium
+npm init -y
+npm install playwright
+npx playwright install chromium
 
 #cd ~/Documents/GitHub/SPUND-LX/germanic/HA/minor
 cd ~/gith/SPUND-LX/play/quarto/start/26W/minor/poster
