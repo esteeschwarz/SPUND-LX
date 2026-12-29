@@ -1,4 +1,5 @@
-cd $1/play/quarto/start/26W/minor/poster
+wd=$1/play/quarto/start/26W/minor/poster
+cd wd
 
 ## only once in wd
 npm init -y
@@ -10,7 +11,7 @@ npx playwright install chromium
 
 #cd ~/gith/SPUND-LX/germanic/HA/minor
 #quarto render 002.qmd
-node ./render-pdf.mjs $1/$2 $3
+node ./render-pdf.mjs $wd/$2 $3
 #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
 #cp poster_A0.pdf /var/www/html/qt/26W/minor/
 echo "poster finished & copied"
