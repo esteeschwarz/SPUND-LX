@@ -24,7 +24,14 @@ import { chromium } from 'playwright';
 import os from 'os';
 import fs from 'fs';
 import path from 'path';
+import { spawnSync } from "node:child_process";
 
+const [url, outputPdf] = process.argv.slice(2);
+
+if (!url || !outputPdf) {
+  console.error("Usage: node render.mjs <url> <output.pdf>");
+  process.exit(1);
+}
 function findMacPlaywrightChromium() {
   const base =
     process.env.PLAYWRIGHT_BROWSERS_PATH ||
@@ -101,11 +108,26 @@ const browser = await chromium.launch({
 
 const page = await browser.newPage();
 
-await page.goto(`file://${process.cwd()}/002.html`);
+//const [url, outputPdf] = process.argv.slice(2);
+
+// if (!url || !outputPdf) {
+//   console.error("Usage: node render.mjs <url> <output.pdf>");
+//   process.exit(1);
+// }
+
+const chrome = process.env.CHROME_BIN ?? "google-chrome";
+
+// const result = spawnSync(
+//   chrome,
+//   [
+// await page.goto(`file://${process.cwd()}/002.html`);
+// await page.goto(`file://${process.cwd()}/${url}`);
+await page.goto(`file://${url}.html`);
 await page.emulateMedia({ media: 'print' });
 
 await page.pdf({
-  path: 'poster_A0.pdf',
+  // path: `${process.cwd()}/${outputPdf}`,
+  path: `${outputPdf}.pdf`,
   width: '841mm',
   height: '1190mm',
   printBackground: true,
