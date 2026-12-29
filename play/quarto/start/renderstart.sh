@@ -5,8 +5,9 @@ echo $2
 html="index"
 target="/var/www/html/qt"
 pdf="$target/poster_A0.pdf"
+wd=$1/play/quarto/start
+cd $wd
 
-cd $1/play/quarto/start
 
 quarto render . -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir "/var/www/html/qt"
 # cd ~/gith/SPUND-LX/play/quarto/start/26W/minor/poster
@@ -15,7 +16,7 @@ quarto render . -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir "/var/www/htm
 # #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
 # cp poster_A0.pdf /var/www/html/qt/minor/poster/
 echo "render finished <renderstart>, sh rpdf"
-sh $1/26W/minor/poster/rpdf.sh $1 $html $pdf
+sh $wd/26W/minor/poster/rpdf.sh $1 $html $pdf
 ### edit
 echo "rpdf finished..."
 # echo 'cleaning worktree...'
