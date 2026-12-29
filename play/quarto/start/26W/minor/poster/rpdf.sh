@@ -1,5 +1,6 @@
 wd="$1/play/quarto/start/26W/minor/poster"
-cd wd
+ls
+cd $wd
 echo "wd: $wd"
 
 ## only once in wd
