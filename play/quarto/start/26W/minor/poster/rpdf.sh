@@ -1,5 +1,6 @@
 wd=$1/play/quarto/start/26W/minor/poster
 cd wd
+echo $wd
 
 ## only once in wd
 npm init -y
