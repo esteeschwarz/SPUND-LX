@@ -4,7 +4,6 @@ echo $1
 echo $2
 
 cd $1/play/quarto/start
-ls
 
 quarto render . -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir "/var/www/html/qt"
 # cd ~/gith/SPUND-LX/play/quarto/start/26W/minor/poster
