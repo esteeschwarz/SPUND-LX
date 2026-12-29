@@ -2,12 +2,9 @@ echo "... renderstart.sh > "
 echo $0 # $0=scriptname.self
 echo $1
 echo $2
-<<<<<<< HEAD
-=======
 html="index"
 target="/var/www/html/qt"
 pdf="$target/poster_A0.pdf"
->>>>>>> 8582a65b (mod, index, vars. t1)
 
 cd $1/play/quarto/start
 
