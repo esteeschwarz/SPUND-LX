@@ -10,25 +10,25 @@ csl: nature.csl
 suppress-bibliography: false
 reference-location: document
 format:
-html:
+  html:
 # css: poster_grid.css
 # css: poster.css
 # theme: Cosmo
 # toc: false
-self-contained: false
-include-before-body: css.html
-navbar: false
+  self-contained: false
+  include-before-body: css.html
+  navbar: false
 # embed-resources: true
 # pdf:
 # browser: chrome
 citeproc: false
 filters:
-- quarto
-- citeproc.lua
-- citeurl.lua
+  - quarto
+  - citeproc.lua
+  - citeurl.lua
 execute:
-echo: false
-warning: false
+  echo: false
+  warning: false
 #post-render: rpdf.sh
 
 ---
