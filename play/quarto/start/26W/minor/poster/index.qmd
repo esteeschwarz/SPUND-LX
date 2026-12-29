@@ -11,10 +11,10 @@ suppress-bibliography: false
 reference-location: document
 format:
   html:
-# css: poster_grid.css
-# css: poster.css
-# theme: Cosmo
-# toc: false
+  # css: poster_grid.css
+  # css: poster.css
+  # theme: Cosmo
+  # toc: false
   self-contained: false
   include-before-body: css.html
   navbar: false
