@@ -11,13 +11,13 @@ suppress-bibliography: false
 reference-location: document
 format:
   html:
-  # css: poster_grid.css
-  # css: poster.css
-  # theme: Cosmo
-  # toc: false
-  self-contained: false
-  include-before-body: css.html
-  navbar: false
+   # css: poster_grid.css
+   # css: poster.css
+   # theme: Cosmo
+   # toc: false
+   self-contained: false
+   include-before-body: css.html
+   navbar: false
 # embed-resources: true
 # pdf:
 # browser: chrome
@@ -29,7 +29,7 @@ filters:
 execute:
   echo: false
   warning: false
-#post-render: rpdf.sh
+  #post-render: rpdf.sh
 
 ---
 ::: {#logo}

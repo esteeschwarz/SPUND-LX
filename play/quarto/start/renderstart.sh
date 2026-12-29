@@ -16,6 +16,7 @@ quarto render . -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir "/var/www/htm
 # cp poster_A0.pdf /var/www/html/qt/minor/poster/
 echo "render finished <renderstart>, sh rpdf"
 sh $1/26W/minor/poster/rpdf.sh $1 $html $pdf
+### edit
 echo "rpdf finished..."
 # echo 'cleaning worktree...'
 #     git --work-tree="$WORK_DIR" stash --include-untracked -m "stash render"
