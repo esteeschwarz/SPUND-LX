@@ -6,6 +6,7 @@ bibliography:
    #- `r paste0(Sys.getenv("GIT_TOP"),"/SPUND-LX/play/quarto/start/R.bib")`
    #- `r paste0(Sys.getenv("GIT_TOP"),"/SPUND-LX/play/quarto/start/LXminor.bib")`
    - LXminor.bib
+csl: nature.csl 
 suppress-bibliography: false
 reference-location: document
 format:
