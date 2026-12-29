@@ -2,33 +2,33 @@
 title: "Friisk Grammar in Context"
 subtitle: "An essai to apply LFG core concepts to a frisian language corpus"
 author: "Stephan Schwarz – FU Berlin – 2026"
-bibliography: 
-   #- `r paste0(Sys.getenv("GIT_TOP"),"/SPUND-LX/play/quarto/start/R.bib")`
-   #- `r paste0(Sys.getenv("GIT_TOP"),"/SPUND-LX/play/quarto/start/LXminor.bib")`
-   - LXminor.bib
-csl: nature.csl 
+bibliography:
+#- `r paste0(Sys.getenv("GIT_TOP"),"/SPUND-LX/play/quarto/start/R.bib")`
+#- `r paste0(Sys.getenv("GIT_TOP"),"/SPUND-LX/play/quarto/start/LXminor.bib")`
+- LXminor.bib
+csl: nature.csl
 suppress-bibliography: false
 reference-location: document
 format:
-  html:
-    # css: poster_grid.css
-    # css: poster.css
-    # theme: Cosmo
-    # toc: false
-    self-contained: false
-    include-before-body: css.html
-    navbar: false
-    # embed-resources: true
-  # pdf:
-  #   browser: chrome
+html:
+# css: poster_grid.css
+# css: poster.css
+# theme: Cosmo
+# toc: false
+self-contained: false
+include-before-body: css.html
+navbar: false
+# embed-resources: true
+# pdf:
+# browser: chrome
 citeproc: false
 filters:
- - quarto
- - citeproc.lua
- - citeurl.lua
+- quarto
+- citeproc.lua
+- citeurl.lua
 execute:
-  echo: false
-  warning: false
+echo: false
+warning: false
 #post-render: rpdf.sh
 
 ---
@@ -37,15 +37,15 @@ execute:
 :::
 
 ::: {#meta}
-class: [16823] minderheitensprachen  
-tutor: lohmann  
-term: WS26/27  
+class: [16823] minderheitensprachen
+tutor: lohmann
+term: WS26/27
 
 -----
 ![to paper...](qr_ogy-de-minor-poster.png)
-authored: st. schwarz     
-snc: #17481::`r format(Sys.time(),tz = "Europe/Berlin",format = "%Y%m%d(%H.%M)",usetz = TRUE)`      
-[<<< back to paper <<<](https://stschwarz.userpage.fu-berlin.de/links/?title=16823&ref=poster)     
+authored: st. schwarz
+snc: #17481::`r format(Sys.time(),tz = "Europe/Berlin",format = "%Y%m%d(%H.%M)",usetz = TRUE)`
+[<<< back to paper <<<](https://stschwarz.userpage.fu-berlin.de/links/?title=16823&ref=poster)
 :::
 
 ```{r loads, echo=FALSE, warning=F,output=F}
@@ -67,9 +67,9 @@ st1<-stringi::stri_sub(sc,1,200)
 cat(st1)
 
 for(k in s) {
-  as<-k
-  ae<-k+200
-  a<-stringi::stri_sub(sc,as,ae)
+as<-k
+ae<-k+200
+a<-stringi::stri_sub(sc,as,ae)
 # s<-1:100
 #s<-sample(1:length(cs),200)
 
@@ -111,27 +111,27 @@ all.t<-xml_find_all(htm,"*//table")
 ::: {.column-1}
 # overview {#b1}
 ## genealogie
-- insgesamt strittiges forschungsfeld, 
+- insgesamt strittiges forschungsfeld,
 - grundsätzlich: 2 dialektgruppen, 13 dialekte (see @fig-areal)
-  - inseln
-  - festland
-- fundierte sprachwissensch. beschäftigung ab ~1880 
+- inseln
+- festland
+- fundierte sprachwissensch. beschäftigung ab ~1880
 - umstrittene herkunft der dialekte
-  - (möller, bremer): autochtone erstsiedler sylt/amrum/föhr -> "chaucosächsische elemente", verwurzelung richtung englisch
-  - siebs: friesischer ursprung beider gruppen, ausgehend vom ems-weser gebiet
-  - jorgensen: differenzierung ab 9.Jh
+- (möller, bremer): autochtone erstsiedler sylt/amrum/föhr -> "chaucosächsische elemente", verwurzelung richtung englisch
+- siebs: friesischer ursprung beider gruppen, ausgehend vom ems-weser gebiet
+- jorgensen: differenzierung ab 9.Jh
 - "friesische landnahme"
-  - 1. (8.Jh)
-    - inseln, helgoland, höheres eiderstedt, küstenmarschen
-    - vor-friesische restbevölkerung assimiliert
-  - 2. (11.Jh) 
-    - urkundlich d. dän historiographen saxo grammaticus (~1200): "frisia minor", (major: emsmündungsgebiet, ostfriesische mundarten)
+- 1. (8.Jh)
+- inseln, helgoland, höheres eiderstedt, küstenmarschen
+- vor-friesische restbevölkerung assimiliert
+- 2. (11.Jh)
+- urkundlich d. dän historiographen saxo grammaticus (~1200): "frisia minor", (major: emsmündungsgebiet, ostfriesische mundarten)
 
 ## zeugnisse
 vielfach wird um orts-, flurnamen geforscht und verwandschaften hergestellt:
 
 - ON-typ *heim*-Namen: Old*sum*, Alker*sum*, Olver*sum*... > inseln
-- *ing*-Namen: Tönn*ing*, Gard*ing*, Tat*ing* > Eiderstedt, festland; abgelöst durch *büll*-Namen (adän.) 
+- *ing*-Namen: Tönn*ing*, Gard*ing*, Tat*ing* > Eiderstedt, festland; abgelöst durch *büll*-Namen (adän.)
 
 (cf. @munske_50_2001)
 
@@ -179,7 +179,7 @@ knitr::kable(df3)
 `r prompt` -->
 
 <!-- # model explanations {#b4}
-We see in the model summaries that frequency increases are significant (p<0.001) when positing a random effect of lemma (model 1, cf. C4) with an estimate increase of mean frequency (pmw) per lemma by `r c1[3,1]` vs. the intercept (post=FALSE i.e. target[pre]).  -->
+We see in the model summaries that frequency increases are significant (p<0.001) when positing a random effect of lemma (model 1, cf. C4) with an estimate increase of mean frequency (pmw) per lemma by `r c1[3,1]` vs. the intercept (post=FALSE i.e. target[pre]). -->
 
 
 :::
@@ -244,11 +244,11 @@ plist$gplot
 #| warning: FALSE
 
 knitr::include_graphics("lewe-FE.png")
- #plist$gptplot2 #todo
+#plist$gptplot2 #todo
 ```
 
 # discussion {#b6}
-we see here in the righthand broken F-structure of @fig-FS that "leben" cannot satisfy the plain OBJ.patiens parameter (as theres usually no direct object to "leben") and therefore the standard OBJ.patiens directive for VPs is marked "incomplete" while "lewe" here only satisfies the POBJ (preposisional object) affordance. this is no frisian grammar phenomen, but illustrates how LFG logic works: if a contraint is not satisfied, the function simply cannot be applied.
+we see here in the righthand broken F-structure of @fig-FS that "leben" cannot satisfy the plain OBJ.patiens parameter (as theres usually no direct object to "leben") and therefore the standard OBJ.patiens directive for VPs is marked "incomplete" while "lewe" here only satisfies the POBJ (preposisional object) constraint. this is no frisian grammar phenomen, but illustrates how LFG logic works: if an affordance is not satisfied, the function simply cannot be applied.
 
 since the poster is only presenting the task planned i can not show in detail the results of the grammar development which is due to the paper still linked in header QR where you also find the session handouts.
 
@@ -256,11 +256,11 @@ since the poster is only presenting the task planned i can not show in detail th
 
 ::: {.column-3}
 # results {#b5}
-schon mit weniger aufwand lassen sich LFG-konforme visualisierungen mit *XLFG* (@clement_xlfg_2026) bewerkstelligen. diese ermöglichen bereits einblicke in standardabweichende phänomene der dialekte  (Dual, weniger flexionsmorpheme). die strenge logik der LFG (cf. @belyaev_core_2023) unterbindet hierbei sofort jede intuitiv-interpretatorische versuchung, das sprachmodell zu erklären - zugunsten rein formalistischer anschauung. 
+schon mit weniger aufwand lassen sich LFG-konforme visualisierungen mit *XLFG* (@clement_xlfg_2026) bewerkstelligen. diese ermöglichen bereits einblicke in standardabweichende phänomene der dialekte (Dual, weniger flexionsmorpheme). die strenge logik der LFG (cf. @belyaev_core_2023) unterbindet hierbei sofort jede intuitiv-interpretatorische versuchung, das sprachmodell zu erklären - zugunsten rein formalistischer anschauung.
 
 # s11: lexicon sample {.bws #sec-s11}
 
-```{r,eval=T,warning=F} 
+```{r,eval=T,warning=F}
 #knitr::kable(plist$sdf)
 t<-readLines("xlfg/lfg/frisk/lex-add.txt")
 t<-t[t!=""]
@@ -276,7 +276,7 @@ print(t3)
 
 # s12: grammar extract {.bws #sec-c12}
 
-```{r,eval=T,warning=F,message=F} 
+```{r,eval=T,warning=F,message=F}
 #knitr::kable(plist$sdf)
 # print(summary(plist$lme$lm1))
 # anova(plist$lme$lm1)
