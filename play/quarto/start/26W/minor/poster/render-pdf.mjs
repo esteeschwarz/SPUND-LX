@@ -134,7 +134,7 @@ await page.emulateMedia({ media: 'print' });
 
 await page.pdf({
   // path: `${process.cwd()}/${outputPdf}`,
-  path: `${outputPdf}.pdf`,
+  path: `${wd}/${outputPdf}.pdf`,
   width: '841mm',
   height: '1190mm',
   printBackground: true,

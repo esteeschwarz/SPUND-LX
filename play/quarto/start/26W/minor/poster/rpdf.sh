@@ -1,5 +1,5 @@
 # > /start/renderstart.sh
-wd="$1/play/quarto/start/26W/minor/poster"
+wd=$1
 www=$2/26W/minor/poster
 target=$1
 #ls
@@ -18,7 +18,7 @@ npx playwright install chromium
 
 #cd ~/Documents/GitHub/SPUND-LX/germanic/HA/minor
 #cp /var/www/html/qt/26W/minor/poster/002.html .
-cp $www/$3.html .
+#cp $www/$3.html .
 #ls
 #cd ~/gith/SPUND-LX/germanic/HA/minor
 #quarto render 002.qmd
