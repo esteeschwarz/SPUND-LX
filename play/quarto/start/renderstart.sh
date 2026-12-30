@@ -22,3 +22,6 @@ echo "renderstart.sh finished..."
 # echo 'cleaning worktree...'
 #     git --work-tree="$WORK_DIR" stash --include-untracked -m "stash render"
 #     git --work-tree="$WORK_DIR" clean -fd
+
+# snc
+# 1.
