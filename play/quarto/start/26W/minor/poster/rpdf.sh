@@ -6,7 +6,9 @@ echo "wd: $wd"
 ls
 
 ## only once in wd
-nvm use 20
+#nvm use 20
+export PATH="$HOME/.nvm/versions/node/v20.20.2/bin:$PATH"
+node -v
 npm init -y
 npm install playwright
 npx playwright install chromium
