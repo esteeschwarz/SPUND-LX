@@ -16,7 +16,7 @@ quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir "/var/www/h
 # #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
 # cp poster_A0.pdf /var/www/html/qt/minor/poster/
 echo "render finished <renderstart>, sh rpdf"
-sh $wd/26W/minor/poster/rpdf.sh $1 $html $pdf
+sh $wd/26W/minor/poster/rpdf.sh $1 $target $html $pdf
 ### edit
 echo "renderstart.sh finished..."
 # echo 'cleaning worktree...'
