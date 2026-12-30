@@ -4,14 +4,14 @@
     "href": "snc.html",
     "title": "SNC",
     "section": "",
-    "text": "to commit\n\n\n\ntrigger wf\nsite 004\nwf cp -ar to copy site-libs\nls output: chk libs.\nwith new wf, rsync in image installed: no, –no-delete unknown\nt4, test on m12, wks.\nt5: site_libs was in ignore. rm.\nt6\n\n\n\n\n\npdf/html conf in wolf wks. now try in qyml global wt assets, rm all child config.\n\n\n\n\n\nfont georgia missing, installed in container.\nt1\ncontainer success, t2\nmissed output dir\nDCLX template wks.\nm12: pull &gt; render play/pages, chk.o\nm9\ninvalid date? didnt render?\nwo format but still i. date\nwt sys.date()\nchk: local no date either: has to be explicit in qml; in docs as formula\n\n\n\n[1] \"engine on...\"\n\n\n                update length   push\n1  2026-11-01 08:58:13      0   init\n2  2026-11-01 11:12:13   3584 sqlite\n3  2026-11-01 17:24:20   3584 sqlite\n4  2026-11-01 17:40:39   3584 sqlite\n5  2026-11-01 20:21:35   3584 sqlite\n6  2026-11-02 04:18:32   3584 sqlite\n7  2026-11-02 05:24:39   3584 sqlite\n8  2026-11-02 06:01:49   3584 sqlite\n9  2026-11-02 07:14:38   3584 sqlite\n10 2026-11-02 11:24:39   3584 sqlite\n11 2026-11-02 18:00:55   3584 sqlite\n12 2026-11-02 18:22:45   3584 sqlite\n13 2026-11-02 19:20:52   3598  RData\n14 2026-11-04 14:18:10   3731 sqlite\n15 2026-11-07 11:57:54   3731 sqlite\n16 2026-11-07 14:40:03   3731 sqlite\n17 2026-11-07 15:09:49   3731 sqlite\n18 2026-11-08 04:55:02   3731 sqlite\n19 2026-11-09 06:53:03   3771 sqlite\n20 2026-11-09 14:48:26   3771 sqlite\n21 2026-11-14 17:35:43   3771 sqlite\n22 2026-11-14 19:01:14   3771 sqlite\n23 2026-11-15 19:05:55   3771 sqlite\n24 2026-11-16 10:56:05   3878 sqlite\n25 2026-11-19 05:37:38   4147  RData\n26 2026-11-21 14:58:53   4147  RData\n27 2026-11-25 07:26:09   4147  RData\n28 2026-11-25 15:18:20   4147  RData\n29 2026-12-05 17:42:49   4147  RData\n30 2026-12-07 07:01:59   4147  RData\n31 2026-12-07 19:01:29   4710 sqlite\n32 2026-12-09 15:12:34   4710 sqlite\n33 2026-12-10 17:29:35   4710 sqlite\n34 2026-12-14 05:07:05   4710 sqlite\n35 2026-12-14 06:54:31   4710 sqlite\n36 2026-12-14 09:06:20   4710 sqlite\n37 2026-12-14 10:48:08   4710 sqlite\n38 2026-12-14 13:18:30   4710 sqlite\n39 2026-12-14 18:14:06   4710 sqlite\n40 2026-12-14 19:07:55   4710 sqlite\n41 2026-12-24 03:57:02   4710 sqlite\n42 2026-12-27 09:24:34   4710 sqlite\n\n\n\n\n\n\ngit hash from wf. not.\n\nmeta keys S: \\(testmeta\\)\nmeta include: 16156.t1\nval.f: fixed val\nval.c: 16156.t1\nval.i: 16156.t1\ntestform: 7\n\nengine has to be loaded before execution.\nno access to -M data via \\(x (tmeta:\\)value)\nwks in devcontainer\n\n\n\n\n\nnew ghcr container, try wk.\ntinytex issue, t2. solved.\n\n\n\n\n\newa.t1\nauto anno/bib\ninit paper issue, wks.\n\n\n\n\n\ntapee.pos.wf.t1\ngit-top not fetched, t3\n\n\n\n\n\nmoved all 26S files to extra folder\ntry if pages html still there, _26S folder should not be tried render anew, so spare resources"
+    "text": "to commit\n\n\n\ntrigger wf\nsite 004\nwf cp -ar to copy site-libs\nls output: chk libs.\nwith new wf, rsync in image installed: no, –no-delete unknown\nt4, test on m12, wks.\nt5: site_libs was in ignore. rm.\nt6\n\n\n\n\n\npdf/html conf in wolf wks. now try in qyml global wt assets, rm all child config.\n\n\n\n\n\nfont georgia missing, installed in container.\nt1\ncontainer success, t2\nmissed output dir\nDCLX template wks.\nm12: pull &gt; render play/pages, chk.o\nm9\ninvalid date? didnt render?\nwo format but still i. date\nwt sys.date()\nchk: local no date either: has to be explicit in qml; in docs as formula\n\n\n\n\n\ngit hash from wf. not.\n\nmeta keys S: \\(testmeta\\)\nmeta include: 16156.t1\nval.i: 16156.t1\ntestform: 7\n\nengine has to be loaded before execution.\nno access to -M data via \\(x (tmeta:\\)value)\nwks in devcontainer\n\n\n\n\n\nnew ghcr container, try wk.\ntinytex issue, t2. solved.\n\n\n\n\n\newa.t1\nauto anno/bib\ninit paper issue, wks.\n\n\n\n\n\ntapee.pos.wf.t1\ngit-top not fetched, t3\n\n\n\n\n\nmoved all 26S files to extra folder\ntry if pages html still there, _26S folder should not be tried render anew, so spare resources\n\n\n\n\n\np1, 2 sep repo local/git (tapee)\n\n\n\n\n\nt2, pr\nt3, cp issues\nt4, didn render\nt5, wrong render dir\nt6, still\nt1, sh args\nt2, still args\nt4, wks. ohne navbar. now try if freezed.\n\n\n\n\n[1] \"engine on...\"\n\n\n                update length   push\n1  2026-11-01 08:58:13      0   init\n2  2026-11-01 11:12:13   3584 sqlite\n3  2026-11-01 17:24:20   3584 sqlite\n4  2026-11-01 17:40:39   3584 sqlite\n5  2026-11-01 20:21:35   3584 sqlite\n6  2026-11-02 04:18:32   3584 sqlite\n7  2026-11-02 05:24:39   3584 sqlite\n8  2026-11-02 06:01:49   3584 sqlite\n9  2026-11-02 07:14:38   3584 sqlite\n10 2026-11-02 11:24:39   3584 sqlite\n11 2026-11-02 18:00:55   3584 sqlite\n12 2026-11-02 18:22:45   3584 sqlite\n13 2026-11-02 19:20:52   3598  RData\n14 2026-11-04 14:18:10   3731 sqlite\n15 2026-11-07 11:57:54   3731 sqlite\n16 2026-11-07 14:40:03   3731 sqlite\n17 2026-11-07 15:09:49   3731 sqlite\n18 2026-11-08 04:55:02   3731 sqlite\n19 2026-11-09 06:53:03   3771 sqlite\n20 2026-11-09 14:48:26   3771 sqlite\n21 2026-11-14 17:35:43   3771 sqlite\n22 2026-11-14 19:01:14   3771 sqlite\n23 2026-11-15 19:05:55   3771 sqlite\n24 2026-11-16 10:56:05   3878 sqlite\n25 2026-11-19 05:37:38   4147  RData\n26 2026-11-21 14:58:53   4147  RData\n27 2026-11-25 07:26:09   4147  RData\n28 2026-11-25 15:18:20   4147  RData\n29 2026-12-05 17:42:49   4147  RData\n30 2026-12-07 07:01:59   4147  RData\n31 2026-12-07 19:01:29   4710 sqlite\n32 2026-12-09 15:12:34   4710 sqlite\n33 2026-12-10 17:29:35   4710 sqlite\n34 2026-12-14 05:07:05   4710 sqlite\n35 2026-12-14 06:54:31   4710 sqlite\n36 2026-12-14 09:06:20   4710 sqlite\n37 2026-12-14 10:48:08   4710 sqlite\n38 2026-12-14 13:18:30   4710 sqlite\n39 2026-12-14 18:14:06   4710 sqlite\n40 2026-12-14 19:07:55   4710 sqlite\n41 2026-12-24 03:57:02   4710 sqlite\n42 2026-12-27 09:24:34   4710 sqlite\n43 2026-12-30 08:49:11   4710 sqlite"
   },
   {
     "objectID": "snc.html#snc",
     "href": "snc.html#snc",
     "title": "SNC",
     "section": "",
-    "text": "to commit\n\n\n\ntrigger wf\nsite 004\nwf cp -ar to copy site-libs\nls output: chk libs.\nwith new wf, rsync in image installed: no, –no-delete unknown\nt4, test on m12, wks.\nt5: site_libs was in ignore. rm.\nt6\n\n\n\n\n\npdf/html conf in wolf wks. now try in qyml global wt assets, rm all child config.\n\n\n\n\n\nfont georgia missing, installed in container.\nt1\ncontainer success, t2\nmissed output dir\nDCLX template wks.\nm12: pull &gt; render play/pages, chk.o\nm9\ninvalid date? didnt render?\nwo format but still i. date\nwt sys.date()\nchk: local no date either: has to be explicit in qml; in docs as formula\n\n\n\n[1] \"engine on...\"\n\n\n                update length   push\n1  2026-11-01 08:58:13      0   init\n2  2026-11-01 11:12:13   3584 sqlite\n3  2026-11-01 17:24:20   3584 sqlite\n4  2026-11-01 17:40:39   3584 sqlite\n5  2026-11-01 20:21:35   3584 sqlite\n6  2026-11-02 04:18:32   3584 sqlite\n7  2026-11-02 05:24:39   3584 sqlite\n8  2026-11-02 06:01:49   3584 sqlite\n9  2026-11-02 07:14:38   3584 sqlite\n10 2026-11-02 11:24:39   3584 sqlite\n11 2026-11-02 18:00:55   3584 sqlite\n12 2026-11-02 18:22:45   3584 sqlite\n13 2026-11-02 19:20:52   3598  RData\n14 2026-11-04 14:18:10   3731 sqlite\n15 2026-11-07 11:57:54   3731 sqlite\n16 2026-11-07 14:40:03   3731 sqlite\n17 2026-11-07 15:09:49   3731 sqlite\n18 2026-11-08 04:55:02   3731 sqlite\n19 2026-11-09 06:53:03   3771 sqlite\n20 2026-11-09 14:48:26   3771 sqlite\n21 2026-11-14 17:35:43   3771 sqlite\n22 2026-11-14 19:01:14   3771 sqlite\n23 2026-11-15 19:05:55   3771 sqlite\n24 2026-11-16 10:56:05   3878 sqlite\n25 2026-11-19 05:37:38   4147  RData\n26 2026-11-21 14:58:53   4147  RData\n27 2026-11-25 07:26:09   4147  RData\n28 2026-11-25 15:18:20   4147  RData\n29 2026-12-05 17:42:49   4147  RData\n30 2026-12-07 07:01:59   4147  RData\n31 2026-12-07 19:01:29   4710 sqlite\n32 2026-12-09 15:12:34   4710 sqlite\n33 2026-12-10 17:29:35   4710 sqlite\n34 2026-12-14 05:07:05   4710 sqlite\n35 2026-12-14 06:54:31   4710 sqlite\n36 2026-12-14 09:06:20   4710 sqlite\n37 2026-12-14 10:48:08   4710 sqlite\n38 2026-12-14 13:18:30   4710 sqlite\n39 2026-12-14 18:14:06   4710 sqlite\n40 2026-12-14 19:07:55   4710 sqlite\n41 2026-12-24 03:57:02   4710 sqlite\n42 2026-12-27 09:24:34   4710 sqlite\n\n\n\n\n\n\ngit hash from wf. not.\n\nmeta keys S: \\(testmeta\\)\nmeta include: 16156.t1\nval.f: fixed val\nval.c: 16156.t1\nval.i: 16156.t1\ntestform: 7\n\nengine has to be loaded before execution.\nno access to -M data via \\(x (tmeta:\\)value)\nwks in devcontainer\n\n\n\n\n\nnew ghcr container, try wk.\ntinytex issue, t2. solved.\n\n\n\n\n\newa.t1\nauto anno/bib\ninit paper issue, wks.\n\n\n\n\n\ntapee.pos.wf.t1\ngit-top not fetched, t3\n\n\n\n\n\nmoved all 26S files to extra folder\ntry if pages html still there, _26S folder should not be tried render anew, so spare resources"
+    "text": "to commit\n\n\n\ntrigger wf\nsite 004\nwf cp -ar to copy site-libs\nls output: chk libs.\nwith new wf, rsync in image installed: no, –no-delete unknown\nt4, test on m12, wks.\nt5: site_libs was in ignore. rm.\nt6\n\n\n\n\n\npdf/html conf in wolf wks. now try in qyml global wt assets, rm all child config.\n\n\n\n\n\nfont georgia missing, installed in container.\nt1\ncontainer success, t2\nmissed output dir\nDCLX template wks.\nm12: pull &gt; render play/pages, chk.o\nm9\ninvalid date? didnt render?\nwo format but still i. date\nwt sys.date()\nchk: local no date either: has to be explicit in qml; in docs as formula\n\n\n\n\n\ngit hash from wf. not.\n\nmeta keys S: \\(testmeta\\)\nmeta include: 16156.t1\nval.i: 16156.t1\ntestform: 7\n\nengine has to be loaded before execution.\nno access to -M data via \\(x (tmeta:\\)value)\nwks in devcontainer\n\n\n\n\n\nnew ghcr container, try wk.\ntinytex issue, t2. solved.\n\n\n\n\n\newa.t1\nauto anno/bib\ninit paper issue, wks.\n\n\n\n\n\ntapee.pos.wf.t1\ngit-top not fetched, t3\n\n\n\n\n\nmoved all 26S files to extra folder\ntry if pages html still there, _26S folder should not be tried render anew, so spare resources\n\n\n\n\n\np1, 2 sep repo local/git (tapee)\n\n\n\n\n\nt2, pr\nt3, cp issues\nt4, didn render\nt5, wrong render dir\nt6, still\nt1, sh args\nt2, still args\nt4, wks. ohne navbar. now try if freezed.\n\n\n\n\n[1] \"engine on...\"\n\n\n                update length   push\n1  2026-11-01 08:58:13      0   init\n2  2026-11-01 11:12:13   3584 sqlite\n3  2026-11-01 17:24:20   3584 sqlite\n4  2026-11-01 17:40:39   3584 sqlite\n5  2026-11-01 20:21:35   3584 sqlite\n6  2026-11-02 04:18:32   3584 sqlite\n7  2026-11-02 05:24:39   3584 sqlite\n8  2026-11-02 06:01:49   3584 sqlite\n9  2026-11-02 07:14:38   3584 sqlite\n10 2026-11-02 11:24:39   3584 sqlite\n11 2026-11-02 18:00:55   3584 sqlite\n12 2026-11-02 18:22:45   3584 sqlite\n13 2026-11-02 19:20:52   3598  RData\n14 2026-11-04 14:18:10   3731 sqlite\n15 2026-11-07 11:57:54   3731 sqlite\n16 2026-11-07 14:40:03   3731 sqlite\n17 2026-11-07 15:09:49   3731 sqlite\n18 2026-11-08 04:55:02   3731 sqlite\n19 2026-11-09 06:53:03   3771 sqlite\n20 2026-11-09 14:48:26   3771 sqlite\n21 2026-11-14 17:35:43   3771 sqlite\n22 2026-11-14 19:01:14   3771 sqlite\n23 2026-11-15 19:05:55   3771 sqlite\n24 2026-11-16 10:56:05   3878 sqlite\n25 2026-11-19 05:37:38   4147  RData\n26 2026-11-21 14:58:53   4147  RData\n27 2026-11-25 07:26:09   4147  RData\n28 2026-11-25 15:18:20   4147  RData\n29 2026-12-05 17:42:49   4147  RData\n30 2026-12-07 07:01:59   4147  RData\n31 2026-12-07 19:01:29   4710 sqlite\n32 2026-12-09 15:12:34   4710 sqlite\n33 2026-12-10 17:29:35   4710 sqlite\n34 2026-12-14 05:07:05   4710 sqlite\n35 2026-12-14 06:54:31   4710 sqlite\n36 2026-12-14 09:06:20   4710 sqlite\n37 2026-12-14 10:48:08   4710 sqlite\n38 2026-12-14 13:18:30   4710 sqlite\n39 2026-12-14 18:14:06   4710 sqlite\n40 2026-12-14 19:07:55   4710 sqlite\n41 2026-12-24 03:57:02   4710 sqlite\n42 2026-12-27 09:24:34   4710 sqlite\n43 2026-12-30 08:49:11   4710 sqlite"
   },
   {
     "objectID": "test/modeling/synthetic_gen_7d-1.html",
@@ -487,21 +487,14 @@
     "href": "26W/minor/002-poster.html#snc",
     "title": "poster",
     "section": "snc",
-    "text": "snc\n\nthis is only a placeholder yet for poster presentation landing page in KW51\nas this is my workflow generally, the tech side is served first, and poster content is til abgabe solved with less effort to produce the poster in the end\n\n\nposter preview: open\nposter session handout: open\nposter (HA) working dir: open"
+    "text": "snc\n\nthis is only a placeholder yet for poster presentation landing page in KW51\nas this is my workflow generally, the tech side is served first, and poster content is til abgabe solved with less effort to produce the poster in the end\n\n\nposter preview: open\nposter session handout: open\nposter (HA) working dir: open\nposter html: open"
   },
   {
-    "objectID": "pdfpaper/001/uwolf-offset.html",
-    "href": "pdfpaper/001/uwolf-offset.html",
-    "title": "12293.wolf gossip satz für satz",
+    "objectID": "26W/minor/poster/xlfg/xlfg.html",
+    "href": "26W/minor/poster/xlfg/xlfg.html",
+    "title": "004",
     "section": "",
-    "text": "[1] \"engine on...\""
-  },
-  {
-    "objectID": "pdfpaper/001/uwolf-offset.html#footnotes",
-    "href": "pdfpaper/001/uwolf-offset.html#footnotes",
-    "title": "12293.wolf gossip satz für satz",
-    "section": "Footnotes",
-    "text": "Footnotes\n\n\nWolf, U. Etymologischer Gossip im Gedicht. In: Braun, M., & Thill, H. (2018). Aus Mangel an Beweisen : deutsche Lyrik 2008-2018 / herausgegeben von Michael Braun und Hans Thill. Heidelberg: Wunderhorn.↩︎\nDembeck, T., Parr, R., & Küpper, T. (2017). Literatur und Mehrsprachigkeit : ein Handbuch / Till Dembeck/Rolf Parr (Hrsg.) ; unter Mitarbeit von Thomas Küpper. Tübingen: Narr Francke Attempto.↩︎\nPrammer, T., Vescoli, C., & Erb, E. (2021). Was für Sätze : Zu Ilse Aichinger / Theresia Prammer, Christine Vescoli (Hg.) ; Elke Erb, Uljana Wolf, Monika Rinck, Ruth Klüger, Marlene Streeruwitz [und weitere]. (1. Auflage). Wien: Edition Korrespondenzen.↩︎\nGramling, D. (2016). Zur Mehrsprachigkeitsforschung in der interkulturellen Literaturwissenschaft: Wende, Romanze, Rückkehr? Zeitschrift für interkulturelle Germanistik, 7(1), 133–150. https://doi.org/10.14361/zig-2016-0109↩︎\nMeibauer, J., Demske, U., Geilfuß-Wolfgang, J., Pafel, J., Ramers, K. H., Rothweiler, M., & Steinbach, M. (2015). Einführung in die germanistische Linguistik (3., überarbeitete und aktualisierte Auflage). https://doi.org/10.1007/978-3-476-05424-1↩︎"
+    "text": "from pylfg import build_parse_trees\n\n\n\n\nsentence = \"the cat sits on the mat\"\nsentence = \"she kisses the cat\"\n\n# load grammar and lexicon\ngrammar = load_grammar(\"lfg/lfg-02-sample/eng-sample-gram.txt\")\nlexicon = load_lexicon(\"lfg/lfg-02-sample/eng-sample-lex.txt\")\nLexicon = load_lexicon(\"lfg/lfg-02-sample/eng-sample-lex.txt\")\n\n# parse sentence\ntrees = build_parse_trees(sentence, grammar, lexicon)\n\n# print the first parse tree\nprint(trees[0])\n\n\nTraceback (most recent call last):\n\n\n\n  File /usr/share/positron/resources/app/extensions/positron-python/python_files/lib/ipykernel/py3/IPython/core/interactiveshell.py:3579 in run_code\n\n    exec(code_obj, self.user_global_ns, self.user_ns)\n\n\n\n  Cell In[1], line 1\n\n    from pylfg import build_parse_trees\n\n\n\n  File ~/gith/.venv/lib/python3.12/site-packages/pylfg/__init__.py:2\n\n    from .parser import parse_lexicon, parse_grammar, build_parse_trees\n\n\n\n  File ~/gith/.venv/lib/python3.12/site-packages/pylfg/parser.py:17\n\n    from .parse_tree import LFGParseTree, LFGParseTreeNode, LFGParseTreeNodeF\n\n\n\n  File ~/gith/.venv/lib/python3.12/site-packages/pylfg/parse_tree.py:70\n\n    def calculate_e_structure(self):\n\n                                    ^\n\nIndentationError: unindent does not match any outer indentation level"
   },
   {
     "objectID": "glossar.html",
@@ -684,6 +677,111 @@
     "title": "glossar",
     "section": "Z",
     "text": "Z\n\nzipfs law"
+  },
+  {
+    "objectID": "pdfpaper/001/uwolf-offset.html",
+    "href": "pdfpaper/001/uwolf-offset.html",
+    "title": "12293.wolf gossip satz für satz",
+    "section": "",
+    "text": "[1] \"engine on...\""
+  },
+  {
+    "objectID": "pdfpaper/001/uwolf-offset.html#footnotes",
+    "href": "pdfpaper/001/uwolf-offset.html#footnotes",
+    "title": "12293.wolf gossip satz für satz",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nWolf, U. Etymologischer Gossip im Gedicht. In: Braun, M., & Thill, H. (2018). Aus Mangel an Beweisen : deutsche Lyrik 2008-2018 / herausgegeben von Michael Braun und Hans Thill. Heidelberg: Wunderhorn.↩︎\nDembeck, T., Parr, R., & Küpper, T. (2017). Literatur und Mehrsprachigkeit : ein Handbuch / Till Dembeck/Rolf Parr (Hrsg.) ; unter Mitarbeit von Thomas Küpper. Tübingen: Narr Francke Attempto.↩︎\nPrammer, T., Vescoli, C., & Erb, E. (2021). Was für Sätze : Zu Ilse Aichinger / Theresia Prammer, Christine Vescoli (Hg.) ; Elke Erb, Uljana Wolf, Monika Rinck, Ruth Klüger, Marlene Streeruwitz [und weitere]. (1. Auflage). Wien: Edition Korrespondenzen.↩︎\nGramling, D. (2016). Zur Mehrsprachigkeitsforschung in der interkulturellen Literaturwissenschaft: Wende, Romanze, Rückkehr? Zeitschrift für interkulturelle Germanistik, 7(1), 133–150. https://doi.org/10.14361/zig-2016-0109↩︎\nMeibauer, J., Demske, U., Geilfuß-Wolfgang, J., Pafel, J., Ramers, K. H., Rothweiler, M., & Steinbach, M. (2015). Einführung in die germanistische Linguistik (3., überarbeitete und aktualisierte Auflage). https://doi.org/10.1007/978-3-476-05424-1↩︎"
+  },
+  {
+    "objectID": "26W/minor/poster/handout-friesisch.html",
+    "href": "26W/minor/poster/handout-friesisch.html",
+    "title": "nordfriesisch",
+    "section": "",
+    "text": "the vocabulary is created from Wehar (2026) and here only showing the Sölring (Sylter) dialect."
+  },
+  {
+    "objectID": "26W/minor/poster/handout-friesisch.html#vocals",
+    "href": "26W/minor/poster/handout-friesisch.html#vocals",
+    "title": "nordfriesisch",
+    "section": "vocals",
+    "text": "vocals\n\n\n\n\n\n\n\n\n\n\n\nSöl'ring\nBeispielwort\nIPA\nHochdeutsch\n\n\n\n\na\nhart 'hart'\n/a/\nam\n\n\nā\nārem 'arm'\n/aː/\nhaben\n\n\naa\nhaa 'haben'\n/oː/\nOfen\n\n\ne\nSne 'Schnee'\n/ɛ/\nessen\n\n\nē\nSērk 'Kirche'\n/ɛː/\nÄhre\n\n\nee\nSee 'Meer'\n/eː/\nleben\n\n\ni\nmilj 'mild'\n/ɪ/\nin\n\n\n\ndi 'der'\n/ə/1\ngefallen\n\n\n\nin (- ing) Liigning 'Niederung'\n/i/\nwie in liegen nur kurz\n\n\nii\nnii 'neu'\n/iː/\nwie\n\n\no\noler 'nie'\n/ɔ/\noffen\n\n\noo\nhoog 'hoch'\n/oː/\nOfen\n\n\nö\nsöner 'ohne'\n/œ/\nöffnen\n\n\nöö\ntöögen 'gegen'\n/øː/\nlösen\n\n\nu\njung 'jung'\n/ʊ/\nund\n\n\nuu\nUurt 'Wort'\n/uː/\nHut\n\n\nü\nKü 'Kuh'\n/ʏ/\nMüll\n\n\nüü\nKüül 'Kuhle'\n/yː/\nMühe"
+  },
+  {
+    "objectID": "26W/minor/poster/handout-friesisch.html#diphtongs",
+    "href": "26W/minor/poster/handout-friesisch.html#diphtongs",
+    "title": "nordfriesisch",
+    "section": "diphtongs",
+    "text": "diphtongs\n\n\n\n\n\n\n\n\n\n\n\nSöl'ring\nBeispielwort\nIPA\nHochdeutsch\n\n\n\n\nai\ndrai 'drehen'\n/aɪ̯/\ndrei\n\n\n\nStair 'Stelle'\n/ɛː/\nvor ‹r, đ›: Ähre\n\n\nia\n\n/ja/\nJacht\n\n\n\nKiar 'Teich'\n/ɛː/\nvor ‹r, đ›: Ähre\n\n\n\ndial 'runter'\n/ɛə̯/\nvor ‹l›: ~ Nähe (aber kurzes ä)\n\n\nua\nual 'alt'\n/ɔɐ̯/\nWort\n\n\noi\nFloit 'Flöte'\n/ɔɪ̯/\nheute\n\n\nui\nmui 'schön'\n/ʊɪ̯/\npfui\n\n\nau\naur 'über'\n/aʊ̯/\nlaut\n\n\nooi\nBooi 'Boy'\n/oːɪ̯/\n‹o› in Ofen + ‹i› in mit\n\n\nuai\nspuai 'wahrsagen'\n/ɔaɪ̯/\n‹o› in offen + ‹ei› in drei"
+  },
+  {
+    "objectID": "26W/minor/poster/handout-friesisch.html#consonants",
+    "href": "26W/minor/poster/handout-friesisch.html#consonants",
+    "title": "nordfriesisch",
+    "section": "consonants",
+    "text": "consonants\n\n\n\n\n\n\n\n\n\n\n\nSöl'ring\nBeispielwort\nIPA\nHochdeutsch\n\n\n\n\nb\nbaak 'backen'\n/b/\nbacken\n\n\nd\ndeling 'heute'\n/d/\ndenken\n\n\nđ\nweđer 'wieder'\n/l, r/\nim Osten: lang; im Westen: reden (gerollt! wie bspw. im Bairischen)\n\n\nf\nfaal 'fallen'\n/f/\nfallen\n\n\ng\ngur 'gut'\n/g/\ngut\n\n\n\nhoog 'hoch'\n/x/\nBuch (nach ‹a, o, u›)\n\n\n\nteegen 'gegen'\n/ç/\nLicht (nach anderen Selbstlauten)\n\n\nh\nHüs 'Haus'\n/h/\nHaus\n\n\nj\nJaar 'Jahr'\n/j/\nJahr\n\n\nk\nKüül 'Kuhle'\n/k/\nklein\n\n\n\nmaaki 'machen'\n/g/\ngut (oft wenn unbetont oder zwischen Selbstlauten)\n\n\nl\nlüng 'lang'\n/l/\nlang\n\n\nm\nme 'mit'\n/m/\nmit\n\n\nn\nnaan 'nein'\n/n/\nnoch\n\n\np\npöti 'stopfen'\n/p/\npieksen\n\n\n\nhööpi 'hoffen'\n/b/\nbacken (oft wenn unbetont oder zwischen Selbstlauten)\n\n\nr\nreer 'raten'\n/r/\nreden (gerollt! wie bspw. im Bairischen)\n\n\n\nSērk 'Kirche'\n/x/\nBuch (vor ‹k, t, p, b›)\n\n\n\nTērp 'Dorf'\n/f/\nfallen (vor ‹p, b›; nur in den Ostdörfern)\n\n\n\ngur 'gut'\n/ɐ/\nFutter (am Wortende nach Selbstlaut)\n\n\ns\nSen 'Sonne'\n/s/\nnass\n\n\n\ndüüsend 'tausend'\n/z/\nleise (im Inlaut eines Wortes nach langem Selbstlaut)\n\n\nt\nTiig 'Schenkel\n/t/\nTag\n\n\n\nreti 'retten'\n/d/\ndenken (oft wenn unbetont oder zwischen Selbstlauten)\n\n\nv\nVersjoon 'Version'\n/v/\nWahl\n\n\n\nbliiv 'bleiben'\n/f/\nfallen (am Wortende)\n\n\nw\nweet 'wissen'\n/v/\nWahl\n\n\n\nlewer 'lieber'\n/f/\nfallen (innerhalb eines Wortes)\n\n\nch\nhoog 'hoch'\n/x/\nBuch (nach ‹a, o, u›)\n\n\n\nliig 'niedrig'\n/ç/\nLicht (nach anderen Selbstlauten)\n\n\nks\nEeks 'Axt'\n/ks/\nAxt\n\n\nkw\nKwel 'Quelle'\n/kv/\nQual\n\n\nlj\nljucht 'leuchten'\n/lj/\nlang + Jahr\n\n\nng\nbring 'bringen'\n/ŋ/\nSang\n\n\nnj\nNjüür 'Niere'\n/nj/\nnja\n\n\nsj\nsjung 'singen'\n/ʃ/2\nSchnee\n\n\n\nVersjoon 'Version'\n/si̯/2\n~ Version (aber stimmlos!)\n\n\nsk\nSkep 'Schiff'\n/sg/\nnass + gut (oft anstatt /sk/)\n\n\nst\nStorem 'Sturm'\n/sd/\nnass + denken (oft anstatt /st/)\n\n\ntj\nlitj 'klein'\n/tj/\ntja\n\n\n\ntjuk 'dick'\n/tʃ/\nQuatsch (am Wortanfang und in Mitlautgruppen am Wortanfang)\n\n\nts\nSats 'Satz'\n/t͡s/\nZeit"
+  },
+  {
+    "objectID": "26W/minor/poster/handout-friesisch.html#pronomen",
+    "href": "26W/minor/poster/handout-friesisch.html#pronomen",
+    "title": "nordfriesisch",
+    "section": "pronomen",
+    "text": "pronomen\n\n\n\n\n\n\n1. Person\n2. Person\n3. Person\n\n\n\n\nEinzahl\nik 'ich'\ndü 'du'\nhi, jü, hat 'er, sie, es'\n\n\nZweizahl\nwat\nat\njat\n\n\nMehrzahl\nwü 'wir'\ni 'ihr'\nja 'sie'"
+  },
+  {
+    "objectID": "26W/minor/poster/handout-friesisch.html#possessives",
+    "href": "26W/minor/poster/handout-friesisch.html#possessives",
+    "title": "nordfriesisch",
+    "section": "possessives",
+    "text": "possessives\n\n\n\n\n\n\n1. Person\n2. Person\n3. Person\n\n\n\n\nEinzahl\nmin 'mein'\ndin 'dein'\nsin, höör, sin 'sein, ihr, sein'\n\n\nZweizahl\nunk\njunk\njaar\n\n\nMehrzahl\nüüs 'unser'\njuu 'euer'\njaar 'ihr'"
+  },
+  {
+    "objectID": "26W/minor/poster/handout-friesisch.html#reflexive",
+    "href": "26W/minor/poster/handout-friesisch.html#reflexive",
+    "title": "nordfriesisch",
+    "section": "reflexive",
+    "text": "reflexive\n\n\n\n\n\n\n1. Person\n2. Person\n3. Person\n\n\n\n\nEinzahl\nmi 'mich'\ndi 'dich'\nhöm, höör, höm 'sich'\n\n\nZweizahl\nunk\njunk\njam\n\n\nMehrzahl\nüüs 'uns'\njuu 'euch'\njam 'sich'"
+  },
+  {
+    "objectID": "26W/minor/poster/handout-friesisch.html#verben",
+    "href": "26W/minor/poster/handout-friesisch.html#verben",
+    "title": "nordfriesisch",
+    "section": "verben",
+    "text": "verben\n\n\n\n\n\n\n\n\n\n\n\n\nGegenwart ik, wü, i/at, ja 'ich, wir, ihr, sie'\nGegenwart dü 'du'\nGegenwart hi, jü, hat 'er, sie, es'\nVergangenheit (Präteritum)\nMittelwort der Vergangenheit (Partizip Präteritum)\n\n\n\n\nse\nsjochst\nsjocht\nsaag\nsen\n\n\nmaaki\nmaakest\nmaaket\nmaaket\nmaaket\n\n\nwensli\nwenselst\nwenselt\nwenselt\nwenselt\n\n\nfortel\nfortelst\nfortelt\nfortelt\nfortelt"
+  },
+  {
+    "objectID": "26W/minor/poster/handout-friesisch.html#insular-north-frisian-inselnordfriesisch",
+    "href": "26W/minor/poster/handout-friesisch.html#insular-north-frisian-inselnordfriesisch",
+    "title": "nordfriesisch",
+    "section": "Insular North Frisian / Inselnordfriesisch:",
+    "text": "Insular North Frisian / Inselnordfriesisch:\n\nÜüs Faađer (Söl’ring / Sylt Frisian)\nÜüs Faađer ön Hemel. Let helicht uur din Noom. Let kum din Rik. Let ske din Wel, üs ön Hemel, sa uk üp Öört. Üüs daagligs Bruar dö üüs deling. En foriiv üüs üüs Skilj, üs uk wü foriiv, diar üüs skiljig sen. En föör üüs ek iin ön Forsjuk Man forliisi üüs fan dit Ārigs. Aur din es dit Rik en di Kraft, en di Herelkhair ön Eewighair."
+  },
+  {
+    "objectID": "26W/minor/poster/handout-friesisch.html#mainland-north-frisian-festlandnordfriesisch",
+    "href": "26W/minor/poster/handout-friesisch.html#mainland-north-frisian-festlandnordfriesisch",
+    "title": "nordfriesisch",
+    "section": "Mainland North Frisian / Festlandnordfriesisch:",
+    "text": "Mainland North Frisian / Festlandnordfriesisch:\n\nÜsen Fååðer (Freesch / Südergoesharder Frisian)\nÜsen Fååðer öön di hämel. Leet hiligd waare dan noome. Leet kame din rik. Leet schiin dan wale. as öön di hämel, so ok a dü eerde. Üs deeglig bruad düün üs däling. Un ferjeew üs üs schül, as wi ok dü ferjeew, wat üs scheeli sän. Un feer üs äi öön ferseeking Ååwer lias üs fräi fon dat eerig. Dän din äs dat rik un di macht un dü härlikhaid öön eewighaid."
+  },
+  {
+    "objectID": "26W/minor/poster/index.html#genealogie",
+    "href": "26W/minor/poster/index.html#genealogie",
+    "title": "Friisk Grammar in Context",
+    "section": "genealogie",
+    "text": "genealogie\n\ninsgesamt strittiges forschungsfeld,\ngrundsätzlich: 2 dialektgruppen, 13 dialekte (see Figure 1)\ninseln\nfestland\nfundierte sprachwissensch. beschäftigung ab ~1880\numstrittene herkunft der dialekte\n(möller, bremer): autochtone erstsiedler sylt/amrum/föhr -&gt; “chaucosächsische elemente”, verwurzelung richtung englisch\nsiebs: friesischer ursprung beider gruppen, ausgehend vom ems-weser gebiet\njorgensen: differenzierung ab 9.Jh\n“friesische landnahme”\n\n(8.Jh)\n\ninseln, helgoland, höheres eiderstedt, küstenmarschen\nvor-friesische restbevölkerung assimiliert\n\n(11.Jh)\n\nurkundlich d. dän historiographen saxo grammaticus (~1200): “frisia minor”, (major: emsmündungsgebiet, ostfriesische mundarten)"
+  },
+  {
+    "objectID": "26W/minor/poster/index.html#zeugnisse",
+    "href": "26W/minor/poster/index.html#zeugnisse",
+    "title": "Friisk Grammar in Context",
+    "section": "zeugnisse",
+    "text": "zeugnisse\nvielfach wird um orts-, flurnamen geforscht und verwandschaften hergestellt:\n\nON-typ heim-Namen: Oldsum, Alkersum, Olversum… &gt; inseln\ning-Namen: Tönning, Garding, Tating &gt; Eiderstedt, festland; abgelöst durch büll-Namen (adän.)\n\n(cf.1)"
+  },
+  {
+    "objectID": "26W/minor/poster/index.html#üsens-aatj-fering-öömrang-föhr-amrum-frisian",
+    "href": "26W/minor/poster/index.html#üsens-aatj-fering-öömrang-föhr-amrum-frisian",
+    "title": "Friisk Grammar in Context",
+    "section": "Üsens Aatj (Fering-Öömrang / Föhr-Amrum Frisian)",
+    "text": "Üsens Aatj (Fering-Öömrang / Föhr-Amrum Frisian)\nÜsens Aatj uun hemel.\nLeet hiligd wurd dan nööm.\nLeet kem din rik.\nLeet skä dan wal, üüs uun hemel, so uk üüb a eerd.\nÜüs doogelk bruad du üs daaling.\nAn ferjiiw üs üsen skilj, üüs uk wi ferjiiw, diar üs uun skilj san.\nAn feer üs ei iin uun a preew Man liase üs frei faan at iarigs.\nDan din as at rik, an a kreeft, an a herelkhaid, uun iiwighaid.\n\nQ:11"
   },
   {
     "objectID": "26W/minor/minor-qa.html#notes-on-papers",
