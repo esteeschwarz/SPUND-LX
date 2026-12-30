@@ -1,3 +1,4 @@
+# > /start/renderstart.sh
 wd="$1/play/quarto/start/26W/minor/poster"
 #ls
 cd $wd
