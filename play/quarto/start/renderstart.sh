@@ -9,7 +9,7 @@ wd=$1/play/quarto/start
 #cd $wd
 
 
-quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir "/var/www/html/qt"
+quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir "/var/www/html/qt" --use-freezer
 # cd ~/gith/SPUND-LX/play/quarto/start/26W/minor/poster
 # cd /var/www/html/qt/26W/minor/poster
 # node ./render-pdf.mjs
