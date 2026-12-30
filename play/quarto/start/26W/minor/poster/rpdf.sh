@@ -1,8 +1,10 @@
 # > /start/renderstart.sh
 wd="$1/play/quarto/start/26W/minor/poster"
 www=$2/26W/minor/poster
+target=$1
 #ls
 cd $wd
+target=$wd
 echo "wd: $wd"
 #ls
 
@@ -23,4 +25,4 @@ cp $www/$3.html .
 node ./render-pdf.mjs $wd $3 $4
 #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
 #cp poster_A0.pdf /var/www/html/qt/26W/minor/
-echo "poster finished & copied"
+echo "poster finished rpdf"
