@@ -37,17 +37,6 @@ date: '`r format(Sys.time())`'
 - wt sys.date()
 - chk: local no date either: has to be explicit in qml; in docs as formula
 
-```{r,echo=F,eval=T}
-print("engine on...")
-#val <- quarto::quarto_metadata$get("meta")
-#meta <- knitr::metadata
-#params <- meta$
-#val<-params$tmeta
-val.f<-"fixed val"
-val.c<-"{{< meta testmeta >}}"
-mdb<-read.csv("mdb.csv")
-print(mdb)
-```
 
 ### 16155.
 
@@ -59,9 +48,6 @@ meta keys S: $testmeta$
 
 meta include: {{< meta testmeta >}}
 
-val.f: `r val.f`
-
-val.c: `r val.c`
 
 val.i: `r val.i`
 
@@ -87,3 +73,30 @@ testform: `r 3+4`
 ### 17461.kollo
 - moved all 26S files to extra folder
 - try if pages html still there, _26S folder should not be tried render anew, so spare resources
+
+### 17521.local
+- p1, 2 sep repo local/git (tapee)
+
+### 17533.local
+- t2, pr
+- t3, cp issues
+- t4, didn render
+- t5, wrong render dir
+- t6, still
+- t1, sh args
+- t2, still args
+- t4, wks. ohne navbar. now try if freezed.
+- t5, freezed. cp pdf
+----
+
+```{r,echo=F,eval=T}
+print("engine on...")
+#val <- quarto::quarto_metadata$get("meta")
+#meta <- knitr::metadata
+#params <- meta$
+#val<-params$tmeta
+val.f<-"fixed val"
+val.c<-"{{< meta testmeta >}}"
+mdb<-read.csv("mdb.csv")
+print(mdb)
+```
