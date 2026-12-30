@@ -26,7 +26,8 @@ import fs from 'fs';
 import path from 'path';
 import { spawnSync } from "node:child_process";
 
-const [url, outputPdf] = process.argv.slice(2);
+const [wd, url, outputPdf] = process.argv.slice(2);
+//const [wd] = process.cwd();
 
 if (!url || !outputPdf) {
   console.error("Usage: node render.mjs <url> <output.pdf>");
@@ -122,7 +123,13 @@ const chrome = process.env.CHROME_BIN ?? "google-chrome";
 //   [
 // await page.goto(`file://${process.cwd()}/002.html`);
 // await page.goto(`file://${process.cwd()}/${url}`);
-await page.goto(`file://${url}.html`);
+
+console.log(url + 'rnd' + wd);
+console.log(outputPdf);
+
+
+//await page.goto('file://'+url+'.html');
+await page.goto('file://'+wd+'/'+url+'.html');
 await page.emulateMedia({ media: 'print' });
 
 await page.pdf({

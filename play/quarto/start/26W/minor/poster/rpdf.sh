@@ -4,7 +4,7 @@ www=$2/26W/minor/poster
 #ls
 cd $wd
 echo "wd: $wd"
-ls
+#ls
 
 ## only once in wd
 #nvm use 20
@@ -17,10 +17,10 @@ npx playwright install chromium
 #cd ~/Documents/GitHub/SPUND-LX/germanic/HA/minor
 #cp /var/www/html/qt/26W/minor/poster/002.html .
 cp $www/$3.html .
-
+ls
 #cd ~/gith/SPUND-LX/germanic/HA/minor
 #quarto render 002.qmd
-node ./render-pdf.mjs $3 $4
+node ./render-pdf.mjs $wd $3 $4
 #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
 #cp poster_A0.pdf /var/www/html/qt/26W/minor/
 echo "poster finished & copied"
