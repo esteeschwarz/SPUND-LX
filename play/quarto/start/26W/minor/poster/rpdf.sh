@@ -17,7 +17,7 @@ npx playwright install chromium
 #cd ~/Documents/GitHub/SPUND-LX/germanic/HA/minor
 #cp /var/www/html/qt/26W/minor/poster/002.html .
 cp $www/$3.html .
-ls
+#ls
 #cd ~/gith/SPUND-LX/germanic/HA/minor
 #quarto render 002.qmd
 node ./render-pdf.mjs $wd $3 $4
