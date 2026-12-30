@@ -1,9 +1,11 @@
 wd="$1/play/quarto/start/26W/minor/poster"
-ls
+#ls
 cd $wd
 echo "wd: $wd"
+ls
 
 ## only once in wd
+nvm use 20
 npm init -y
 npm install playwright
 npx playwright install chromium
