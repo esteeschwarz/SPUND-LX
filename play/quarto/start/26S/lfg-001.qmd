@@ -261,8 +261,11 @@ cat("raw used final:\n")
 print(lines)
 f<-unlist(strsplit(f,"\\."))[1]
 #f
-t3<-paste0("../../output/pages/004/",f)
+t3<-paste0("../../output/pages/004/")
 #t3
+dir.create(t3)
+t3<-paste0(t3,f)
+
 dpdf<-F
 size<-70
 ```
