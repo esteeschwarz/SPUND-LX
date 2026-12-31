@@ -37,11 +37,11 @@ show_table <- function(name, df) {
 
 ::: {}
 :::
-```{r}
+```{r,echo=T}
 # SNC: "17536.21"
 ```
 
-the vocabulary is created from @wehar_friiskorg_2026 and here only showing the Sölring (Sylter) dialect.
+the vocabulary is created from @wehar_friiskorg_2026 and here only showing the Söl'ring (Sylter) dialect.
 
 
 ## vocals
