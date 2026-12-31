@@ -33,7 +33,7 @@ ls $rptemp/poster
 echo '<rptemp >rpdir>'
 ls $rpdir
 bash $rpdir/rpdf.sh $rpdir $rptemp/poster $html $pdf # not sh here else no bash_source dir
-cp $rptemp/poster/$pdf.pdf $wwwp/
+cp $rptemp/poster/26W/minor/poster/$pdf.pdf $wwwp/
 #cp $rptemp/poster/$html.html $wwwp/poster/
 
 ### edit

@@ -33,8 +33,8 @@ ls
 #ls $wd
 #target=$target/26W/minor/poster
 #target=$2
-#quarto render index.qmd --output-dir $target
-node ./render-pdf.mjs $target $3 $4
+quarto render index.qmd --output-dir $target
+node ./render-pdf.mjs $target/26W/minor/poster $3 $4
 #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
 #cp $outr/26W/minor/poster/$4.pdf $target
 echo "poster node finished rpdf"
