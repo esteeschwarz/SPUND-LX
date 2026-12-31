@@ -1,10 +1,14 @@
 # > /start/renderstart.sh
-wd=$1
+#wd=$1
 www=$2/26W/minor/poster
 target=$1
 #ls
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+wd=$SCRIPT_DIR
+
 cd $wd
-target=$wd
+#target=$wd
 echo "wd: $wd"
 #ls
 
@@ -21,7 +25,7 @@ npx playwright install chromium
 #cp $www/$3.html .
 #ls
 #cd ~/gith/SPUND-LX/germanic/HA/minor
-#quarto render 002.qmd
+quarto render index.qmd
 node ./render-pdf.mjs $wd $3 $4
 #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
 #cp poster_A0.pdf /var/www/html/qt/26W/minor/
