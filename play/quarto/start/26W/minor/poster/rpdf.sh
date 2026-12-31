@@ -31,7 +31,8 @@ ls
 #cd $wd
 #echo $wd
 #ls $wd
-#inr=$target
+target=$target/26W/minor/poster
+target=$2
 #quarto render index.qmd --output-dir $target
 node ./render-pdf.mjs $target $3 $4
 #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
