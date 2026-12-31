@@ -7,7 +7,7 @@
 
 > poster preview: [open](poster_A0.pdf){.btn .btn-cat}
 > 
-> poster session handout: [open](handout-friesisch.pdf){.btn .btn-cat}
+> poster session handout: [open](poster/handout-friesisch.pdf){.btn .btn-cat}
 > 
 > poster (HA) working dir: [open](https://github.com/esteeschwarz/SPUND-LX/tree/main/germanic/HA/minor/){.btn .btn-cat}
 >
