@@ -7,9 +7,10 @@ target=$2
 wd="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 #wd=$SCRIPT_DIR
 
-cd $wd
+wd=$target
 #target=$wd
 echo "wd: $wd"
+cd $wd
 #ls
 
 ## only once in wd
@@ -32,7 +33,7 @@ ls
 #ls $wd
 #inr=$target
 #quarto render index.qmd --output-dir $target
-node ./render-pdf.mjs $target $3 $4
+node ./render-pdf.mjs $wd $3 $4
 #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
 #cp $outr/26W/minor/poster/$4.pdf $target
-echo "poster finished rpdf"
+echo "poster node finished rpdf"

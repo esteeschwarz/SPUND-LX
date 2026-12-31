@@ -54,7 +54,7 @@ print("engine on...")
 
 ```{r vocab,echo=F,eval=T,output=F}
 ### get vocab, keywords
-print(getwd())
+#print(getwd())
 f<-list.files(paste0(Sys.getenv("GIT_TOP"),"/SPUND-LX/play/quarto/start/"),pattern=".qmd",full.names = T)
 f
 v1<-lapply(f,function(x){
@@ -102,7 +102,7 @@ gl
 
 #### snc
 ```{r,echo=F}
-print(gc)
+#print(gc)
 ```
 
 1
@@ -111,7 +111,7 @@ print(gc)
 > samling, all TODO
 
 ```{r,echo=F,warning=F,results="asis",eval=T} 
-cat("# dummy h1\n\nGIT_TOP:",gc,"\n\n")
+cat("# dummy h1\n\nGIT_TOP:","---","\n\n")
 cat(gl)
 
 ```

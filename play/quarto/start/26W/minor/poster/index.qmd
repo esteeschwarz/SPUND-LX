@@ -9,6 +9,8 @@ bibliography:
 csl: nature.csl
 suppress-bibliography: false
 reference-location: document
+resources:
+    - "*.mjs"
 format:
   html:
    # css: poster_grid.css
