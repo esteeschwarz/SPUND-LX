@@ -48,7 +48,7 @@ term: WS26/27
 -----
 ![to paper...](qr_ogy-de-minor-poster.png)
 authored: st. schwarz
-snc: #17536.26::`r format(Sys.time(),tz = "Europe/Berlin",format = "%Y%m%d(%H.%M)",usetz = TRUE)`
+snc: #17536.27::`r format(Sys.time(),tz = "Europe/Berlin",format = "%Y%m%d(%H.%M)",usetz = TRUE)`
 [<<< back to paper <<<](https://stschwarz.userpage.fu-berlin.de/links/?title=16823&ref=poster)
 :::
 
