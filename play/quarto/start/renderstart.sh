@@ -21,7 +21,8 @@ rptemp=$wd/26W/minor/temp
 rpdir=$wd/26W/minor/poster
 #mkdir $rptemp
 
-quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir $target --use-freezer
+#quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir $target --use-freezer
+quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir $target
 # cd ~/gith/SPUND-LX/play/quarto/start/26W/minor/poster
 # cd /var/www/html/qt/26W/minor/poster
 # node ./render-pdf.mjs
