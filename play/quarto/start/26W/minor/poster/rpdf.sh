@@ -31,7 +31,7 @@ ls
 #cd $wd
 #echo $wd
 #ls $wd
-target=$target/26W/minor/poster
+#target=$target/26W/minor/poster
 #target=$2
 #quarto render index.qmd --output-dir $target
 node ./render-pdf.mjs $target $3 $4

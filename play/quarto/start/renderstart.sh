@@ -19,7 +19,7 @@ wwwp=$target/26W/minor
 rptemp=$wd/26W/minor/temp
 #cd $wd
 rpdir=$wd/26W/minor/poster
-mkdir $rptemp
+#mkdir $rptemp
 
 quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir $target --use-freezer
 # cd ~/gith/SPUND-LX/play/quarto/start/26W/minor/poster
