@@ -37,6 +37,9 @@ show_table <- function(name, df) {
 
 ::: {}
 :::
+```{r}
+# SNC: "17536.21"
+```
 
 the vocabulary is created from @wehar_friiskorg_2026 and here only showing the Sölring (Sylter) dialect.
 
@@ -201,7 +204,7 @@ show_table("verben", verben)
 
 ```{r}
 t<-readLines("VU-comp.txt")
-t<-paste(t,collapse="\n")
+t<-paste(t,collapse="\n\n")
 ```
 
 ----

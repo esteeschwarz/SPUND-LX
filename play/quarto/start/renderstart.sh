@@ -29,9 +29,9 @@ quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir $target --u
 #cp -r $wwwp $rptemp
 echo "render finished <renderstart>, sh rpdf"
 cp -r $wwwp/poster $rptemp
-ls $rptemp/poster
+#ls $rptemp/poster
 echo '<rptemp >rpdir>'
-ls $rpdir
+#ls $rpdir
 bash $rpdir/rpdf.sh $rpdir $rptemp/poster $html $pdf # not sh here else no bash_source dir
 cp $rptemp/poster/26W/minor/poster/$pdf.pdf $wwwp/
 #cp $rptemp/poster/$html.html $wwwp/poster/
