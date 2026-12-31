@@ -37,8 +37,8 @@ show_table <- function(name, df) {
 
 ::: {}
 :::
-```{r,echo=T}
-# SNC: "17536.30"
+```{r,echo=F}
+snc<- "17536.30"
 ```
 
 the vocabulary is created from @wehar_friiskorg_2026 and here only showing the Söl'ring (Sylter) dialect.
@@ -216,3 +216,7 @@ festland-inselfriesisch: Vaterunser.
 Q: @huttenrauch_vater_2021
 
 `r t`
+
+```{r,echo=T}
+print(snc)
+```
