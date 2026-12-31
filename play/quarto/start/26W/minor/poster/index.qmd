@@ -15,7 +15,7 @@ format:
    # css: poster.css
    # theme: Cosmo
    # toc: false
-   minimal: true
+   minimal: false # else no type
    self-contained: false
    include-before-body: css.html
   #  include-in-header: css.html
@@ -238,7 +238,7 @@ plist$gplot
 ```
 
 
-# p4
+<!-- # p4 -->
 ```{r,eval=F}
 #| fig-cap: "grammar - 1 functional equation applied"
 #| label: "fig-FE"

@@ -130,8 +130,8 @@ console.log(outputPdf);
 
 //await page.goto('file://'+url+'.html');
 
-//await page.goto('file://'+wd+'/'+url+'.html');
-await page.goto('file:///var/www/html/qt/26W/minor/poster/index.html');
+await page.goto('file://'+wd+'/'+url+'.html');
+// await page.goto('file:///var/www/html/qt/26W/minor/poster/index.html'); // cannot get
 await page.emulateMedia({ media: 'print' });
 
 await page.pdf({
