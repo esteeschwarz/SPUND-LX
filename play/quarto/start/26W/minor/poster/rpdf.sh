@@ -1,11 +1,11 @@
 # > /start/renderstart.sh
-#wd=$1
-www=$2/26W/minor/poster
-target=$1
+wd=$1
+www=$2
+target=$www
 #ls
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-wd=$SCRIPT_DIR
+wd="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+#wd=$SCRIPT_DIR
 
 cd $wd
 #target=$wd

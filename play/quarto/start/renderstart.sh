@@ -27,7 +27,7 @@ quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir $target --u
 # #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
 #cp $rpdir/$html.html $pdir
 echo "render finished <renderstart>, sh rpdf"
-sh $rpdir/rpdf.sh $target $html $pdf
+bash $rpdir/rpdf.sh $rpdir $wwwp $html $pdf # not sh here else no bash_source dir
 cp $rpdir/$pdf.pdf $wwwp/
 cp $rpdir/$html.html $wwwp/
 

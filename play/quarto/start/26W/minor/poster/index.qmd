@@ -15,8 +15,10 @@ format:
    # css: poster.css
    # theme: Cosmo
    # toc: false
+   minimal: true
    self-contained: false
-   include-before-body: css.html
+#   include-before-body: css.html
+   include-in-header: css.html
    navbar: false
 # embed-resources: true
 # pdf:
