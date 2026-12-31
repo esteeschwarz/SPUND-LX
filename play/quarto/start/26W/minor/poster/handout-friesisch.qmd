@@ -9,7 +9,7 @@ lang: de
 from: markdown-smart
 format:
   html:
-    embed-resources: true
+    embed-resources: false
   typst-smart: default
   # pdf: 
   #   bookdown:: tufte_handout

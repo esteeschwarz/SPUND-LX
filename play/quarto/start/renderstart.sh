@@ -19,6 +19,7 @@ wwwp=$target/26W/minor
 rptemp=$wd/26W/minor/temp
 #cd $wd
 rpdir=$wd/26W/minor/poster
+mkdir $rptemp
 
 quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir $target --use-freezer
 # cd ~/gith/SPUND-LX/play/quarto/start/26W/minor/poster
@@ -27,9 +28,10 @@ quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir $target --u
 # #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
 #cp -r $wwwp $rptemp
 echo "render finished <renderstart>, sh rpdf"
+cp $wwwp/poster $rpdir
 bash $rpdir/rpdf.sh $rpdir $rptemp $html $pdf # not sh here else no bash_source dir
-cp $rptemp/26W/minor/poster/$pdf.pdf $wwwp/
-cp $rptemp/26W/minor/poster/$html.html $wwwp/poster/
+cp $rptemp/$pdf.pdf $wwwp/
+cp $rptemp/$html.html $wwwp/poster/
 
 ### edit
 echo "rpdf<renderstart.sh finished..., copied."
