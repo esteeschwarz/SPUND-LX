@@ -14,6 +14,7 @@ resources:
     - "*.csv"
     - "*.R"
     - "margindb.RData"
+    - "*.mjs"
 website:
   title: "004"
   navbar:
