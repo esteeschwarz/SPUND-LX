@@ -1,7 +1,7 @@
 # > /start/renderstart.sh
-wd=$1
-www=$2
-target=$www
+#wd=$1
+#www=$2
+target=$2
 #ls
 
 wd="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -25,8 +25,14 @@ npx playwright install chromium
 #cp $www/$3.html .
 #ls
 #cd ~/gith/SPUND-LX/germanic/HA/minor
-quarto render index.qmd --output-dir $wd
+ls
+#wd="/home/esteeadnim/gith/SPUND-LX/play/quarto/start/26W/minor/poster"
+#cd $wd
+#echo $wd
+#ls $wd
+#inr=$target
+quarto render index.qmd --output-dir $target
 node ./render-pdf.mjs $wd $3 $4
 #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
-#cp poster_A0.pdf /var/www/html/qt/26W/minor/
+#cp $outr/26W/minor/poster/$4.pdf $target
 echo "poster finished rpdf"

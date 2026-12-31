@@ -16,7 +16,7 @@ format:
    # theme: Cosmo
    # toc: false
    minimal: false # else no type
-   self-contained: false
+   self-contained: true
    include-before-body: css.html
   #  include-in-header: css.html
    navbar: false

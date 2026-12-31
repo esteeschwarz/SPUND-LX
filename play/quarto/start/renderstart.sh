@@ -16,20 +16,20 @@ echo $wd
 
 wwwp=$target/26W/minor
 #targetp=$wd/26W/minor
-rpdir=$wd/26W/minor/poster
+rptemp=$wd/26W/minor/temp
 #cd $wd
-
+rpdir=$wd/26W/minor/poster
 
 quarto render $wd -M git-hash=$2 -M testmeta=17533.1.t9 --output-dir $target --use-freezer
 # cd ~/gith/SPUND-LX/play/quarto/start/26W/minor/poster
 # cd /var/www/html/qt/26W/minor/poster
 # node ./render-pdf.mjs
 # #cp poster_A0.pdf ~/Documents/GitHub/SPUND-LX/play/quarto/start/26W/minor
-#cp $rpdir/$html.html $pdir
+#cp -r $wwwp $rptemp
 echo "render finished <renderstart>, sh rpdf"
-bash $rpdir/rpdf.sh $rpdir $wwwp $html $pdf # not sh here else no bash_source dir
-cp $rpdir/$pdf.pdf $wwwp/
-cp $rpdir/$html.html $wwwp/
+bash $rpdir/rpdf.sh $rpdir $rptemp $html $pdf # not sh here else no bash_source dir
+cp $rptemp/26W/minor/poster/$pdf.pdf $wwwp/
+cp $rptemp/26W/minor/poster/$html.html $wwwp/
 
 ### edit
 echo "rpdf<renderstart.sh finished..., copied."
