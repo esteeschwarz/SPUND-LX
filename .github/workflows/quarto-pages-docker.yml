@@ -1,8 +1,8 @@
-name: Render Quarto in container
+name: quarto container pages (old)
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main","locals"]
     paths: 
        - lx-public/HA/sessions/**
        - germanic/HA/drafts/**
