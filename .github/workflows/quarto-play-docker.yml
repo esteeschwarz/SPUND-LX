@@ -58,7 +58,8 @@ jobs:
     - name: Render Quarto site
       env:
           DOWNLOAD_PW: ${{ secrets.DOWNLOAD_PW }}
-          PLAYWRIGHT_BROWSERS_PATH: /ms-playwright/chromium-1208/chrome-linux64/chrome
+          #PLAYWRIGHT_BROWSERS_PATH: /ms-playwright/chromium-1208/chrome-linux64/chrome
+          PLAYWRIGHT_BROWSERS_PATH: /ms-playwright/chromium-1248/chrome-linux64/chrome
           GIT_TOP: /home/runner/work/SPUND-LX
 
       run: |
