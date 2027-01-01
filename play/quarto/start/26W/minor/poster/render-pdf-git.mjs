@@ -98,7 +98,7 @@ const browser = await chromium.launch({
 
 const page = await browser.newPage();
 
-await page.goto(`../../../../output/pages/004/26W/minor/poster/index.html`);
+await page.goto(`file://${process.cwd()}/_index.html`);
 await page.emulateMedia({ media: 'print' });
 
 await page.pdf({
