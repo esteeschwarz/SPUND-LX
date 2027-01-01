@@ -52,7 +52,7 @@ NP --> N' --> schwester
 ### snc
 123456
 ```{r, echo=F,output=F,warning=F}
-knitr::read_chunk("../start/lxtech/trees.R")
+knitr::read_chunk("../start/26S/lxtech/trees.R")
 
 ```
 ```{r tree-prep,echo=F,eval=T,ouput=F,warning=F}
