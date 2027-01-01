@@ -2,10 +2,10 @@ cp -r 26W/minor/poster ../output/temp
 cd ../output/temp/poster
 ls
 #cp index.html ../../../../output/pages/004/postera0.html
-node -v
-npm init -y
-npm install playwright
-npx playwright install chromium
+#node -v
+#npm init -y
+#npm install playwright
+#npx playwright install chromium
 quarto render index.qmd --output-dir ../poster
 echo '--------- after render... call mjs ---------'
 ls
