@@ -6,7 +6,7 @@ node -v
 npm init -y
 npm install playwright
 npx playwright install chromium
-quarto render _index.qmd --output-dir ../poster
+quarto render index.qmd --output-dir ../poster
 echo '--------- after render... call mjs ---------'
 ls
 node render-pdf-git.mjs
