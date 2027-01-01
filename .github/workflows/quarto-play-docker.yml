@@ -65,8 +65,11 @@ jobs:
       run: |
          #SHORT_SHA=$(git rev-parse --short HEAD)
          echo "check for git..."
-         ls -la .git
+         #ls -la .git
          du play/quarto/output
+         echo '---- chromium ----:'
+         which chromium
+
 
          git rev-parse --show-toplevel
          echo "render qmds..."
