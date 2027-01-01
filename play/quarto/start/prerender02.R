@@ -236,7 +236,7 @@ idb<-function(git=F){
 }
 ######################
 #s<-"x"
-outputdir<-ifelse (s=="mini12","/var/www/html/play/pages","../output/pages/004")
+outputdir<-ifelse (s%in%c("mini12"),"/var/www/html/play/pages","../output/pages/004")
 #qaz<-c(litKI=NA,nietzsche=NA,textur=NA,LXtech=NA,VSstr=NA,LFG=NA)# margin note studyset
 #ifelse (s%in%c("lapsi","tapee"),bqa<-get.qa(),qa<-qaz)
 #ifelse (s%in%c("lapsi","tapee"),bqa<-idb(),qa<-qaz)
@@ -293,7 +293,7 @@ ldb<-mla
 da<-format(Sys.time())
 mdb<-read.csv("mdb.csv")
 mdba<-data.frame(update=da,length=ldb,push=push)
-mdb<-rbind(mdb,mdba)
+mdb<-rbind(tail(mdb),mdba)
 write.csv(mdb,"mdb.csv",row.names=F)
 print("------ prerender fin, > fetch-zotero.R")
 source("fetch-zotero.R")

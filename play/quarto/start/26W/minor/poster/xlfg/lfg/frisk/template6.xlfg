@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XLFG version="9.18.0">
+  <VERSION id_project="6" id_version="7">
+    <SENTENCES/>
+    <DECLARATIONS><![CDATA[                // Macros
+@s: number:sg;
+@p: number:pl;
+@f: gender:fem;
+@m: gender:masc;
+@mf: gender:masc|fem;
+@fs: @f, @s;
+@ms: @m, @s;
+@fp: @f, @p;
+@mp: @m, @p;
+@p1: PERSON:_1;
+@p2: PERSON:_2;
+@p3: PERSON:_3;
+@p4: PERSON:_4;
+
+// # 17502.testimport
+// Declared syntactic functions
+syntactic functions: SUBJ, OBJ, POBJ;
+
+start_symbol: S;                                ]]></DECLARATIONS>
+    <LEXICON/>
+    <GRAMMAR/>
+    <OUTPUT_PARAMETERS SCALE="1.0" DRAWFSA="PHRASES" DRAWCS="TREE" DRAWFS="MATRIX" DRAWFE="SYNTACTICAL" DRAWAS="DAG" DRAWOPTIONAL="0" DRAWILLFORMEDFS="1" PARTIALCS="0" EXPANDFS="1" COMPLETENESS="1" COHERENCE="1" CONSISTENCY="1"/>
+  </VERSION>
+</XLFG>

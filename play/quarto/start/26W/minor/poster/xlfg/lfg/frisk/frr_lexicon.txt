@@ -1,0 +1,313 @@
+
+a det[@s];
+aal det[@s];
+aanj prep[PRED:'an <OBJ>'];
+al cj[PRED:'schon', @s];
+amt cn[PRED:'Amt', @s];
+amtelk adj[PRED:'amtlich', @s];
+än cj[PRED:'und', @s];
+an prep[PRED:'an <OBJ>'];
+araabisk adj[PRED:'arabisch', @s];
+as cj[PRED:'als', @s];
+at pr[PRED:'pr_dual',@d2];  //// @m added from: friisk.org tables
+auer prep[PRED:'über <OBJ>'];
+aurdat cn[PRED:'Art', @s];
+autonoom adj[PRED:'autonom', @s];
+aw cj[PRED:'auch', @s];
+bäären cn[PRED:'Kinder', @s];
+begand v[PRED:'beginnt <SUBJ.agent, OBJ.patient>'];
+bejewenhaiden cn[PRED:'Einwohner', @s];
+bi prep[PRED:'bei <OBJ>'];
+bi_t cn[PRED:'beim', @s];
+bluas adj[PRED:'blau', @s];
+bluat adj[PRED:'blau', @s];
+brükt v[PRED:'benötigt <SUBJ.agent, OBJ.patient>'];
+bundesstoot cn[PRED:'Bundesstaat', @s];
+county cn[PRED:'Grafschaft', @s];
+daalang cn[PRED:'Tal', @s];
+dat cj[PRED:'dass', @s];
+de det[@p];
+department cn[PRED:'Departement', @s];
+departmenten cn[PRED:'Departements', @s];
+det det[@s];
+detdiar det[@s];
+di pr[PRED:'dich', @p2,@s];  //// @m added from: friisk.org tables
+dial cn[PRED:'Dialekt', @s];
+dialen cn[PRED:'Dialekte', @s];
+diar pr[PRED:'dieser', @s];
+diarbi prep[PRED:'dabei <OBJ>'];
+diarfan prep[PRED:'davon <OBJ>'];
+diiljstoot cn[PRED:'Teilstaat', @s];
+din pr[PRED:'dein',@p2,@s];  //// @m added from: friisk.org tables
+distrikt cn[PRED:'Bezirk', @s];
+distrikten cn[PRED:'Bezirke', @s];
+dit det[@s];
+dootem cn[PRED:'Tod', @s];
+dü pr[PRED:'du', @s];
+du pr[PRED:'du',@p2,@s];  //// @m added from: friisk.org tables
+dütsk adj[PRED:'deutsch', @s];
+e cj[PRED:'ein', @s];
+efter prep[PRED:'nach <OBJ>'];
+eilun cn[PRED:'Insel', @s];
+en det[@s];
+es v[PRED:'ist <SUBJ.agent, OBJ.patient>'];
+et det[@s];
+f prep[PRED:'für <OBJ>'];
+faan prep[PRED:'von <OBJ>'];
+faan_t prep[PRED:'vom <OBJ>'];
+famile cn[PRED:'Familie', @s];
+fan prep[PRED:'von <OBJ>'];
+fan_t cn[PRED:'vom', @s];
+feer cn[PRED:'Feuer', @s];
+feerfaole v[PRED:'verfallen <SUBJ.agent, OBJ.patient>'];
+ferianigt v[PRED:'vereinigt <SUBJ.agent, OBJ.patient>'];
+fering cn[PRED:'Fering', @s];
+ferwaltang cn[PRED:'Verwaltung', @s];
+ferwalting cn[PRED:'Verwaltung', @s];
+flook cn[PRED:'Volk', @s];
+föl det[@s];
+foon prep[PRED:'von <OBJ>'];
+foont cn[PRED:'Quelle', @s];
+föör prep[PRED:'vor <OBJ>'];
+för prep[PRED:'für <OBJ>'];
+för_t prep[PRED:'für_das <OBJ>'];
+fortel v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:present, @p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+fortelt v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:prät];  //// @m added from: friisk.org tables
+fortelt v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];  //// @m added from: friisk.org tables
+fortelt v[PRED:'erzählen<SUBJ.agens,OBJ.patiens>', TENSE:part_II];  //// @m added from: friisk.org tables
+forteslt v[PRED:'erzählen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];  //// @m added from: friisk.org tables
+fuar prep[PRED:'vor <OBJ>'];
+fuar_t prep[PRED:'vor_dem <OBJ>'];
+futnooten cn[PRED:'Fußnoten', @s];
+futnuuten cn[PRED:'Fußnoten', @s];
+fuul cn[PRED:'Fülle', @s];
+gemeen cn[PRED:'Gemeinde', @s];
+gemeend cn[PRED:'Gemeinde', @s];
+gemeenen cn[PRED:'Gemeinden', @s];
+gemiine cn[PRED:'Gemeinde', @s];
+geografii cn[PRED:'Geografie', @s];
+greks adj[PRED:'griechisch', @s];
+grens cn[PRED:'Grenze', @s];
+grut adj[PRED:'groß', @s];
+gud adj[PRED:'gut', @s];
+gunge v[PRED:'gehen <SUBJ.agent, OBJ.patient>'];
+gurt adj[PRED:'groß', @s];
+guwernement cn[PRED:'Regierung', @s];
+hää cn[PRED:'Haus', @s];
+ham pr[PRED:'ihn', @s];
+har pr[PRED:'ihr', @s];
+hat pr[PRED:'es',@p3,@ns];  //// @m added from: friisk.org tables
+hee v[PRED:'hat <SUBJ.agent, OBJ.patient>'];
+heet v[PRED:'heißt <SUBJ.agent, OBJ.patient>'];
+hen pr[PRED:'ihnen', @s];
+hi pr[PRED:'er',@p3,@ms];  //// @m added from: friisk.org tables
+histoore cn[PRED:'Geschichte', @s];
+höm pr[PRED:'sich', @p3,@ms];  //// @m added from: friisk.org tables
+höm pr[PRED:'sich', @p3,@ns];  //// @m added from: friisk.org tables
+hoodstää cn[PRED:'Hauptstadt', @s];
+hoodstääd cn[PRED:'Hauptstadt', @s];
+hoodsteed cn[PRED:'Hauptstadt', @s];
+höör pr[PRED:'ihr',@p3,@fs];  //// @m added from: friisk.org tables
+höör pr[PRED:'sich', @p3,@fs];  //// @m added from: friisk.org tables
+hüsem cn[PRED:'Häuser', @s];
+i pr[PRED:'ihr',@p2,@p];  //// @m added from: friisk.org tables
+iinwenern cn[PRED:'Einwohner', @s];
+iir cn[PRED:'ihr', @s];
+ik pr[PRED:'ich',@p1,@s];  //// @m added from: friisk.org tables
+inboogere cn[PRED:'Einwohner', @s];
+ingelsk adj[PRED:'englisch', @s];
+italjeens adj[PRED:'italienisch', @s];
+ja pr[PRED:'sie',@p3,@p];  //// @m added from: friisk.org tables
+jaar pr[PRED:'ihr',@p3,@p];  //// @m added from: friisk.org tables
+jaar pr[PRED:'pr_poss_dual',@d3];  //// @m added from: friisk.org tables
+jaft v[PRED:'gab <SUBJ.agent, OBJ.patient>'];
+jam pr[PRED:'sich', @p3,@p];  //// @m added from: friisk.org tables
+jat pr[PRED:'pr_dual',@d3];  //// @m added from: friisk.org tables
+jeft v[PRED:'gibt <SUBJ.agent, OBJ.patient>'];
+jen pr[PRED:'jener', @s];
+jo pr[PRED:'ihr', @s];
+jü pr[PRED:'sie',@p3,@fs];  //// @m added from: friisk.org tables
+juar cn[PRED:'Jahr', @s];
+juaren cn[PRED:'Jahre', @s];
+juarhunert cn[PRED:'Jahrhundert', @s];
+junk pr[PRED:'pr_poss_dual',@d2];  //// @m added from: friisk.org tables
+juu pr[PRED:'euch', @p2,@p];  //// @m added from: friisk.org tables
+juu pr[PRED:'euer',@p2,@p];  //// @m added from: friisk.org tables
+jüüne cn[PRED:'Süden', @s];
+kaam cn[PRED:'Kamm', @s];
+kalender cn[PRED:'Kalender', @s];
+ken cn[PRED:'kein', @s];
+kirew v[PRED:'Kirche <SUBJ.agent, OBJ.patient>'];
+kliima cn[PRED:'Klima', @s];
+komt v[PRED:'kommt <SUBJ.agent, OBJ.patient>'];
+komuun cn[PRED:'Kommune', @s];
+komuunen cn[PRED:'Kommunen', @s];
+köning adj[PRED:'königlich', @s];
+kreis cn[PRED:'Kreis', @s];
+kris cn[PRED:'Kreis', @s];
+kumt v[PRED:'kommt <SUBJ.agent, OBJ.patient>'];
+kwäle cn[PRED:'Quelle', @s];
+kwelen cn[PRED:'Quellen', @s];
+läit cn[PRED:'Leute', @s];
+leet v[PRED:'liegt <SUBJ.agent, OBJ.patient>'];
+leewent cn[PRED:'Leben', @s];
+leit cn[PRED:'Leute', @s];
+letj adj[PRED:'klein', @s];
+lewe v[PRED:'leben <SUBJ.agent, POBJ>',@p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+lewest v[PRED:'lebt <SUBJ.agent, POBJ>',@p2,@s];  //// @m added from: friisk.org tables
+lewet v[PRED:'lebt <SUBJ.agent, POBJ>',@p3,@s];  //// @m added from: friisk.org tables
+lidj cn[PRED:'Leute', @p];
+lint cn[PRED:'Land', @s];
+lönjkris cn[PRED:'Landkreis', @s];
+luki v[PRED:'schauen <SUBJ.agent, OBJ.patient>'];
+lun cn[PRED:'Land', @s];
+lunen cn[PRED:'Länder', @p];
+lung adj[PRED:'lang', @s];
+lungemeend adj[PRED:'langgemeindlich', @s];
+lunkreis cn[PRED:'Landkreis', @s];
+lunkreiser cn[PRED:'Landkreise', @p];
+mä cj[PRED:'aber', @s];
+ma cn[PRED:'mit', @s];
+maaget v[PRED:'macht <SUBJ.agent, OBJ.patient>'];
+maakest v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];  //// @m added from: friisk.org tables
+maaket v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:part_II];  //// @m added from: friisk.org tables
+maaket v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:prät];  //// @m added from: friisk.org tables
+maaket v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];  //// @m added from: friisk.org tables
+maaki v[PRED:'machen <SUBJ.agens,OBJ.patiens>', TENSE:present, @p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+maden cn[PRED:'Mädchen', @s];
+man cn[PRED:'Mann', @s];
+manschne cn[PRED:'Menschen', @p];
+me pr[PRED:'mich', @s];
+mensken cn[PRED:'Menschen', @p];
+menst cn[PRED:'Mensch', @s];
+mi pr[PRED:'mich', @p1,@s];  //// @m added from: friisk.org tables
+miljoon cn[PRED:'Million', @s];
+miljuun cn[PRED:'Million', @s];
+min pr[PRED:'mein',@p1,@s];  //// @m added from: friisk.org tables
+muar cn[PRED:'Meer', @s];
+n prep[PRED:'in_ <OBJ>'];
+nai adj[PRED:'neu', @s];
+nei adj[PRED:'neu', @s];
+noch cj[PRED:'noch', @s];
+nööm cn[PRED:'Name', @s];
+norden cn[PRED:'Norden', @s];
+nuurden cn[PRED:'Norden', @s];
+nuurduast adj[PRED:'nordöstlich', @s];
+nuurdwaast adj[PRED:'nordwestlich', @s];
+of cj[PRED:'oder', @s];
+ombi prep[PRED:'um <OBJ>'];
+ön prep[PRED:'in_ <OBJ>'];
+ön_t det[@s];
+oner prep[PRED:'unter <OBJ>'];
+önj prep[PRED:'in_ <OBJ>'];
+önjt cn[PRED:'in_', @s];
+order cn[PRED:'Ordnung', @s];
+partei cn[PRED:'Partei', @s];
+persisk adj[PRED:'persisch', @s];
+plaanten cn[PRED:'Pflanzen', @s];
+plaantenslach cn[PRED:'Pflanzenart', @s];
+portugiisk adj[PRED:'portugiesisch', @s];
+prefektüür cn[PRED:'Präfektur', @s];
+president cn[PRED:'Präsident', @s];
+prowins cn[PRED:'Provinz', @s];
+prowinsen cn[PRED:'Provinzen', @s];
+regiuun cn[PRED:'Region', @s];
+regiuunen cn[PRED:'Regionen', @s];
+republiik cn[PRED:'Republik', @s];
+rocht cn[PRED:'Recht', @s];
+saag v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:prät];  //// @m added from: friisk.org tables
+san v[PRED:'sein <SUBJ.agent, OBJ.patient>'];
+se v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+sen v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:part_II];  //// @m added from: friisk.org tables
+sin pr[PRED:'sein',@p3,@ms];  //// @m added from: friisk.org tables
+sin pr[PRED:'sein',@p3,@ns];  //// @m added from: friisk.org tables
+sjineesk adj[PRED:'chinesisch', @s];
+sjochst v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];  //// @m added from: friisk.org tables
+sjocht v[PRED:'sagen <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];  //// @m added from: friisk.org tables
+skeepen cn[PRED:'Schiffe', @s];
+skööl cn[PRED:'Schule', @s];
+sköölen cn[PRED:'Schulen', @s];
+skraft cn[PRED:'Kraft', @s];
+skrewen v[PRED:'geschrieben <SUBJ.agent, OBJ.patient>'];
+skriiwer cn[PRED:'Schreiber', @s];
+skul cn[PRED:'Schuld', @s];
+slach cn[PRED:'Schlacht', @s];
+slacher cn[PRED:'Schlacht', @s];
+snaake cn[PRED:'Sprache', @s];
+snaaket v[PRED:'spricht <SUBJ.agent, OBJ.patient>'];
+sodenang cn[PRED:'sogenannt', @s];
+sööwen cn[PRED:'Sieben', @s];
+spaans adj[PRED:'spanisch', @s];
+spräke cn[PRED:'Sprache', @s];
+spriak cn[PRED:'Sprache', @s];
+spriaken cn[PRED:'Sprachen', @s];
+spriik v[PRED:'spricht <SUBJ.agent, OBJ.patient>'];
+spriiken v[PRED:'sprechen <SUBJ.agent, OBJ.patient>'];
+stää cn[PRED:'Stadt', @s];
+stääd cn[PRED:'Stadt', @s];
+stääden cn[PRED:'Städte', @s];
+stant cn[PRED:'Stand', @s];
+steed cn[PRED:'Stadt', @s];
+steeden cn[PRED:'Städte', @s];
+stoot cn[PRED:'Staat', @s];
+stooten cn[PRED:'Staaten', @s];
+störwen v[PRED:'sterben <SUBJ.agent, OBJ.patient>'];
+stroom cn[PRED:'Strom', @s];
+struum cn[PRED:'Strom', @s];
+struumer cn[PRED:'Ströme', @s];
+stürwen cn[PRED:'Sterben', @s];
+süüden cn[PRED:'Süden', @s];
+süüduast adj[PRED:'südöstlich', @s];
+süüdwaast adj[PRED:'südwestlich', @s];
+sweedsk adj[PRED:'schwedisch', @s];
+t prep[PRED:'zu <OBJ>'];
+tau cn[PRED:'zu', @s];
+tidj cn[PRED:'Zeit', @s];
+tjiisk adj[PRED:'chinesisch', @s];
+tö cn[PRED:'zu', @s];
+troch prep[PRED:'durch <OBJ>'];
+tu prep[PRED:'zu <OBJ>'];
+tu_t cn[PRED:'zum', @s];
+tuup cn[PRED:'Gruppe', @s];
+twesken prep[PRED:'zwischen <OBJ>'];
+ual adj[PRED:'alt', @s];
+uasten cn[PRED:'Osten', @s];
+uf prep[PRED:'auf <OBJ>'];
+un cj[PRED:'und', @s];
+ünbekäänd adj[PRED:'unbekannt', @s];
+und cj[PRED:'und', @s];
+unk pr[PRED:'pr_poss_dual',@d1];  //// @m added from: friisk.org tables
+ünlik adj[PRED:'ähnlich', @s];
+üs pr[PRED:'uns', @s];
+üt prep[PRED:'aus <OBJ>'];
+ütjstürwen v[PRED:'aussterben <SUBJ.agent, OBJ.patient>'];
+üüb prep[PRED:'auf <OBJ>'];
+üüb_t prep[PRED:'auf_dem <OBJ>'];
+uun prep[PRED:'in_ <OBJ>'];
+uun_t prep[PRED:'im <OBJ>'];
+uur cn[PRED:'Uhr', @s];
+üüs pr[PRED:'uns', @p1,@p];  //// @m added from: friisk.org tables
+üüs pr[PRED:'unser',@p1,@p];  //// @m added from: friisk.org tables
+von cn[PRED:'von', @s];
+waar cn[PRED:'war', @s];
+waast v[PRED:'wächst <SUBJ.agent, OBJ.patient>'];
+wan cj[PRED:'wenn', @s];
+wat pr[PRED:'pr_dual',@d1];  //// @m added from: friisk.org tables
+weeder adj[PRED:'wetterbedingt', @s];
+weeter cn[PRED:'Wasser', @s];
+weeterstof cn[PRED:'Wasserstoff', @s];
+wene cn[PRED:'wenige', @s];
+wenselst v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:present,@p2,@s];  //// @m added from: friisk.org tables
+wenselt v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:part_II];  //// @m added from: friisk.org tables
+wenselt v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:prät];  //// @m added from: friisk.org tables
+wenselt v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:present,@p3,@s];  //// @m added from: friisk.org tables
+wensli v[PRED:'wedeln <SUBJ.agens,OBJ.patiens>', TENSE:present,@p1s,@p2p,@p3p,@p1p];  //// @m added from: friisk.org tables
+wichtag adj[PRED:'wichtig', @s];
+woort cn[PRED:'Wort', @s];
+wü pr[PRED:'wir',@p1,@p];  //// @m added from: friisk.org tables
+wurd cn[PRED:'Wort', @s];
+wurden v[PRED:'wurden <SUBJ.agent, OBJ.patient>'];
+wurt cn[PRED:'Wort', @s];
+wus pr[PRED:'wer', @s];
+wyk cn[PRED:'Woche', @s];
+z prep[PRED:'zu <OBJ>'];
