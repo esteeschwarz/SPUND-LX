@@ -60,6 +60,8 @@ jobs:
       env:
           DOWNLOAD_PW: ${{ secrets.DOWNLOAD_PW }}
           PLAYWRIGHT_BROWSERS_PATH: /ms-playwright/chromium-1208/chrome-linux64/chrome
+          #PLAYWRIGHT_BROWSERS_PATH: /ms-playwright/chromium-1208/chrome-linux64/chrome
+          SYS: runner
           GIT_TOP: /home/runner/work/SPUND-LX
 
       run: |
