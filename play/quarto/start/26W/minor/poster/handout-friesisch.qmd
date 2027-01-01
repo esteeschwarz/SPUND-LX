@@ -9,7 +9,7 @@ lang: de
 from: markdown-smart
 format:
   html:
-    embed-resources: true
+    embed-resources: false
   typst-smart: default
   # pdf: 
   #   bookdown:: tufte_handout
@@ -37,8 +37,11 @@ show_table <- function(name, df) {
 
 ::: {}
 :::
+```{r,echo=F}
+snc<- "17536.30"
+```
 
-the vocabulary is created from @wehar_friiskorg_2026 and here only showing the Sölring (Sylter) dialect.
+the vocabulary is created from @wehar_friiskorg_2026 and here only showing the Söl'ring (Sylter) dialect.
 
 
 ## vocals
@@ -201,7 +204,7 @@ show_table("verben", verben)
 
 ```{r}
 t<-readLines("VU-comp.txt")
-t<-paste(t,collapse="\n")
+t<-paste(t,collapse="\n\n")
 ```
 
 ----
@@ -213,3 +216,7 @@ festland-inselfriesisch: Vaterunser.
 Q: @huttenrauch_vater_2021
 
 `r t`
+
+```{r,echo=T}
+print(snc)
+```

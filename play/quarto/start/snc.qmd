@@ -87,6 +87,13 @@ testform: `r 3+4`
 - t2, still args
 - t4, wks. ohne navbar. now try if freezed.
 - t5, freezed. cp pdf
+
+### 17535.local
+- t1, not freeze, not www, poster-002 not
+- rm _freeze
+- mess. paths?
+- t1
+
 ----
 
 ```{r,echo=F,eval=T}

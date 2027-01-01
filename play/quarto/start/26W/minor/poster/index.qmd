@@ -9,14 +9,18 @@ bibliography:
 csl: nature.csl
 suppress-bibliography: false
 reference-location: document
+# resources:
+#     - "*.mjs"
 format:
   html:
    # css: poster_grid.css
    # css: poster.css
    # theme: Cosmo
    # toc: false
+   minimal: false # else no type
    self-contained: false
    include-before-body: css.html
+  #  include-in-header: css.html
    navbar: false
 # embed-resources: true
 # pdf:
@@ -43,8 +47,8 @@ term: WS26/27
 
 -----
 ![to paper...](qr_ogy-de-minor-poster.png)
-authored: st. schwarz
-snc: #17481::`r format(Sys.time(),tz = "Europe/Berlin",format = "%Y%m%d(%H.%M)",usetz = TRUE)`
+authored: st. schwarz  
+snc: #17536.30::`r format(Sys.time(),tz = "Europe/Berlin",format = "%Y%m%d(%H.%M)",usetz = TRUE)`  
 [<<< back to paper <<<](https://stschwarz.userpage.fu-berlin.de/links/?title=16823&ref=poster)
 :::
 
@@ -236,7 +240,7 @@ plist$gplot
 ```
 
 
-# p4
+<!-- # p4 -->
 ```{r,eval=F}
 #| fig-cap: "grammar - 1 functional equation applied"
 #| label: "fig-FE"
