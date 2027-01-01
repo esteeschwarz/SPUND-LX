@@ -71,6 +71,7 @@ function resolveChromiumPath() {
     '/usr/bin/chromium-browser',
     '/usr/bin/google-chrome',
     '/ms-playwright/chromium-1208/chrome-linux64/chrome',
+    '/ms-playwright/chromium-1248/chrome-linux64/chrome',
     '/snap/bin/chromium'
 
   ];
