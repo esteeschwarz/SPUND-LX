@@ -5,8 +5,8 @@ on:
       - 'play/quarto/start/**'
       - '!play/quarto/**/_freeze/**'
     #branches: [ main ]
-  pull_request:
-    branches: [ main ]
+  #pull_request:
+    #branches: [ main ]
   workflow_dispatch:
 
 #14056.f1
