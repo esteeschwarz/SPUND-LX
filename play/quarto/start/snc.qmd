@@ -94,6 +94,10 @@ testform: `r 3+4`
 - mess. paths?
 - t1
 
+### 17537.gh
+- int issues..., tx
+
+
 ----
 
 ```{r,echo=F,eval=T}
