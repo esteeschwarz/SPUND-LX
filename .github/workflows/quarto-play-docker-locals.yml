@@ -1,7 +1,7 @@
 name: quarto pages (local)
 on:
   push:
-    branches: [ locals ]
+    branches: ["locals"]
     paths: 
       - 'play/quarto/start/**'
       - '!play/quarto/**/_freeze/**'

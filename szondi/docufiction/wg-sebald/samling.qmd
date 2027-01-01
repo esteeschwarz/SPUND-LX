@@ -16,14 +16,14 @@ first collection [documenting] of materials
 #| include: false
 1 + 1
 cat("the upsidedown")
-dlpw<-Sys.getenv("DOWNLOAD_PW")
-download.file("https://ada-sub.dh-index.org/school/api/png/dinge/sebald-stable-diff-001.png","stable-diff.png")
-download.file(sprintf("https://ids.dh-index.org/api/download?file=sebaldiana.jpg&pw=%s",dlpw),extra = "-4 -v -L",method = "curl","sebaldiana.jpg")
-#Sys.sleep(10)
-size<-file.info(list.files()[grep("sebaldiana.jpg",list.files())])$size
-print(size)
-#print(dlpw)
-message("dlpw: ",dlpw)
+#dlpw<-Sys.getenv("DOWNLOAD_PW")
+# download.file("https://ada-sub.dh-index.org/school/api/png/dinge/sebald-stable-diff-001.png","stable-diff.png")
+# download.file(sprintf("https://ids.dh-index.org/api/download?file=sebaldiana.jpg&pw=%s",dlpw),extra = "-4 -v -L",method = "curl","sebaldiana.jpg")
+# #Sys.sleep(10)
+# size<-file.info(list.files()[grep("sebaldiana.jpg",list.files())])$size
+# print(size)
+# #print(dlpw)
+# message("dlpw: ",dlpw)
 image_available <- file.exists("sebaldiana.jpg") && file.size("sebaldiana.jpg") > 400
 ```
 
@@ -35,8 +35,8 @@ if (image_available) {
 }
 ```
 
-<!-- ![Q: Sebaldiana](sebaldiana.jpg){#fig-sebaldiana} -->
-
+![Q: Sebaldiana](https://esteeschwarz.github.io/DC-LX/essais/sebald/001/sebaldiana.jpg
+){#fig-sebaldiana}
 ![stable diffusion output Marienbader Elegie](stable-diff.png){#fig-stable-01}
 
 ## Q on bricolage
