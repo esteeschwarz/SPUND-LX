@@ -24,4 +24,4 @@ q
 **/node_modules
 /.quarto/
 **/*.quarto_ipynb
-**/mdb.csv
+#**/mdb.csv
